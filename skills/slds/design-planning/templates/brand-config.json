@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Brand token configuration extracted from design analysis",
+  "metadata": {
+    "generated": "[DATE]",
+    "source": "[design input description]",
+    "version": "1.0.0"
+  },
+  "colors": {
+    "primary": {
+      "value": "#0070D2",
+      "description": "Primary brand color for actions and emphasis"
+    },
+    "secondary": {
+      "value": "#1B5297",
+      "description": "Secondary brand color for supporting elements"
+    },
+    "accent": {
+      "value": "#FF9E2C",
+      "description": "Accent color for highlights and call-to-action"
+    },
+    "surface": {
+      "1": {
+        "value": "#FFFFFF",
+        "description": "Primary background (page level)"
+      },
+      "2": {
+        "value": "#F3F3F3",
+        "description": "Secondary background (cards, containers)"
+      },
+      "3": {
+        "value": "#E5E5E5",
+        "description": "Tertiary background (elevated surfaces)"
+      }
+    },
+    "on-surface": {
+      "1": {
+        "value": "#181818",
+        "description": "Primary text (headings, important content)"
+      },
+      "2": {
+        "value": "#444444",
+        "description": "Secondary text (body text)"
+      },
+      "3": {
+        "value": "#706E6B",
+        "description": "Tertiary text (captions, muted content)"
+      }
+    },
+    "border": {
+      "value": "#C9C9C9",
+      "description": "Default border color for dividers and inputs"
+    },
+    "feedback": {
+      "success": {
+        "value": "#2E844A",
+        "description": "Success states and confirmations"
+      },
+      "warning": {
+        "value": "#FE9339",
+        "description": "Warning states and cautions"
+      },
+      "error": {
+        "value": "#C23934",
+        "description": "Error states and destructive actions"
+      },
+      "info": {
+        "value": "#0070D2",
+        "description": "Informational states"
+      }
+    }
+  },
+  "typography": {
+    "font-family": {
+      "base": {
+        "value": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        "description": "Base font for body text and UI"
+      },
+      "heading": {
+        "value": "inherit",
+        "description": "Heading font (inherits from base)"
+      },
+      "mono": {
+        "value": "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace",
+        "description": "Monospace font for code"
+      }
+    },
+    "font-size": {
+      "xs": {
+        "value": "12px",
+        "description": "Extra small text (captions, labels)"
+      },
+      "sm": {
+        "value": "14px",
+        "description": "Small text (secondary content)"
+      },
+      "md": {
+        "value": "16px",
+        "description": "Medium text (body, base size)"
+      },
+      "lg": {
+        "value": "20px",
+        "description": "Large text (lead paragraphs)"
+      },
+      "xl": {
+        "value": "24px",
+        "description": "Extra large (section headings)"
+      },
+      "2xl": {
+        "value": "32px",
+        "description": "2X large (page headings)"
+      },
+      "3xl": {
+        "value": "40px",
+        "description": "3X large (hero headings)"
+      }
+    },
+    "font-weight": {
+      "normal": {
+        "value": "400",
+        "description": "Normal weight for body text"
+      },
+      "medium": {
+        "value": "500",
+        "description": "Medium weight for emphasis"
+      },
+      "semibold": {
+        "value": "600",
+        "description": "Semibold for buttons and labels"
+      },
+      "bold": {
+        "value": "700",
+        "description": "Bold for headings"
+      }
+    },
+    "line-height": {
+      "tight": {
+        "value": "1.25",
+        "description": "Tight line height for headings"
+      },
+      "normal": {
+        "value": "1.5",
+        "description": "Normal line height for body"
+      },
+      "relaxed": {
+        "value": "1.75",
+        "description": "Relaxed line height for long-form"
+      }
+    }
+  },
+  "spacing": {
+    "xs": {
+      "value": "4px",
+      "description": "Extra small spacing"
+    },
+    "sm": {
+      "value": "8px",
+      "description": "Small spacing"
+    },
+    "md": {
+      "value": "16px",
+      "description": "Medium spacing (base unit)"
+    },
+    "lg": {
+      "value": "24px",
+      "description": "Large spacing"
+    },
+    "xl": {
+      "value": "32px",
+      "description": "Extra large spacing"
+    },
+    "2xl": {
+      "value": "48px",
+      "description": "2X large spacing"
+    },
+    "3xl": {
+      "value": "64px",
+      "description": "3X large spacing"
+    }
+  },
+  "radius": {
+    "none": {
+      "value": "0",
+      "description": "No border radius"
+    },
+    "sm": {
+      "value": "2px",
+      "description": "Small radius for subtle rounding"
+    },
+    "md": {
+      "value": "4px",
+      "description": "Medium radius for standard components"
+    },
+    "lg": {
+      "value": "8px",
+      "description": "Large radius for cards"
+    },
+    "xl": {
+      "value": "12px",
+      "description": "Extra large radius for modals"
+    },
+    "full": {
+      "value": "9999px",
+      "description": "Full radius for pills and avatars"
+    }
+  },
+  "shadows": {
+    "sm": {
+      "value": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+      "description": "Subtle shadow for slight elevation"
+    },
+    "md": {
+      "value": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)",
+      "description": "Medium shadow for cards"
+    },
+    "lg": {
+      "value": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1)",
+      "description": "Large shadow for dropdowns"
+    },
+    "xl": {
+      "value": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)",
+      "description": "Extra large shadow for modals"
+    }
+  },
+  "breakpoints": {
+    "sm": {
+      "value": "640px",
+      "description": "Small screens (large phones)"
+    },
+    "md": {
+      "value": "768px",
+      "description": "Medium screens (tablets)"
+    },
+    "lg": {
+      "value": "1024px",
+      "description": "Large screens (laptops)"
+    },
+    "xl": {
+      "value": "1280px",
+      "description": "Extra large screens (desktops)"
+    },
+    "2xl": {
+      "value": "1536px",
+      "description": "2X large screens (large desktops)"
+    }
+  }
+}

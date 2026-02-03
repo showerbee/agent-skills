@@ -1,0 +1,31 @@
+{
+  "name": "slds-agent-kit",
+  "version": "1.0.0",
+  "description": "Agent kit (skills, commands, rules) for building with the Salesforce Lightning Design System (SLDS)",
+  "bin": {
+    "slds-agent-kit": "./bin/install.js"
+  },
+  "scripts": {
+    "postinstall": "node bin/install.js --help-hint"
+  },
+  "keywords": [
+    "slds",
+    "salesforce",
+    "lightning",
+    "agent-skills",
+    "cursor",
+    "claude",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "prompts": "^2.4.2"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "commands/",
+    "rules/"
+  ]
+}
