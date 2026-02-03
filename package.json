@@ -1,0 +1,37 @@
+{
+  "name": "agentforce-skill",
+  "version": "1.0.0",
+  "description": "Agent kit (skills, commands, rules) for building Salesforce Agentforce agents using the SF CLI",
+  "bin": {
+    "agentforce-skill": "./bin/install.js"
+  },
+  "scripts": {
+    "postinstall": "node bin/install.js --help-hint"
+  },
+  "keywords": [
+    "agentforce",
+    "salesforce",
+    "einstein",
+    "ai-agent",
+    "sf-cli",
+    "agent-skills",
+    "cursor",
+    "claude",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "prompts": "^2.4.2"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "commands/",
+    "rules/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
