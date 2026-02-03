@@ -19,7 +19,7 @@
     "claude",
     "ai"
   ],
-  "author": "",
+  "author": "shubick@salesforce.com",
   "license": "MIT",
   "dependencies": {
     "prompts": "^2.4.2"
@@ -32,6 +32,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/showerbee/agent-skills.git"
+  },
+  "homepage": "https://github.com/showerbee/agent-skills#readme",
+  "bugs": {
+    "url": "https://github.com/showerbee/agent-skills/issues"
   }
 }
