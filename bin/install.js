@@ -4,6 +4,29 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 
+// ASCII Art Banner - simple gradient text, no border
+const BANNER = `
+  \x1b[1m\x1b[38;5;33m███████\x1b[0m \x1b[1m\x1b[38;5;33m██\x1b[0m      \x1b[1m\x1b[38;5;33m██████\x1b[0m  \x1b[1m\x1b[38;5;33m███████\x1b[0m
+  \x1b[1m\x1b[38;5;69m██\x1b[0m      \x1b[1m\x1b[38;5;69m██\x1b[0m      \x1b[1m\x1b[38;5;69m██\x1b[0m   \x1b[1m\x1b[38;5;69m██\x1b[0m \x1b[1m\x1b[38;5;69m██\x1b[0m
+  \x1b[1m\x1b[38;5;75m███████\x1b[0m \x1b[1m\x1b[38;5;75m██\x1b[0m      \x1b[1m\x1b[38;5;75m██\x1b[0m   \x1b[1m\x1b[38;5;75m██\x1b[0m \x1b[1m\x1b[38;5;75m███████\x1b[0m
+  \x1b[1m\x1b[38;5;111m     ██\x1b[0m \x1b[1m\x1b[38;5;111m██\x1b[0m      \x1b[1m\x1b[38;5;111m██\x1b[0m   \x1b[1m\x1b[38;5;111m██\x1b[0m \x1b[1m\x1b[38;5;111m     ██\x1b[0m
+  \x1b[1m\x1b[38;5;153m███████\x1b[0m \x1b[1m\x1b[38;5;153m███████\x1b[0m \x1b[1m\x1b[38;5;153m██████\x1b[0m  \x1b[1m\x1b[38;5;153m███████\x1b[0m
+
+    \x1b[1m\x1b[38;5;214m█████\x1b[0m   \x1b[1m\x1b[38;5;214m██████\x1b[0m  \x1b[1m\x1b[38;5;214m███████\x1b[0m \x1b[1m\x1b[38;5;214m███\x1b[0m   \x1b[1m\x1b[38;5;214m██\x1b[0m \x1b[1m\x1b[38;5;214m████████\x1b[0m
+   \x1b[1m\x1b[38;5;214m██\x1b[0m   \x1b[1m\x1b[38;5;214m██\x1b[0m \x1b[1m\x1b[38;5;214m██\x1b[0m       \x1b[1m\x1b[38;5;214m██\x1b[0m      \x1b[1m\x1b[38;5;214m████\x1b[0m  \x1b[1m\x1b[38;5;214m██\x1b[0m    \x1b[1m\x1b[38;5;214m██\x1b[0m
+   \x1b[1m\x1b[38;5;220m███████\x1b[0m \x1b[1m\x1b[38;5;220m██\x1b[0m  \x1b[1m\x1b[38;5;220m███\x1b[0m \x1b[1m\x1b[38;5;220m█████\x1b[0m   \x1b[1m\x1b[38;5;220m██\x1b[0m \x1b[1m\x1b[38;5;220m██\x1b[0m \x1b[1m\x1b[38;5;220m██\x1b[0m    \x1b[1m\x1b[38;5;220m██\x1b[0m
+   \x1b[1m\x1b[38;5;226m██\x1b[0m   \x1b[1m\x1b[38;5;226m██\x1b[0m \x1b[1m\x1b[38;5;226m██\x1b[0m   \x1b[1m\x1b[38;5;226m██\x1b[0m \x1b[1m\x1b[38;5;226m██\x1b[0m      \x1b[1m\x1b[38;5;226m██\x1b[0m  \x1b[1m\x1b[38;5;226m████\x1b[0m    \x1b[1m\x1b[38;5;226m██\x1b[0m
+   \x1b[1m\x1b[38;5;228m██\x1b[0m   \x1b[1m\x1b[38;5;228m██\x1b[0m  \x1b[1m\x1b[38;5;228m██████\x1b[0m \x1b[1m\x1b[38;5;228m███████\x1b[0m \x1b[1m\x1b[38;5;228m██\x1b[0m   \x1b[1m\x1b[38;5;228m███\x1b[0m    \x1b[1m\x1b[38;5;228m██\x1b[0m
+
+             \x1b[1m\x1b[38;5;46m██\x1b[0m   \x1b[1m\x1b[38;5;46m██\x1b[0m \x1b[1m\x1b[38;5;46m██\x1b[0m \x1b[1m\x1b[38;5;46m████████\x1b[0m
+             \x1b[1m\x1b[38;5;47m██\x1b[0m  \x1b[1m\x1b[38;5;47m██\x1b[0m  \x1b[1m\x1b[38;5;47m██\x1b[0m    \x1b[1m\x1b[38;5;47m██\x1b[0m
+             \x1b[1m\x1b[38;5;48m█████\x1b[0m    \x1b[1m\x1b[38;5;48m██\x1b[0m    \x1b[1m\x1b[38;5;48m██\x1b[0m
+             \x1b[1m\x1b[38;5;49m██\x1b[0m  \x1b[1m\x1b[38;5;49m██\x1b[0m  \x1b[1m\x1b[38;5;49m██\x1b[0m    \x1b[1m\x1b[38;5;49m██\x1b[0m
+             \x1b[1m\x1b[38;5;50m██\x1b[0m   \x1b[1m\x1b[38;5;50m██\x1b[0m \x1b[1m\x1b[38;5;50m██\x1b[0m    \x1b[1m\x1b[38;5;50m██\x1b[0m
+
+  \x1b[38;5;245m⚡ Lightning Design System skills for AI coding agents\x1b[0m
+`;
+
 // Agent configurations - easy to extend
 const AGENTS = {
   cursor: {
@@ -110,6 +133,10 @@ function logHeader(msg) {
   console.log();
   log(msg, colors.bright + colors.cyan);
   console.log();
+}
+
+function showBanner() {
+  console.log(BANNER);
 }
 
 // Get the directory where this package is installed
@@ -225,7 +252,7 @@ function parseArgs() {
 }
 
 function showHelp() {
-  logHeader('SLDS Agent Kit Installer');
+  showBanner();
   
   log('Usage:', colors.bright);
   log('  npx slds-agent-kit                    Interactive mode');
@@ -266,9 +293,7 @@ async function interactiveInstall() {
     process.exit(1);
   }
   
-  logHeader('SLDS Agent Kit Installer');
-  
-  log('Install SLDS skills, commands, and rules for AI coding agents.', colors.dim);
+  showBanner();
   console.log();
   
   // Multi-select agents
@@ -362,7 +387,7 @@ async function interactiveInstall() {
 }
 
 async function nonInteractiveInstall(options) {
-  logHeader('SLDS Agent Kit Installer');
+  showBanner();
   
   if (options.agents.length === 0) {
     logError('No agents specified. Use --cursor, --claude-code, etc.');
