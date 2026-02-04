@@ -17,7 +17,8 @@ While SLDS documentation tells you _what_ components and hooks exist, SLDS Skill
 
 | Skill | Description | Use when |
 |-------|-------------|----------|
-| **[slds-component-authoring](#slds-component-authoring)** | Build SLDS-compliant components | "Build a modal", "Create a form", "SLDS component" |
+| **[design](#design)** | Create high-quality UI designs with craft | "Design a dashboard", "Create a layout" |
+| **[slds-authoring](#slds-authoring)** | Build SLDS-compliant components | "Build a modal", "Create a form", "SLDS component" |
 | **[slds-uplift](#slds-uplift)** | Migrate from SLDS 1 to SLDS 2 | "Fix linter violations", "Upgrade to SLDS 2" |
 | **[design-planning](#design-planning)** | Create implementation specs from designs | "Analyze this mockup", "Create design plan" |
 
@@ -72,7 +73,13 @@ Analyze this screenshot and create a design plan
 
 ## Skill Details
 
-### slds-component-authoring
+### design
+
+Create high-quality UI designs with craft and taste. Applies visual design principles, information hierarchy, color theory, spacing systems, and interaction patterns.
+
+**Triggers:** "design a dashboard", "create a layout", "visual hierarchy", "color palette", "spacing system"
+
+### slds-authoring
 
 Build SLDS-compliant LWC and web components with correct styling, accessibility, and patterns.
 

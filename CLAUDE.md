@@ -12,9 +12,10 @@ SLDS Agent Kit is a collection of skills, commands, and rules for building with 
 
 | Skill | Location | Triggers |
 |-------|----------|----------|
-| slds-component-authoring | `skills/slds-component-authoring/` | "modal", "form", "data table", "SLDS colors", "Lightning component" |
-| slds-uplift | `skills/slds-uplift/` | "SLDS 2", "linter violations", "--lwc tokens", "class override" |
-| design-planning | `skills/design-planning/` | "design plan", "mockup", "component inventory", "extract brand" |
+| design | `skills/slds/design/` | "design a dashboard", "visual hierarchy", "layout", "color palette" |
+| slds-authoring | `skills/slds/authoring/` | "modal", "form", "data table", "SLDS colors", "Lightning component" |
+| slds-uplift | `skills/slds/uplift/` | "SLDS 2", "linter violations", "--lwc tokens", "class override" |
+| design-planning | `skills/slds/design-planning/` | "design plan", "mockup", "component inventory", "extract brand" |
 
 ### SLDS Key Concepts
 
