@@ -101,7 +101,7 @@ Writing to .planning/DESIGN-PLAN.md...
 ## Next Steps
 
 1. Review `.planning/DESIGN-PLAN.md`
-2. Use `slds-component-authoring` skill to build components
+2. Use `slds-authoring` skill to build components
 3. Start with Phase 1: Foundation
 ```
 

@@ -350,7 +350,7 @@ async function interactiveInstall() {
   logHeader('Installation Complete!');
   
   log('Available skills:', colors.bright);
-  log('  • slds-component-authoring - Build SLDS-compliant components');
+  log('  • slds-authoring - Build SLDS-compliant components');
   log('  • slds-uplift - Migrate from SLDS 1 to SLDS 2');
   log('  • design-planning - Create implementation specs from designs');
   console.log();

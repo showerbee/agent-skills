@@ -17,7 +17,7 @@ Migrate Lightning Web Components from SLDS 1 to SLDS 2 using the SLDS linter and
 
 ## When NOT to Use This Skill
 
-- Building new components from scratch (use `slds-component-authoring` skill)
+- Building new components from scratch (use `slds-authoring` skill)
 - Non-LWC frameworks without SLDS integration
 - Apex, SOQL, or backend code changes
 

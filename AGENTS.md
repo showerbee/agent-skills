@@ -15,7 +15,7 @@ slds-agent-kit/
 ├── CLAUDE.md               # Claude Code guidance
 ├── LICENSE                 # MIT License
 └── skills/
-    ├── slds-component-authoring/    # Component authoring skill
+    ├── authoring/                   # Component authoring skill
     │   ├── SKILL.md
     │   ├── checklists.md
     │   ├── examples.md
@@ -74,7 +74,7 @@ Links to supporting files.
 
 ### Naming Conventions
 
-- **Skill directory:** kebab-case (e.g., `slds-component-authoring`, `slds-uplift`)
+- **Skill directory:** kebab-case (e.g., `authoring`, `uplift`)
 - **SKILL.md:** Always uppercase, exact filename
 - **Supporting files:** kebab-case.md (e.g., `checklists.md`, `workflow.md`)
 - **Rule files:** kebab-case.md in `rules/` directory

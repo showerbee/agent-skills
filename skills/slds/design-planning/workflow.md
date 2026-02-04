@@ -492,7 +492,7 @@ Present appropriate next actions:
    Open `.planning/DESIGN-PLAN.md` and verify component inventory
 
 2. **Map to design system** (if using SLDS)
-   Use `slds-component-authoring` skill to implement components
+   Use `slds-authoring` skill to implement components
 
 3. **Start implementation**
    Begin with Phase 1: Foundation (design tokens)

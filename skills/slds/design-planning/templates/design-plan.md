@@ -402,7 +402,7 @@
 | Action | Description |
 |--------|-------------|
 | Extract brand tokens | Use `brand-extraction` skill if tokens not yet created |
-| Build components | Use `slds-component-authoring` skill for implementation |
+| Build components | Use `slds-authoring` skill for implementation |
 | Start Phase 1 | Begin implementing foundation tokens |
 | Review with team | Share plan for feedback |
 
@@ -416,4 +416,4 @@
 
 ---
 
-*This plan uses semantic, framework-agnostic specifications. Use the `slds-component-authoring` skill to implement components with Salesforce Lightning Design System.*
+*This plan uses semantic, framework-agnostic specifications. Use the `slds-authoring` skill to implement components with Salesforce Lightning Design System.*

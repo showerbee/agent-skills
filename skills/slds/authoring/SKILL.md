@@ -1,5 +1,5 @@
 ---
-name: slds-component-authoring
+name: slds-authoring
 description: Build SLDS-compliant LWC and web components with correct styling, accessibility, and UX patterns. Use when creating UI components (modals, forms, tables, cards, buttons), choosing between Lightning Base Components and SLDS Blueprints, applying styling hooks for theming and colors, using SLDS utilities for layout and spacing, or making components WCAG accessible. Triggers include "build a modal", "create a form", "data table", "SLDS colors", "Lightning Web Component".
 ---
 

@@ -361,7 +361,7 @@ Before completing, verify:
 ## Next Steps
 
 - Review `.planning/DESIGN-PLAN.md`
-- Use `slds-component-authoring` skill to build components
+- Use `slds-authoring` skill to build components
 - Start implementing Phase 1 (Foundation) components
 
 ───────────────────────────────────────────────────────────────

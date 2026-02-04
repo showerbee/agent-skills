@@ -249,7 +249,7 @@ role="[role]"
 |----------------|---------|
 | [Semantic name] | [SLDS component] (future) |
 
-*Note: Component implementation uses the `slds-component-authoring` skill*
+*Note: Component implementation uses the `slds-authoring` skill*
 
 ---
 
