@@ -13,6 +13,7 @@ Agent skills, commands, and rules for building with the Salesforce Lightning Des
 - [Why SLDS Agent Kit?](#why-slds-agent-kit)
 - [Available Skills](#available-skills)
 - [Quick Start](#quick-start)
+- [Commands Reference](#commands-reference)
 - [Skill Details](#skill-details)
   - [design](#design)
   - [slds-authoring](#slds-authoring)
@@ -90,7 +91,19 @@ Add the skills directory to your project knowledge, or copy individual `SKILL.md
 
 ### Usage
 
-Skills activate automatically when your request matches their description:
+**Option 1: Use Commands (Explicit)**
+
+For Cursor, Windsurf, and other agents that support commands, use slash commands for explicit skill activation:
+
+```
+/slds/uplift - Migrate components from SLDS 1 to SLDS 2
+/slds/design-planning - Analyze designs and create implementation specs
+/slds/brand-extraction - Extract brand tokens from designs or websites
+```
+
+**Option 2: Natural Language (Automatic)**
+
+Skills also activate automatically when your request matches their description:
 
 ```
 Build an SLDS-compliant data table with sorting
@@ -106,6 +119,27 @@ Upgrade this component to SLDS 2 styling hooks
 Analyze this screenshot and create a design plan
 → Activates design-planning skill
 ```
+/slds/design-planning - Analyze designs and create implementation specs
+```
+
+## Commands Reference
+
+For agents that support slash commands (Cursor, Windsurf), these provide explicit skill activation:
+
+| Command | Description | What it does |
+|---------|-------------|--------------|
+| `/slds/uplift` | SLDS 1→2 migration | Runs linter, fixes violations using rule guides, validates with context-aware hook selection |
+| `/slds/design-planning` | Design analysis | Analyzes visual input, creates component inventory, extracts tokens, produces `.planning/DESIGN-PLAN.md` |
+| `/slds/brand-extraction` | Brand token extraction | Extracts color/typography/spacing from images, URLs, CSS, or Figma, outputs to `.planning/brand/tokens.json` |
+
+**Why use commands?**
+- Explicit activation (no ambiguity)
+- Direct access to skill workflows
+- Better for complex multi-step processes
+- Recommended for uplift and planning tasks
+
+**Natural language still works:**
+You can also activate skills with natural descriptions like "upgrade to SLDS 2" or "analyze this design" - the agent will match to the appropriate skill.
 
 ## Skill Details
 
@@ -145,7 +179,8 @@ Build SLDS-compliant LWC and web components with correct styling, accessibility,
 
 ### slds-uplift
 
-**Location:** `skills/slds/uplift/SKILL.md`
+**Location:** `skills/slds/uplift/SKILL.md`  
+**Command:** `/slds/uplift`
 
 Migrate components from SLDS 1.x to SLDS 2.x using the SLDS linter and comprehensive hook selection guidance. Includes context-first methodology for choosing hooks semantically rather than by color appearance.
 
@@ -170,7 +205,8 @@ Migrate components from SLDS 1.x to SLDS 2.x using the SLDS linter and comprehen
 
 ### design-planning
 
-**Location:** `skills/slds/design-planning/SKILL.md`
+**Location:** `skills/slds/design-planning/SKILL.md`  
+**Command:** `/slds/design-planning`
 
 Create comprehensive design plans from visual inputs (screenshots, Figma files, URLs). Decomposes designs into semantic components, extracts brand tokens, and generates implementation-ready specifications.
 
@@ -194,7 +230,8 @@ Create comprehensive design plans from visual inputs (screenshots, Figma files, 
 
 ### brand-extraction
 
-**Location:** `skills/slds/brand-extraction/SKILL.md`
+**Location:** `skills/slds/brand-extraction/SKILL.md`  
+**Command:** `/slds/brand-extraction`
 
 Extract comprehensive brand design tokens from various sources: design files, websites, CSS files, or through guided questioning. Creates structured `tokens.json` for use in design planning and implementation.
 
@@ -223,7 +260,10 @@ slds-agent-kit/
 │   ├── design/           # Visual design skill
 │   ├── design-planning/  # Design analysis and planning skill
 │   └── uplift/           # SLDS 1→2 migration skill
-├── commands/             # Agent commands (Cursor, Windsurf)
+├── commands/slds/        # Slash commands for explicit skill activation
+│   ├── uplift.md         # /slds/uplift command
+│   ├── design-planning.md # /slds/design-planning command
+│   └── brand-extraction.md # /slds/brand-extraction command
 ├── bin/                  # Installation scripts
 ├── AGENTS.md             # Guidance for AI agents
 ├── CLAUDE.md             # Claude-specific guidance
@@ -236,6 +276,11 @@ Each skill directory contains:
 - `examples.md` - Complete examples (optional)
 - `rules/` - Rule-specific guidance (optional)
 - `templates/` - Output templates (optional)
+
+Each command file (`commands/slds/*.md`) provides:
+- Explicit activation via slash command
+- Reference to corresponding skill
+- Quick summary of what the command does
 
 ## Prerequisites
 
