@@ -243,5 +243,233 @@
       "value": "1536px",
       "description": "2X large screens (large desktops)"
     }
+  },
+
+  "_comment_optional": "The following sections are OPTIONAL - include only if extracted from source",
+
+  "logo": {
+    "_optional": true,
+    "primary": {
+      "url": "[URL or path to primary logo]",
+      "description": "Primary full-color logo for light backgrounds"
+    },
+    "secondary": {
+      "url": "[URL or path to secondary logo]",
+      "description": "Secondary logo variant (e.g., for dark backgrounds)"
+    },
+    "mark": {
+      "url": "[URL or path to logo mark/icon]",
+      "description": "Logomark or icon-only version"
+    },
+    "mono": {
+      "url": "[URL or path to monochrome logo]",
+      "description": "Single-color logo for restricted contexts"
+    }
+  },
+
+  "gradients": {
+    "_optional": true,
+    "primary": {
+      "value": "linear-gradient(135deg, #0070D2 0%, #1B5297 100%)",
+      "description": "Primary brand gradient"
+    },
+    "accent": {
+      "value": "linear-gradient(135deg, #FF9E2C 0%, #FF6B00 100%)",
+      "description": "Accent gradient for highlights"
+    },
+    "surface": {
+      "value": "linear-gradient(180deg, #FFFFFF 0%, #F3F3F3 100%)",
+      "description": "Subtle surface gradient"
+    }
+  },
+
+  "border-width": {
+    "_optional": true,
+    "none": {
+      "value": "0",
+      "description": "No border"
+    },
+    "thin": {
+      "value": "1px",
+      "description": "Thin border for subtle dividers"
+    },
+    "medium": {
+      "value": "2px",
+      "description": "Medium border for emphasis"
+    },
+    "thick": {
+      "value": "4px",
+      "description": "Thick border for strong emphasis"
+    }
+  },
+
+  "letter-spacing": {
+    "_optional": true,
+    "tight": {
+      "value": "-0.025em",
+      "description": "Tight tracking for large headings"
+    },
+    "normal": {
+      "value": "0",
+      "description": "Normal tracking for body text"
+    },
+    "wide": {
+      "value": "0.025em",
+      "description": "Wide tracking for small caps or labels"
+    },
+    "wider": {
+      "value": "0.05em",
+      "description": "Wider tracking for all-caps text"
+    }
+  },
+
+  "motion": {
+    "_optional": true,
+    "duration": {
+      "instant": {
+        "value": "0ms",
+        "description": "No transition"
+      },
+      "fast": {
+        "value": "150ms",
+        "description": "Fast transitions (hover states)"
+      },
+      "normal": {
+        "value": "300ms",
+        "description": "Normal transitions (most interactions)"
+      },
+      "slow": {
+        "value": "500ms",
+        "description": "Slow transitions (complex animations)"
+      }
+    },
+    "easing": {
+      "linear": {
+        "value": "linear",
+        "description": "Constant speed"
+      },
+      "ease-in": {
+        "value": "cubic-bezier(0.4, 0, 1, 1)",
+        "description": "Accelerate from zero"
+      },
+      "ease-out": {
+        "value": "cubic-bezier(0, 0, 0.2, 1)",
+        "description": "Decelerate to zero"
+      },
+      "ease-in-out": {
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "description": "Accelerate then decelerate"
+      }
+    }
+  },
+
+  "opacity": {
+    "_optional": true,
+    "0": {
+      "value": "0",
+      "description": "Fully transparent"
+    },
+    "10": {
+      "value": "0.1",
+      "description": "Very faint"
+    },
+    "25": {
+      "value": "0.25",
+      "description": "Light overlay"
+    },
+    "50": {
+      "value": "0.5",
+      "description": "Half opacity"
+    },
+    "75": {
+      "value": "0.75",
+      "description": "Mostly visible"
+    },
+    "100": {
+      "value": "1",
+      "description": "Fully opaque"
+    }
+  },
+
+  "icons": {
+    "_optional": true,
+    "style": {
+      "value": "outlined",
+      "description": "Icon style preference (outlined, filled, duotone)"
+    },
+    "sizes": {
+      "xs": {
+        "value": "12px",
+        "description": "Extra small icons"
+      },
+      "sm": {
+        "value": "16px",
+        "description": "Small icons (inline with text)"
+      },
+      "md": {
+        "value": "24px",
+        "description": "Medium icons (buttons, inputs)"
+      },
+      "lg": {
+        "value": "32px",
+        "description": "Large icons (feature highlights)"
+      },
+      "xl": {
+        "value": "48px",
+        "description": "Extra large icons (hero sections)"
+      }
+    }
+  },
+
+  "z-index": {
+    "_optional": true,
+    "base": {
+      "value": "0",
+      "description": "Default stacking"
+    },
+    "dropdown": {
+      "value": "100",
+      "description": "Dropdowns and popovers"
+    },
+    "sticky": {
+      "value": "200",
+      "description": "Sticky headers"
+    },
+    "overlay": {
+      "value": "300",
+      "description": "Overlay backgrounds"
+    },
+    "modal": {
+      "value": "400",
+      "description": "Modal dialogs"
+    },
+    "toast": {
+      "value": "500",
+      "description": "Toast notifications"
+    }
+  },
+
+  "aspect-ratio": {
+    "_optional": true,
+    "square": {
+      "value": "1 / 1",
+      "description": "Square (1:1)"
+    },
+    "video": {
+      "value": "16 / 9",
+      "description": "Widescreen video (16:9)"
+    },
+    "photo": {
+      "value": "4 / 3",
+      "description": "Standard photo (4:3)"
+    },
+    "portrait": {
+      "value": "3 / 4",
+      "description": "Portrait orientation (3:4)"
+    },
+    "cinema": {
+      "value": "21 / 9",
+      "description": "Cinematic ultra-wide (21:9)"
+    }
   }
 }

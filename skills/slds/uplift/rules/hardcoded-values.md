@@ -80,6 +80,12 @@ explore_slds_styling({ prefix: '--slds-g-spacing-' })
 explore_slds_styling({ search: 'font' })
 ```
 
+**For detailed hook selection guidance**, see [hooks-decision-guide.md](../hooks-decision-guide.md), which covers:
+- Context-first methodology (inspect HTML before choosing)
+- Surface vs container decision logic
+- Background-foreground pairing rules
+- Common anti-patterns to avoid
+
 ---
 
 ## Color Hooks Quick Reference

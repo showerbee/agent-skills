@@ -85,6 +85,71 @@ This skill extracts the following brand elements:
 
 ---
 
+## Optional Token Categories
+
+The following categories are extracted when available in the source. Not all sources will contain these elements.
+
+### Logo (Optional)
+
+| Variant | Purpose |
+|---------|---------|
+| **primary** | Full-color logo for light backgrounds |
+| **secondary** | Alternative version (dark backgrounds) |
+| **mark** | Icon-only logomark |
+| **mono** | Single-color version |
+
+### Gradients (Optional)
+
+| Category | Tokens | Purpose |
+|----------|--------|---------|
+| **Named** | primary, accent, surface | Brand gradient definitions |
+
+### Border Width (Optional)
+
+| Category | Tokens | Purpose |
+|----------|--------|---------|
+| **Scale** | none, thin, medium, thick | Stroke thickness |
+
+### Letter Spacing (Optional)
+
+| Category | Tokens | Purpose |
+|----------|--------|---------|
+| **Scale** | tight, normal, wide, wider | Text tracking values |
+
+### Motion (Optional)
+
+| Category | Tokens | Purpose |
+|----------|--------|---------|
+| **Duration** | instant, fast, normal, slow | Transition timing |
+| **Easing** | linear, ease-in, ease-out, ease-in-out | Animation curves |
+
+### Opacity (Optional)
+
+| Category | Tokens | Purpose |
+|----------|--------|---------|
+| **Scale** | 0, 10, 25, 50, 75, 100 | Transparency levels |
+
+### Icons (Optional)
+
+| Category | Tokens | Purpose |
+|----------|--------|---------|
+| **Style** | outlined, filled, duotone | Icon style preference |
+| **Sizes** | xs, sm, md, lg, xl | Icon dimensions |
+
+### Z-Index (Optional)
+
+| Category | Tokens | Purpose |
+|----------|--------|---------|
+| **Layers** | base, dropdown, sticky, overlay, modal, toast | Stacking order |
+
+### Aspect Ratio (Optional)
+
+| Category | Tokens | Purpose |
+|----------|--------|---------|
+| **Ratios** | square, video, photo, portrait, cinema | Common proportions |
+
+---
+
 ## Extraction Sources
 
 | Source | Best For | Method |
@@ -153,6 +218,21 @@ Use AskQuestion:
 - "Re-extract" — Try extraction again with different source
 
 ### Phase 5: Generate Output
+
+Write tokens to `.planning/brand/tokens.json`.
+
+### Phase 6: Generate Brand Sheet
+
+Generate a visual HTML brand sheet at `.planning/brand/brand-sheet.html`:
+
+- Reads the generated `tokens.json`
+- Renders all token categories visually
+- Only includes sections for tokens that exist
+- Self-contained HTML (no external dependencies)
+
+See [templates/brand-sheet.html](templates/brand-sheet.html) for the template.
+
+### Phase 7: Present Results
 
 Write tokens to `.planning/brand/tokens.json`:
 
@@ -225,13 +305,14 @@ Write tokens to `.planning/brand/tokens.json`:
 
 Optionally generate `.planning/brand/tokens.css` if user requests CSS output.
 
-### Phase 6: Present Results
+### Phase 8: Present Results
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
  BRAND ► TOKENS EXTRACTED ✓
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+## Core Tokens
 | Category | Count |
 |----------|-------|
 | Colors | 14 |
@@ -240,10 +321,23 @@ Optionally generate `.planning/brand/tokens.css` if user requests CSS output.
 | Radius | 6 |
 | Shadows | 4 |
 
+## Optional Tokens (if extracted)
+| Category | Count |
+|----------|-------|
+| Logo | 2 |
+| Gradients | 3 |
+| Border Width | 4 |
+| Letter Spacing | 4 |
+| Motion | 8 |
+
+## Artifacts
 | Artifact | Location |
 |----------|----------|
 | Token JSON | .planning/brand/tokens.json |
-| Token CSS | .planning/brand/tokens.css |
+| Brand Sheet | .planning/brand/brand-sheet.html |
+| Token CSS | .planning/brand/tokens.css (optional) |
+
+Open `brand-sheet.html` in a browser to preview your brand.
 ```
 
 ---
@@ -257,8 +351,10 @@ Before completing, verify:
 - [ ] All color categories extracted (brand, surface, text, feedback)
 - [ ] Typography tokens extracted (families, sizes, weights)
 - [ ] Spacing scale established
+- [ ] Optional tokens extracted where available (logo, gradients, motion, etc.)
 - [ ] Tokens reviewed and confirmed by user
 - [ ] `tokens.json` written with complete structure
+- [ ] `brand-sheet.html` generated
 - [ ] `tokens.css` generated (if requested)
 - [ ] Next steps presented
 

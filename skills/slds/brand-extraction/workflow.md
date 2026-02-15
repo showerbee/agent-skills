@@ -661,3 +661,272 @@ Follow consistent naming for interoperability:
 
 --shadow-md
 ```
+
+---
+
+## Optional Token Extraction
+
+These tokens are extracted opportunistically when source materials contain them. They are NOT required and should only be included when clearly present.
+
+### Logo Extraction
+
+**From Image/Screenshot:**
+- Look for logo in header area or brand guidelines
+- Note if multiple variants visible (full color, mono, icon-only)
+- Cannot extract actual files—note presence and describe for manual follow-up
+
+**From Website:**
+- Check `<link rel="icon">` for favicon/mark
+- Look for `.logo`, `#logo`, or `[class*="logo"]` elements
+- Extract `src` attributes from logo images
+
+**From Brand Guidelines PDF:**
+- Look for "Logo Usage" or "Logo Variants" sections
+- Note available variants (primary, secondary, mono, mark)
+
+**Manual Entry:**
+```
+header: "Logo Assets"
+question: "Do you have logo files to include?"
+options:
+  - label: "Yes, I'll provide URLs/paths"
+    description: "I have accessible logo files"
+  - label: "Skip for now"
+    description: "Add logos later"
+```
+
+If yes, ask for:
+- Primary logo URL/path
+- Secondary/dark variant (optional)
+- Icon/mark version (optional)
+- Monochrome version (optional)
+
+### Gradient Extraction
+
+**From Image/Screenshot:**
+
+Add to Color Extraction Agent prompt:
+```
+**6. Gradients (if present):**
+- Look for gradient backgrounds or elements
+- Identify direction (linear: angle, radial: center)
+- Note color stops and positions
+- Name semantically (primary-gradient, accent-gradient, surface-gradient)
+```
+
+**From CSS:**
+
+Look for patterns:
+```
+background: linear-gradient(...)
+background: radial-gradient(...)
+--gradient-*
+```
+
+**Manual Entry:**
+```
+header: "Gradients"
+question: "Does your brand use any gradients?"
+options:
+  - label: "Yes"
+    description: "I'll provide gradient definitions"
+  - label: "No"
+    description: "Skip gradients"
+```
+
+### Border Width Extraction
+
+**From Image/Screenshot:**
+
+Add to Spacing Agent prompt:
+```
+**4. Border Widths (if distinguishable):**
+- Thin borders (~1px) for subtle dividers
+- Medium borders (~2px) for emphasis
+- Thick borders (~4px) for strong accents
+```
+
+**From CSS:**
+Look for:
+```
+border-width: *
+--border-width-*
+```
+
+**Manual Entry:**
+```
+header: "Border Style"
+question: "What border widths does your design use?"
+options:
+  - label: "Standard (1px)"
+    description: "Single weight for all borders"
+  - label: "Varied"
+    description: "Multiple border weights (1px, 2px, etc.)"
+  - label: "Skip"
+    description: "Use defaults"
+```
+
+### Letter Spacing Extraction
+
+**From Image/Screenshot:**
+
+Add to Typography Agent prompt:
+```
+**5. Letter Spacing:**
+- Tight tracking on large headings (negative spacing)
+- Normal tracking on body text
+- Wide tracking on small caps, labels, or buttons
+- Note any ALL CAPS text with modified spacing
+```
+
+**From CSS:**
+Look for:
+```
+letter-spacing: *
+--letter-spacing-*
+--tracking-*
+```
+
+### Motion/Animation Extraction
+
+**From Website (best source):**
+
+Use browser console:
+```javascript
+// Extract transition properties
+const allElements = document.querySelectorAll('*');
+const transitions = new Set();
+allElements.forEach(el => {
+  const style = getComputedStyle(el);
+  if (style.transition !== 'all 0s ease 0s') {
+    transitions.add(style.transition);
+  }
+});
+console.log([...transitions]);
+```
+
+Look for:
+```
+transition: * 150ms ease-out
+transition-duration: *
+--duration-*
+--ease-*
+```
+
+**From CSS:**
+Look for patterns:
+```css
+transition: * 150ms *
+transition: * 300ms *
+--transition-fast
+--animation-duration
+cubic-bezier(...)
+```
+
+**Manual Entry:**
+```
+header: "Animation Style"
+question: "How should UI animations feel?"
+options:
+  - label: "Snappy"
+    description: "Fast 150ms transitions"
+  - label: "Smooth"
+    description: "Standard 300ms transitions"
+  - label: "Deliberate"
+    description: "Slower 500ms transitions"
+  - label: "Skip"
+    description: "Use defaults"
+```
+
+### Icon Style Detection
+
+**From Image/Screenshot:**
+
+Look for icons and note:
+- Style: outlined (stroked), filled (solid), duotone
+- Consistent sizing patterns
+- Icon library hints (Phosphor, Heroicons, etc.)
+
+**From Website:**
+
+Check for icon libraries:
+- Font Awesome class patterns (`fa-*`)
+- Material Icons
+- SVG sprite references
+- Icon component patterns
+
+### Z-Index Extraction
+
+**From Website:**
+
+```javascript
+// Extract z-index values
+const allElements = document.querySelectorAll('*');
+const zIndexes = new Map();
+allElements.forEach(el => {
+  const z = getComputedStyle(el).zIndex;
+  if (z !== 'auto' && parseInt(z) > 0) {
+    zIndexes.set(el.className || el.tagName, parseInt(z));
+  }
+});
+console.log(Object.fromEntries([...zIndexes].sort((a, b) => a[1] - b[1])));
+```
+
+**Default scale (rarely needs customization):**
+- base: 0
+- dropdown: 100
+- sticky: 200
+- overlay: 300
+- modal: 400
+- toast: 500
+
+### Aspect Ratio Extraction
+
+**From Image/Screenshot:**
+
+Look for:
+- Image containers with consistent proportions
+- Video embeds (typically 16:9)
+- Card layouts with fixed ratios
+- Avatar/profile images (typically 1:1)
+
+**Usually use defaults unless specific ratios are evident.**
+
+---
+
+## Brand Sheet Generation
+
+After tokens are confirmed and saved, generate the visual brand sheet.
+
+### Generation Steps
+
+1. **Read tokens.json** - Load the saved token configuration
+
+2. **Determine sections** - Only include sections for token categories that exist:
+   ```
+   if (tokens.colors) → render color palette section
+   if (tokens.logo) → render logo section
+   if (tokens.gradients) → render gradients section
+   // etc.
+   ```
+
+3. **Generate HTML** - Use the template at `templates/brand-sheet.html`
+
+4. **Write file** - Save to `.planning/brand/brand-sheet.html`
+
+### Brand Sheet Sections
+
+The brand sheet should include these sections (when tokens exist):
+
+1. **Header** - Brand name, generation date, source
+2. **Logo** - Display logo variants if provided
+3. **Colors** - Swatches grouped by category with labels and values
+4. **Typography** - Live text samples at each size/weight
+5. **Spacing** - Visual blocks showing the spacing scale
+6. **Border Radius** - Example shapes demonstrating each radius
+7. **Shadows** - Cards showing elevation levels
+8. **Gradients** - Gradient swatches (if extracted)
+9. **Border Widths** - Line samples at each width (if extracted)
+10. **Motion** - Animation previews with timing info (if extracted)
+
+See [templates/brand-sheet.html](templates/brand-sheet.html) for the complete template.

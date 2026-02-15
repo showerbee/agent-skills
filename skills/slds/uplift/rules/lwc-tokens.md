@@ -47,6 +47,12 @@ If linter gives MULTIPLE options → Use context to choose:
 | **Surface** | Option 1 (surface) | Page backgrounds, modals, popovers, panels |
 | **Container** | Option 2 (container) | Cards, tiles, list items, nested elements |
 
+**For detailed context determination**, see [hooks-decision-guide.md](../hooks-decision-guide.md), which provides:
+- Context-first methodology (HTML/ARIA inspection order)
+- Surface vs container detailed decision trees
+- HTML nesting depth → hook level mapping
+- Edge cases and examples
+
 ---
 
 ## Context Decision Guide

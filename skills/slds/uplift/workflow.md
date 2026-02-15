@@ -122,6 +122,7 @@ Note:
 2. **Choose based on context**:
    - Surface (option 1): Page backgrounds, modals, popovers
    - Container (option 2): Cards, tiles, nested elements
+   - **See [hooks-decision-guide.md](hooks-decision-guide.md) for detailed decision logic**
 
 3. **Apply with fallback**:
    ```css
@@ -145,6 +146,7 @@ Note:
    explore_slds_styling({ search: 'surface' })
    explore_slds_styling({ prefix: '--slds-g-spacing-' })
    ```
+   - **See [hooks-decision-guide.md](hooks-decision-guide.md) for comprehensive hook selection guidance**
 
 3. **Apply with fallback**:
    ```css
@@ -257,7 +259,11 @@ Use context to choose:
 - **Surface**: Page backgrounds, modals, popovers, panels
 - **Container**: Cards, tiles, list items, nested elements
 
-See [rules/lwc-tokens.md](rules/lwc-tokens.md) for detailed guidance.
+**For comprehensive decision guidance**, see [hooks-decision-guide.md](hooks-decision-guide.md), which includes:
+- Context-first inspection methodology
+- Surface vs container detailed decision trees
+- Background-foreground pairing rules
+- HTML context examples
 
 ### Component Styling Looks Different
 

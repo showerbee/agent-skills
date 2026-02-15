@@ -166,6 +166,25 @@ See [rules/hardcoded-values.md](rules/hardcoded-values.md) for complete guidance
 
 ---
 
+## Choosing the Right Hook
+
+When the linter suggests multiple hook options or you need to replace hardcoded values, use the **[Hooks Decision Guide](hooks-decision-guide.md)** for comprehensive guidance on:
+
+- **Context-first methodology** - How to inspect HTML/ARIA before choosing hooks
+- **Hook selection priority** - Which hook family to try first
+- **Surface vs Container** - Detailed decision logic for background hooks
+- **Background-foreground pairing** - Which foreground hooks go with which backgrounds
+- **Common anti-patterns** - What agents commonly get wrong
+
+**Quick tips:**
+- Always inspect HTML context before choosing a hook
+- Choose by semantic meaning, not color appearance
+- Use surface hooks for stacking contexts (pages, modals, overlays)
+- Use container hooks for elements within a surface (cards, tiles, panels)
+- Pair background and foreground hooks from the same family
+
+See [hooks-decision-guide.md](hooks-decision-guide.md) for detailed decision trees and examples.
+
 ## Using MCP Tools
 
 When fixing violations, use these existing MCP tools for help:
@@ -311,6 +330,7 @@ Use exact component name in camelCase:
 
 ## Additional Resources
 
+- **[Hooks Decision Guide](hooks-decision-guide.md)** - Comprehensive guide for choosing the right styling hooks
 - [Detailed Workflow](workflow.md) - Step-by-step process
 - [Examples by Violation Type](examples.md) - Before/after examples
 - [SLDS Linter Documentation](https://developer.salesforce.com/docs/platform/slds-linter/guide)

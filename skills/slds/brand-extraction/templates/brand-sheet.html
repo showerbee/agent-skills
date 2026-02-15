@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brand Sheet - {{BRAND_NAME}}</title>
+  <style>
+    /* ========================================
+       Brand Sheet Styles
+       Generated: {{GENERATED_DATE}}
+       Source: {{SOURCE}}
+       ======================================== */
+
+    :root {
+      /* Base tokens for the brand sheet itself */
+      --sheet-bg: #ffffff;
+      --sheet-surface: #f8f9fa;
+      --sheet-border: #e9ecef;
+      --sheet-text: #212529;
+      --sheet-text-muted: #6c757d;
+      --sheet-radius: 8px;
+      --sheet-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--sheet-bg);
+      color: var(--sheet-text);
+      line-height: 1.5;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .brand-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--sheet-border);
+    }
+
+    .brand-header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .brand-header .meta {
+      color: var(--sheet-text-muted);
+      font-size: 0.875rem;
+    }
+
+    /* Section styling */
+    .section {
+      margin-bottom: 3rem;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--sheet-border);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section-title .badge {
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.125rem 0.5rem;
+      background: var(--sheet-surface);
+      border-radius: 9999px;
+      color: var(--sheet-text-muted);
+    }
+
+    .subsection {
+      margin-bottom: 1.5rem;
+    }
+
+    .subsection-title {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--sheet-text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Logo section */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .logo-item {
+      background: var(--sheet-surface);
+      border: 1px solid var(--sheet-border);
+      border-radius: var(--sheet-radius);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .logo-item img {
+      max-width: 100%;
+      max-height: 80px;
+      margin-bottom: 1rem;
+    }
+
+    .logo-item.dark {
+      background: #1a1a1a;
+    }
+
+    .logo-item .label {
+      font-size: 0.75rem;
+      color: var(--sheet-text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .logo-item.dark .label {
+      color: #9ca3af;
+    }
+
+    /* Color swatches */
+    .color-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 1rem;
+    }
+
+    .color-swatch {
+      background: var(--sheet-bg);
+      border: 1px solid var(--sheet-border);
+      border-radius: var(--sheet-radius);
+      overflow: hidden;
+    }
+
+    .color-swatch .preview {
+      height: 80px;
+      position: relative;
+    }
+
+    .color-swatch .preview.checkerboard {
+      background-image:
+        linear-gradient(45deg, #ccc 25%, transparent 25%),
+        linear-gradient(-45deg, #ccc 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #ccc 75%),
+        linear-gradient(-45deg, transparent 75%, #ccc 75%);
+      background-size: 10px 10px;
+      background-position: 0 0, 0 5px, 5px -5px, -5px 0px;
+    }
+
+    .color-swatch .preview .fill {
+      position: absolute;
+      inset: 0;
+    }
+
+    .color-swatch .info {
+      padding: 0.75rem;
+    }
+
+    .color-swatch .name {
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .color-swatch .value {
+      font-size: 0.75rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+    }
+
+    /* Typography samples */
+    .typography-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .type-sample {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.75rem;
+      background: var(--sheet-surface);
+      border-radius: var(--sheet-radius);
+    }
+
+    .type-sample .label {
+      flex: 0 0 80px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--sheet-text-muted);
+      text-transform: uppercase;
+    }
+
+    .type-sample .preview {
+      flex: 1;
+    }
+
+    .type-sample .meta {
+      flex: 0 0 120px;
+      text-align: right;
+      font-size: 0.75rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+    }
+
+    /* Font family samples */
+    .font-family-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+
+    .font-family-sample {
+      background: var(--sheet-surface);
+      border-radius: var(--sheet-radius);
+      padding: 1.5rem;
+    }
+
+    .font-family-sample .label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--sheet-text-muted);
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .font-family-sample .preview {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .font-family-sample .stack {
+      font-size: 0.75rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+      word-break: break-all;
+    }
+
+    /* Spacing scale */
+    .spacing-scale {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .spacing-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .spacing-item .label {
+      flex: 0 0 60px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--sheet-text-muted);
+      text-transform: uppercase;
+    }
+
+    .spacing-item .bar {
+      height: 24px;
+      background: {{PRIMARY_COLOR}};
+      border-radius: 4px;
+      opacity: 0.8;
+    }
+
+    .spacing-item .value {
+      flex: 0 0 60px;
+      font-size: 0.75rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+    }
+
+    /* Border radius samples */
+    .radius-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      align-items: end;
+    }
+
+    .radius-item {
+      text-align: center;
+    }
+
+    .radius-item .preview {
+      width: 80px;
+      height: 80px;
+      background: {{PRIMARY_COLOR}};
+      margin-bottom: 0.5rem;
+      opacity: 0.8;
+    }
+
+    .radius-item .label {
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .radius-item .value {
+      font-size: 0.75rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+    }
+
+    /* Shadow samples */
+    .shadow-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      padding: 2rem 0;
+    }
+
+    .shadow-item {
+      text-align: center;
+    }
+
+    .shadow-item .preview {
+      width: 100%;
+      height: 100px;
+      background: white;
+      border-radius: var(--sheet-radius);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sheet-text-muted);
+      font-size: 0.875rem;
+    }
+
+    .shadow-item .label {
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .shadow-item .value {
+      font-size: 0.625rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+      word-break: break-all;
+      max-width: 200px;
+      margin: 0.25rem auto 0;
+    }
+
+    /* Gradient samples */
+    .gradient-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .gradient-item {
+      border-radius: var(--sheet-radius);
+      overflow: hidden;
+      border: 1px solid var(--sheet-border);
+    }
+
+    .gradient-item .preview {
+      height: 100px;
+    }
+
+    .gradient-item .info {
+      padding: 0.75rem;
+      background: var(--sheet-bg);
+    }
+
+    .gradient-item .name {
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .gradient-item .value {
+      font-size: 0.625rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+      word-break: break-all;
+    }
+
+    /* Border width samples */
+    .border-width-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .border-width-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .border-width-item .label {
+      flex: 0 0 80px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .border-width-item .preview {
+      flex: 1;
+      border-top-style: solid;
+      border-top-color: var(--sheet-text);
+    }
+
+    .border-width-item .value {
+      flex: 0 0 60px;
+      font-size: 0.75rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+    }
+
+    /* Motion samples */
+    .motion-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .motion-item {
+      background: var(--sheet-surface);
+      border-radius: var(--sheet-radius);
+      padding: 1.5rem;
+    }
+
+    .motion-item .label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .motion-item .preview-container {
+      height: 40px;
+      background: var(--sheet-border);
+      border-radius: 4px;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 0.75rem;
+    }
+
+    .motion-item .preview-ball {
+      width: 32px;
+      height: 32px;
+      background: {{PRIMARY_COLOR}};
+      border-radius: 50%;
+      position: absolute;
+      top: 4px;
+      left: 4px;
+    }
+
+    .motion-item:hover .preview-ball {
+      left: calc(100% - 36px);
+    }
+
+    .motion-item .value {
+      font-size: 0.75rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+    }
+
+    /* Letter spacing samples */
+    .letter-spacing-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .letter-spacing-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.75rem;
+      background: var(--sheet-surface);
+      border-radius: var(--sheet-radius);
+    }
+
+    .letter-spacing-item .label {
+      flex: 0 0 80px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--sheet-text-muted);
+    }
+
+    .letter-spacing-item .preview {
+      flex: 1;
+      font-size: 1.125rem;
+      text-transform: uppercase;
+    }
+
+    .letter-spacing-item .value {
+      flex: 0 0 80px;
+      text-align: right;
+      font-size: 0.75rem;
+      font-family: ui-monospace, monospace;
+      color: var(--sheet-text-muted);
+    }
+
+    /* Utility classes */
+    .hidden {
+      display: none !important;
+    }
+
+    /* Print styles */
+    @media print {
+      body {
+        padding: 0;
+      }
+
+      .section {
+        break-inside: avoid;
+      }
+
+      .motion-item .preview-ball {
+        left: 4px !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="brand-header">
+    <h1>{{BRAND_NAME}}</h1>
+    <p class="meta">
+      Brand Sheet &bull; Generated {{GENERATED_DATE}} &bull; Source: {{SOURCE}}
+    </p>
+  </header>
+
+  <!-- LOGO SECTION -->
+  <!-- {{#LOGO}} -->
+  <section class="section" id="logo-section">
+    <h2 class="section-title">Logo</h2>
+    <div class="logo-grid">
+      <!-- {{#LOGO_PRIMARY}} -->
+      <div class="logo-item">
+        <img src="{{LOGO_PRIMARY_URL}}" alt="Primary Logo">
+        <div class="label">Primary</div>
+      </div>
+      <!-- {{/LOGO_PRIMARY}} -->
+      <!-- {{#LOGO_SECONDARY}} -->
+      <div class="logo-item dark">
+        <img src="{{LOGO_SECONDARY_URL}}" alt="Secondary Logo">
+        <div class="label">Secondary / Dark</div>
+      </div>
+      <!-- {{/LOGO_SECONDARY}} -->
+      <!-- {{#LOGO_MARK}} -->
+      <div class="logo-item">
+        <img src="{{LOGO_MARK_URL}}" alt="Logo Mark">
+        <div class="label">Mark / Icon</div>
+      </div>
+      <!-- {{/LOGO_MARK}} -->
+      <!-- {{#LOGO_MONO}} -->
+      <div class="logo-item">
+        <img src="{{LOGO_MONO_URL}}" alt="Monochrome Logo">
+        <div class="label">Monochrome</div>
+      </div>
+      <!-- {{/LOGO_MONO}} -->
+    </div>
+  </section>
+  <!-- {{/LOGO}} -->
+
+  <!-- COLORS SECTION -->
+  <!-- {{#COLORS}} -->
+  <section class="section" id="colors-section">
+    <h2 class="section-title">Colors <span class="badge">{{COLOR_COUNT}} tokens</span></h2>
+
+    <!-- Brand Colors -->
+    <div class="subsection">
+      <h3 class="subsection-title">Brand</h3>
+      <div class="color-grid">
+        <!-- {{#COLOR_PRIMARY}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_PRIMARY}};"></div></div>
+          <div class="info">
+            <div class="name">Primary</div>
+            <div class="value">{{COLOR_PRIMARY}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_PRIMARY}} -->
+        <!-- {{#COLOR_SECONDARY}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_SECONDARY}};"></div></div>
+          <div class="info">
+            <div class="name">Secondary</div>
+            <div class="value">{{COLOR_SECONDARY}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_SECONDARY}} -->
+        <!-- {{#COLOR_ACCENT}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_ACCENT}};"></div></div>
+          <div class="info">
+            <div class="name">Accent</div>
+            <div class="value">{{COLOR_ACCENT}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_ACCENT}} -->
+      </div>
+    </div>
+
+    <!-- Surface Colors -->
+    <div class="subsection">
+      <h3 class="subsection-title">Surfaces</h3>
+      <div class="color-grid">
+        <!-- {{#COLOR_SURFACE_1}} -->
+        <div class="color-swatch">
+          <div class="preview checkerboard"><div class="fill" style="background: {{COLOR_SURFACE_1}};"></div></div>
+          <div class="info">
+            <div class="name">Surface 1</div>
+            <div class="value">{{COLOR_SURFACE_1}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_SURFACE_1}} -->
+        <!-- {{#COLOR_SURFACE_2}} -->
+        <div class="color-swatch">
+          <div class="preview checkerboard"><div class="fill" style="background: {{COLOR_SURFACE_2}};"></div></div>
+          <div class="info">
+            <div class="name">Surface 2</div>
+            <div class="value">{{COLOR_SURFACE_2}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_SURFACE_2}} -->
+        <!-- {{#COLOR_SURFACE_3}} -->
+        <div class="color-swatch">
+          <div class="preview checkerboard"><div class="fill" style="background: {{COLOR_SURFACE_3}};"></div></div>
+          <div class="info">
+            <div class="name">Surface 3</div>
+            <div class="value">{{COLOR_SURFACE_3}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_SURFACE_3}} -->
+      </div>
+    </div>
+
+    <!-- Text Colors -->
+    <div class="subsection">
+      <h3 class="subsection-title">Text</h3>
+      <div class="color-grid">
+        <!-- {{#COLOR_ON_SURFACE_1}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_ON_SURFACE_1}};"></div></div>
+          <div class="info">
+            <div class="name">On Surface 1</div>
+            <div class="value">{{COLOR_ON_SURFACE_1}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_ON_SURFACE_1}} -->
+        <!-- {{#COLOR_ON_SURFACE_2}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_ON_SURFACE_2}};"></div></div>
+          <div class="info">
+            <div class="name">On Surface 2</div>
+            <div class="value">{{COLOR_ON_SURFACE_2}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_ON_SURFACE_2}} -->
+        <!-- {{#COLOR_ON_SURFACE_3}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_ON_SURFACE_3}};"></div></div>
+          <div class="info">
+            <div class="name">On Surface 3</div>
+            <div class="value">{{COLOR_ON_SURFACE_3}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_ON_SURFACE_3}} -->
+      </div>
+    </div>
+
+    <!-- Feedback Colors -->
+    <div class="subsection">
+      <h3 class="subsection-title">Feedback</h3>
+      <div class="color-grid">
+        <!-- {{#COLOR_SUCCESS}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_SUCCESS}};"></div></div>
+          <div class="info">
+            <div class="name">Success</div>
+            <div class="value">{{COLOR_SUCCESS}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_SUCCESS}} -->
+        <!-- {{#COLOR_WARNING}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_WARNING}};"></div></div>
+          <div class="info">
+            <div class="name">Warning</div>
+            <div class="value">{{COLOR_WARNING}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_WARNING}} -->
+        <!-- {{#COLOR_ERROR}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_ERROR}};"></div></div>
+          <div class="info">
+            <div class="name">Error</div>
+            <div class="value">{{COLOR_ERROR}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_ERROR}} -->
+        <!-- {{#COLOR_INFO}} -->
+        <div class="color-swatch">
+          <div class="preview"><div class="fill" style="background: {{COLOR_INFO}};"></div></div>
+          <div class="info">
+            <div class="name">Info</div>
+            <div class="value">{{COLOR_INFO}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_INFO}} -->
+      </div>
+    </div>
+
+    <!-- Border Colors -->
+    <div class="subsection">
+      <h3 class="subsection-title">Borders</h3>
+      <div class="color-grid">
+        <!-- {{#COLOR_BORDER}} -->
+        <div class="color-swatch">
+          <div class="preview checkerboard"><div class="fill" style="background: {{COLOR_BORDER}};"></div></div>
+          <div class="info">
+            <div class="name">Border</div>
+            <div class="value">{{COLOR_BORDER}}</div>
+          </div>
+        </div>
+        <!-- {{/COLOR_BORDER}} -->
+      </div>
+    </div>
+  </section>
+  <!-- {{/COLORS}} -->
+
+  <!-- GRADIENTS SECTION -->
+  <!-- {{#GRADIENTS}} -->
+  <section class="section" id="gradients-section">
+    <h2 class="section-title">Gradients <span class="badge">optional</span></h2>
+    <div class="gradient-grid">
+      {{GRADIENT_ITEMS}}
+    </div>
+  </section>
+  <!-- {{/GRADIENTS}} -->
+
+  <!-- TYPOGRAPHY SECTION -->
+  <!-- {{#TYPOGRAPHY}} -->
+  <section class="section" id="typography-section">
+    <h2 class="section-title">Typography <span class="badge">{{TYPOGRAPHY_COUNT}} tokens</span></h2>
+
+    <!-- Font Families -->
+    <div class="subsection">
+      <h3 class="subsection-title">Font Families</h3>
+      <div class="font-family-grid">
+        <!-- {{#FONT_FAMILY_BASE}} -->
+        <div class="font-family-sample">
+          <div class="label">Base</div>
+          <div class="preview" style="font-family: {{FONT_FAMILY_BASE}};">The quick brown fox jumps over the lazy dog</div>
+          <div class="stack">{{FONT_FAMILY_BASE}}</div>
+        </div>
+        <!-- {{/FONT_FAMILY_BASE}} -->
+        <!-- {{#FONT_FAMILY_HEADING}} -->
+        <div class="font-family-sample">
+          <div class="label">Heading</div>
+          <div class="preview" style="font-family: {{FONT_FAMILY_HEADING}};">The quick brown fox jumps over the lazy dog</div>
+          <div class="stack">{{FONT_FAMILY_HEADING}}</div>
+        </div>
+        <!-- {{/FONT_FAMILY_HEADING}} -->
+        <!-- {{#FONT_FAMILY_MONO}} -->
+        <div class="font-family-sample">
+          <div class="label">Mono</div>
+          <div class="preview" style="font-family: {{FONT_FAMILY_MONO}};">const code = "example";</div>
+          <div class="stack">{{FONT_FAMILY_MONO}}</div>
+        </div>
+        <!-- {{/FONT_FAMILY_MONO}} -->
+      </div>
+    </div>
+
+    <!-- Font Sizes -->
+    <div class="subsection">
+      <h3 class="subsection-title">Type Scale</h3>
+      <div class="typography-grid">
+        {{FONT_SIZE_ITEMS}}
+      </div>
+    </div>
+
+    <!-- Font Weights -->
+    <div class="subsection">
+      <h3 class="subsection-title">Font Weights</h3>
+      <div class="typography-grid">
+        {{FONT_WEIGHT_ITEMS}}
+      </div>
+    </div>
+  </section>
+  <!-- {{/TYPOGRAPHY}} -->
+
+  <!-- LETTER SPACING SECTION -->
+  <!-- {{#LETTER_SPACING}} -->
+  <section class="section" id="letter-spacing-section">
+    <h2 class="section-title">Letter Spacing <span class="badge">optional</span></h2>
+    <div class="letter-spacing-grid">
+      {{LETTER_SPACING_ITEMS}}
+    </div>
+  </section>
+  <!-- {{/LETTER_SPACING}} -->
+
+  <!-- SPACING SECTION -->
+  <!-- {{#SPACING}} -->
+  <section class="section" id="spacing-section">
+    <h2 class="section-title">Spacing <span class="badge">{{SPACING_COUNT}} tokens</span></h2>
+    <div class="spacing-scale">
+      {{SPACING_ITEMS}}
+    </div>
+  </section>
+  <!-- {{/SPACING}} -->
+
+  <!-- BORDER RADIUS SECTION -->
+  <!-- {{#RADIUS}} -->
+  <section class="section" id="radius-section">
+    <h2 class="section-title">Border Radius <span class="badge">{{RADIUS_COUNT}} tokens</span></h2>
+    <div class="radius-grid">
+      {{RADIUS_ITEMS}}
+    </div>
+  </section>
+  <!-- {{/RADIUS}} -->
+
+  <!-- BORDER WIDTH SECTION -->
+  <!-- {{#BORDER_WIDTH}} -->
+  <section class="section" id="border-width-section">
+    <h2 class="section-title">Border Width <span class="badge">optional</span></h2>
+    <div class="border-width-grid">
+      {{BORDER_WIDTH_ITEMS}}
+    </div>
+  </section>
+  <!-- {{/BORDER_WIDTH}} -->
+
+  <!-- SHADOWS SECTION -->
+  <!-- {{#SHADOWS}} -->
+  <section class="section" id="shadows-section">
+    <h2 class="section-title">Shadows <span class="badge">{{SHADOW_COUNT}} tokens</span></h2>
+    <div class="shadow-grid">
+      {{SHADOW_ITEMS}}
+    </div>
+  </section>
+  <!-- {{/SHADOWS}} -->
+
+  <!-- MOTION SECTION -->
+  <!-- {{#MOTION}} -->
+  <section class="section" id="motion-section">
+    <h2 class="section-title">Motion <span class="badge">optional</span></h2>
+
+    <div class="subsection">
+      <h3 class="subsection-title">Duration (hover to preview)</h3>
+      <div class="motion-grid">
+        {{MOTION_DURATION_ITEMS}}
+      </div>
+    </div>
+
+    <div class="subsection">
+      <h3 class="subsection-title">Easing (hover to preview)</h3>
+      <div class="motion-grid">
+        {{MOTION_EASING_ITEMS}}
+      </div>
+    </div>
+  </section>
+  <!-- {{/MOTION}} -->
+
+</body>
+</html>
