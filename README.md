@@ -1,59 +1,92 @@
 # SLDS Agent Kit
 
-Skills, commands, and rules for building with the Salesforce Lightning Design System (SLDS).
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Agent Skills](https://img.shields.io/badge/Agent-Skills-blue.svg)](https://agentskills.io)
+[![SLDS](https://img.shields.io/badge/SLDS-2.x-brightgreen.svg)](https://www.lightningdesignsystem.com/)
 
-**Stack-agnostic.** Works with Lightning Web Components (LWC), React, Vue, Angular, and any web framework that can consume SLDS.
+Agent skills, commands, and rules for building with the Salesforce Lightning Design System (SLDS). Compatible with Cursor, Claude Code, Windsurf, and other AI coding agents.
+
+**Framework-agnostic.** Works with Lightning Web Components (LWC), React, Vue, Angular, and any web framework that can consume SLDS.
+
+## Table of Contents
+
+- [Why SLDS Agent Kit?](#why-slds-agent-kit)
+- [Available Skills](#available-skills)
+- [Quick Start](#quick-start)
+- [Skill Details](#skill-details)
+  - [design](#design)
+  - [slds-authoring](#slds-authoring)
+  - [slds-uplift](#slds-uplift)
+  - [design-planning](#design-planning)
+  - [brand-extraction](#brand-extraction)
+- [Repository Structure](#repository-structure)
+- [Prerequisites](#prerequisites)
+- [MCP Integration](#mcp-integration)
+- [Contributing](#contributing)
+- [Resources](#resources)
+- [License](#license)
+
+---
 
 ## Why SLDS Agent Kit?
 
-While SLDS documentation tells you _what_ components and hooks exist, SLDS Skills tell you _how_ to build with them correctly. These skills encode best practices for:
+While SLDS documentation tells you _what_ components and hooks exist, this agent kit teaches AI agents _how_ to build with them correctly. These skills encode expert knowledge for:
 
-* **Component authoring** — Choosing between Lightning Base Components and SLDS Blueprints
-* **Styling with hooks** — Using `--slds-g-*` global styling hooks correctly
-* **SLDS 2.0 migration** — Uplifting legacy code from SLDS 1.x to SLDS 2.0+
-* **Design planning** — Decomposing visual designs into implementation plans
+- **Visual design** — Creating polished UIs with proper hierarchy, spacing, and color theory
+- **Component authoring** — Choosing between Lightning Base Components and SLDS Blueprints
+- **Styling with hooks** — Using `--slds-g-*` global styling hooks with semantic correctness
+- **SLDS 2 migration** — Uplifting legacy code from SLDS 1.x to SLDS 2.x with context-aware decisions
+- **Design planning** — Decomposing visual designs into implementation-ready specifications
+- **Brand extraction** — Extracting design tokens from existing assets
 
 ## Available Skills
 
-| Skill | Description | Use when |
+| Skill | Description | Triggers |
 |-------|-------------|----------|
-| **[design](#design)** | Create high-quality UI designs with craft | "Design a dashboard", "Create a layout" |
-| **[slds-authoring](#slds-authoring)** | Build SLDS-compliant components | "Build a modal", "Create a form", "SLDS component" |
-| **[slds-uplift](#slds-uplift)** | Migrate from SLDS 1 to SLDS 2 | "Fix linter violations", "Upgrade to SLDS 2" |
-| **[design-planning](#design-planning)** | Create implementation specs from designs | "Analyze this mockup", "Create design plan" |
+| **[design](#design)** | Create high-quality UI designs with visual craft | "design a dashboard", "create a layout", "visual hierarchy" |
+| **[slds-authoring](#slds-authoring)** | Build SLDS-compliant components with correct patterns | "build a modal", "create a form", "SLDS component" |
+| **[slds-uplift](#slds-uplift)** | Migrate from SLDS 1 to SLDS 2 with semantic hook selection | "fix linter violations", "upgrade to SLDS 2", "replace --lwc tokens" |
+| **[design-planning](#design-planning)** | Analyze designs and create implementation specs | "analyze this mockup", "create design plan", "component inventory" |
+| **[brand-extraction](#brand-extraction)** | Extract brand tokens from designs, websites, or CSS | "extract brand tokens", "analyze brand colors", "create tokens.json" |
 
 ## Quick Start
 
-### Installation
+### For Local Projects
+
+Clone or install into your project:
 
 ```bash
-npx slds-agent-kit
+# Clone into your project
+git clone https://github.com/salesforce-ux/agent-kit.git .agent-skills
+
+# Or use as npm package (when published)
+npx slds-agent-kit --local
 ```
 
-Interactive mode lets you select which agents to install for:
+Then reference skills in your agent:
 
-- **Cursor** — Skills + Commands
-- **Claude Code** — Skills (commands auto-generated)
-- **Windsurf** — Skills + Commands
-- **OpenCode** — Skills + Commands
-- **Zed** — Skills + Commands
+```
+@.agent-skills/skills/slds/authoring/SKILL.md
+```
 
-#### Non-interactive
+### For Global Installation
+
+Install skills globally for use across all projects:
 
 ```bash
-# Single agent
+# Cursor, Windsurf, or similar
 npx slds-agent-kit --cursor --global
+
+# Claude Code
+npx slds-agent-kit --claude-code --global
 
 # Multiple agents
 npx slds-agent-kit --cursor --claude-code --global
-
-# Local project only
-npx slds-agent-kit --cursor --local
 ```
 
-#### Claude.ai
+### For Claude.ai
 
-Add skills to your project knowledge or paste the SKILL.md contents into your conversation.
+Add the skills directory to your project knowledge, or copy individual `SKILL.md` files into your conversation.
 
 ### Usage
 
@@ -61,60 +94,261 @@ Skills activate automatically when your request matches their description:
 
 ```
 Build an SLDS-compliant data table with sorting
+→ Activates slds-authoring skill
 ```
 
 ```
 Upgrade this component to SLDS 2 styling hooks
+→ Activates slds-uplift skill
 ```
 
 ```
 Analyze this screenshot and create a design plan
+→ Activates design-planning skill
 ```
 
 ## Skill Details
 
 ### design
 
-Create high-quality UI designs with craft and taste. Applies visual design principles, information hierarchy, color theory, spacing systems, and interaction patterns.
+**Location:** `skills/slds/design/SKILL.md`
+
+Create high-quality UI designs with craft and taste. Goes beyond generic layouts by applying visual design principles, information hierarchy, color theory, spacing systems, and interaction patterns to produce polished interfaces.
+
+**Key features:**
+- Visual hierarchy and composition
+- Color palette selection and application
+- Spacing and rhythm systems
+- Typography scale and usage
+- Component selection and layout
 
 **Triggers:** "design a dashboard", "create a layout", "visual hierarchy", "color palette", "spacing system"
 
+---
+
 ### slds-authoring
 
-Build SLDS-compliant LWC and web components with correct styling, accessibility, and patterns.
+**Location:** `skills/slds/authoring/SKILL.md`
 
-**Triggers:** "build a modal", "create a form", "data table", "SLDS component", "styling hooks"
+Build SLDS-compliant LWC and web components with correct styling, accessibility, and UX patterns. Helps agents choose between Lightning Base Components and SLDS Blueprints, apply styling hooks correctly, and implement accessible components.
+
+**Key features:**
+- Component hierarchy (Lightning Base Components → SLDS Blueprints → Custom)
+- Styling hooks with fallbacks
+- WCAG accessibility patterns
+- SLDS utility classes
+- Responsive design patterns
+
+**Triggers:** "build a modal", "create a form", "data table", "SLDS component", "styling hooks", "Lightning Web Component"
+
+---
 
 ### slds-uplift
 
-Migrate components from SLDS 1.x to SLDS 2.0+ using the SLDS linter.
+**Location:** `skills/slds/uplift/SKILL.md`
 
-**Triggers:** "upgrade to SLDS 2", "fix linter violations", "replace --lwc tokens"
+Migrate components from SLDS 1.x to SLDS 2.x using the SLDS linter and comprehensive hook selection guidance. Includes context-first methodology for choosing hooks semantically rather than by color appearance.
+
+**Key features:**
+- SLDS linter integration (auto-fix + manual fixes)
+- Context-first hook selection (inspect HTML/ARIA before choosing)
+- Surface vs container decision logic
+- Background-foreground pairing rules
+- Class override patterns
+- Comprehensive [hooks decision guide](skills/slds/uplift/hooks-decision-guide.md)
+
+**Triggers:** "upgrade to SLDS 2", "fix linter violations", "replace --lwc tokens", "SLDS 2 migration"
+
+**Supporting files:**
+- `hooks-decision-guide.md` - Comprehensive hook selection methodology
+- `workflow.md` - Step-by-step migration process
+- `rules/class-overrides.md` - Fix direct SLDS class overrides
+- `rules/lwc-tokens.md` - Replace deprecated LWC tokens
+- `rules/hardcoded-values.md` - Replace hardcoded values with hooks
+
+---
 
 ### design-planning
 
-Create comprehensive design plans from visual inputs (screenshots, Figma, URLs).
+**Location:** `skills/slds/design-planning/SKILL.md`
 
-**Triggers:** "analyze this mockup", "create design plan", "extract components"
+Create comprehensive design plans from visual inputs (screenshots, Figma files, URLs). Decomposes designs into semantic components, extracts brand tokens, and generates implementation-ready specifications.
+
+**Key features:**
+- Visual design analysis
+- Component inventory and decomposition
+- Brand token extraction
+- Layout and spacing analysis
+- Implementation specifications
+- Automatically invokes brand-extraction if no tokens exist
+
+**Triggers:** "analyze this mockup", "create design plan", "extract components", "design spec from screenshot"
+
+**Supporting files:**
+- `workflow.md` - Step-by-step design analysis process
+- `templates/design-plan.md` - Design plan output template
+- `templates/component-spec.md` - Component specification template
+- `templates/brand-config.json` - Brand token structure
+
+---
+
+### brand-extraction
+
+**Location:** `skills/slds/brand-extraction/SKILL.md`
+
+Extract comprehensive brand design tokens from various sources: design files, websites, CSS files, or through guided questioning. Creates structured `tokens.json` for use in design planning and implementation.
+
+**Key features:**
+- Extract from multiple sources (images, URLs, CSS, Figma)
+- Guided token extraction workflow
+- Color palette generation
+- Typography scale extraction
+- Spacing system analysis
+- Brand sheet HTML generation for visual reference
+
+**Triggers:** "extract brand tokens", "analyze brand colors", "create tokens.json", "brand guidelines to tokens"
+
+**Supporting files:**
+- `workflow.md` - Step-by-step extraction process
+- `templates/brand-sheet.html` - Visual brand reference generator
+- `templates/brand-sheet-generation.md` - Brand sheet creation workflow
+
+## Repository Structure
+
+```
+slds-agent-kit/
+├── skills/slds/          # SLDS-specific skills
+│   ├── authoring/        # Component authoring skill
+│   ├── brand-extraction/ # Brand token extraction skill
+│   ├── design/           # Visual design skill
+│   ├── design-planning/  # Design analysis and planning skill
+│   └── uplift/           # SLDS 1→2 migration skill
+├── commands/             # Agent commands (Cursor, Windsurf)
+├── bin/                  # Installation scripts
+├── AGENTS.md             # Guidance for AI agents
+├── CLAUDE.md             # Claude-specific guidance
+└── README.md             # This file
+```
+
+Each skill directory contains:
+- `SKILL.md` - Main skill file with instructions
+- `workflow.md` - Detailed step-by-step workflows (optional)
+- `examples.md` - Complete examples (optional)
+- `rules/` - Rule-specific guidance (optional)
+- `templates/` - Output templates (optional)
+
+## Prerequisites
+
+### For slds-uplift skill:
+- Node.js 14.x or higher
+- SLDS Linter: `npx @salesforce-ux/slds-linter@latest`
+
+### For browser-based features:
+- Playwright MCP (for design analysis from URLs)
+- Browser tools available in your agent
 
 ## MCP Integration
 
-These skills work with the [SLDS MCP server](https://github.com/YOUR_USERNAME/slds-mcp) for styling hook lookups, component search, and blueprint discovery.
+These skills work seamlessly with MCP servers:
+
+- **SLDS MCP** - Styling hook lookups, component search, blueprint discovery
+- **Playwright MCP** - Browser automation for design analysis
+- **Figma MCP** - Design file analysis (optional)
+
+When available, skills will automatically use MCP tools for enhanced capabilities.
 
 ## Contributing
 
+We welcome contributions! Here's how to add or improve skills:
+
+### Adding a New Skill
+
 1. Fork the repository
-2. Create your skill in `skills/{skill-name}/SKILL.md`
-3. Keep SKILL.md under 500 lines
-4. Submit a pull request
+2. Create skill directory: `skills/{category}/{skill-name}/`
+3. Create `SKILL.md` with YAML frontmatter:
+   ```yaml
+   ---
+   name: skill-name
+   description: One sentence with trigger phrases
+   ---
+   ```
+4. Keep `SKILL.md` under 500 lines
+5. Add supporting files as needed:
+   - `workflow.md` - Detailed workflows
+   - `examples.md` - Complete examples
+   - `rules/*.md` - Rule-specific guidance
+   - `templates/` - Output templates
+6. Update this README with skill details
+7. Submit a pull request
+
+### Improving Existing Skills
+
+1. Keep `SKILL.md` focused and concise
+2. Move detailed content to supporting files
+3. Test examples against SLDS documentation
+4. Validate uplift examples with SLDS Linter
+5. Include "When to Use" and "When NOT to Use" sections
+
+### Coding Standards
+
+- Use kebab-case for directories and files
+- YAML frontmatter required on all `SKILL.md` files
+- Include specific SLDS class names and hook names in examples
+- Show before/after patterns in code examples
+- Document trigger phrases in description
+
+## Development
+
+### Testing Skills Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/salesforce-ux/agent-kit.git
+cd agent-kit
+
+# Reference skills in your agent
+@./skills/slds/uplift/SKILL.md
+```
+
+### Validating SLDS Code
+
+```bash
+# Run SLDS linter on examples
+npx @salesforce-ux/slds-linter@latest lint --fix ./examples
+
+# Validate without auto-fix
+npx @salesforce-ux/slds-linter@latest lint ./examples
+```
 
 ## Resources
 
-* [Lightning Design System](https://www.lightningdesignsystem.com/)
-* [Lightning Component Library](https://developer.salesforce.com/docs/component-library/overview/components)
-* [SLDS Linter](https://developer.salesforce.com/docs/platform/slds-linter/guide)
-* [Agent Skills Specification](https://agentskills.io/specification)
+### SLDS Documentation
+- [Lightning Design System](https://www.lightningdesignsystem.com/) - Component library and design guidelines
+- [Lightning Component Library](https://developer.salesforce.com/docs/component-library/overview/components) - LWC component reference
+- [SLDS Styling Hooks](https://www.lightningdesignsystem.com/2e1ef8501/p/591960-global-styling-hooks) - Global styling hooks reference
+- [SLDS Linter](https://developer.salesforce.com/docs/platform/slds-linter/guide) - Linter documentation and rules
+
+### Agent Skills
+- [Agent Skills Specification](https://agentskills.io/specification) - Official specification for agent skills
+- [Agent Skills Registry](https://agentskills.io) - Discover more agent skills
+
+### Related Tools
+- [Cursor](https://cursor.sh/) - AI-first code editor
+- [Claude Code](https://claude.ai) - Anthropic's AI coding assistant
+- [Windsurf](https://codeium.com/windsurf) - AI-powered coding environment
 
 ## License
 
-MIT License - see LICENSE for details.
+MIT License - see [LICENSE](LICENSE) for details.
+
+Copyright (c) 2026 Salesforce UX
+
+## Support
+
+- **Issues:** [GitHub Issues](https://github.com/salesforce-ux/agent-kit/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/salesforce-ux/agent-kit/discussions)
+- **SLDS Community:** [Trailblazer Community](https://trailhead.salesforce.com/trailblazer-community/groups/0F9300000009M9Z)
+
+---
+
+Built with ❤️ by the Salesforce UX team
