@@ -16,9 +16,10 @@ Agent skills, commands, and rules for building with the Salesforce Lightning Des
 - [Commands Reference](#commands-reference)
 - [Skill Details](#skill-details)
   - [design](#design)
+  - [design-planning](#design-planning)
+  - [implementation-readiness](#implementation-readiness)
   - [slds-authoring](#slds-authoring)
   - [slds-uplift](#slds-uplift)
-  - [design-planning](#design-planning)
   - [brand-extraction](#brand-extraction)
 - [Repository Structure](#repository-structure)
 - [Prerequisites](#prerequisites)
@@ -45,9 +46,10 @@ While SLDS documentation tells you _what_ components and hooks exist, this agent
 | Skill | Description | Triggers |
 |-------|-------------|----------|
 | **[design](#design)** | Create high-quality UI designs with visual craft | "design a dashboard", "create a layout", "visual hierarchy" |
+| **[design-planning](#design-planning)** | Analyze designs and create implementation specs | "analyze this mockup", "create design plan", "component inventory" |
+| **[implementation-readiness](#implementation-readiness)** | Audit design plans for implementation needs | "audit my design", "what do I need to build", "component dependencies" |
 | **[slds-authoring](#slds-authoring)** | Build SLDS-compliant components with correct patterns | "build a modal", "create a form", "SLDS component" |
 | **[slds-uplift](#slds-uplift)** | Migrate from SLDS 1 to SLDS 2 with semantic hook selection | "fix linter violations", "upgrade to SLDS 2", "replace --lwc tokens" |
-| **[design-planning](#design-planning)** | Analyze designs and create implementation specs | "analyze this mockup", "create design plan", "component inventory" |
 | **[brand-extraction](#brand-extraction)** | Extract brand tokens from designs, websites, or CSS | "extract brand tokens", "analyze brand colors", "create tokens.json" |
 
 ## Quick Start
@@ -160,6 +162,65 @@ Create high-quality UI designs with craft and taste. Goes beyond generic layouts
 
 ---
 
+### design-planning
+
+**Location:** `skills/slds/design-planning/SKILL.md`  
+**Command:** `/slds/design-planning`
+
+Create comprehensive design plans from visual inputs (screenshots, Figma files, URLs). Decomposes designs into semantic components, extracts brand tokens, and generates implementation-ready specifications.
+
+**Key features:**
+- Visual design analysis
+- Component inventory and decomposition
+- Brand token extraction
+- Layout and spacing analysis
+- Implementation specifications
+- Automatically invokes brand-extraction if no tokens exist
+
+**Triggers:** "analyze this mockup", "create design plan", "extract components", "design spec from screenshot"
+
+**Supporting files:**
+- `workflow.md` - Step-by-step design analysis process
+- `templates/design-plan.md` - Design plan output template
+- `templates/component-spec.md` - Component specification template
+- `templates/brand-config.json` - Brand token structure
+
+---
+
+### implementation-readiness
+
+**Location:** `skills/slds/implementation-readiness/SKILL.md`
+
+Audit design plans for implementation needs. Generates component dependency graphs, asset inventories (icons, images, fonts), pattern detection, complexity scoring, and phased build orders.
+
+**Key features:**
+- Component dependency analysis
+- Pattern detection (forms, modals, data tables, etc.)
+- Asset inventory (icons, images, fonts with SLDS mapping)
+- Complexity scoring per component
+- Build order with dependency-respecting phases
+- Risk assessment for complex components
+- Soft dependency on design-planning (offers to create if missing)
+
+**Triggers:** "audit my design", "what do I need to build", "implementation plan", "build order", "component dependencies"
+
+**Outputs:**
+- `.planning/IMPLEMENTATION-AUDIT.md` - Comprehensive implementation guide
+- `.planning/dependency-graph.mmd` - Visual dependency graph (Mermaid)
+- `.planning/asset-inventory.json` - Structured asset requirements
+
+**Supporting files:**
+- `examples.md` - Complete workflow examples with soft dependency handling
+- `templates/implementation-audit.md` - Audit output template
+
+**Workflow integration:**
+1. Checks for `.planning/DESIGN-PLAN.md`
+2. If not found, offers to: create plan first (invokes design-planning), gather info manually, or exit
+3. Parses plan and generates comprehensive audit
+4. Feeds into slds-authoring for implementation
+
+---
+
 ### slds-authoring
 
 **Location:** `skills/slds/authoring/SKILL.md`
@@ -203,31 +264,6 @@ Migrate components from SLDS 1.x to SLDS 2.x using the SLDS linter and comprehen
 
 ---
 
-### design-planning
-
-**Location:** `skills/slds/design-planning/SKILL.md`  
-**Command:** `/slds/design-planning`
-
-Create comprehensive design plans from visual inputs (screenshots, Figma files, URLs). Decomposes designs into semantic components, extracts brand tokens, and generates implementation-ready specifications.
-
-**Key features:**
-- Visual design analysis
-- Component inventory and decomposition
-- Brand token extraction
-- Layout and spacing analysis
-- Implementation specifications
-- Automatically invokes brand-extraction if no tokens exist
-
-**Triggers:** "analyze this mockup", "create design plan", "extract components", "design spec from screenshot"
-
-**Supporting files:**
-- `workflow.md` - Step-by-step design analysis process
-- `templates/design-plan.md` - Design plan output template
-- `templates/component-spec.md` - Component specification template
-- `templates/brand-config.json` - Brand token structure
-
----
-
 ### brand-extraction
 
 **Location:** `skills/slds/brand-extraction/SKILL.md`  
@@ -259,6 +295,7 @@ slds-agent-kit/
 │   ├── brand-extraction/ # Brand token extraction skill
 │   ├── design/           # Visual design skill
 │   ├── design-planning/  # Design analysis and planning skill
+│   ├── implementation-readiness/ # Implementation audit and build order
 │   └── uplift/           # SLDS 1→2 migration skill
 ├── commands/slds/        # Slash commands for explicit skill activation
 │   ├── uplift.md         # /slds/uplift command
