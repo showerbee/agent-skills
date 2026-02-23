@@ -1,126 +1,84 @@
 # SLDS Corpus
 
-This directory provides access to the comprehensive SLDS knowledge base.
+Comprehensive SLDS knowledge base bundled with the agent skills.
 
-> **Note:** This directory is a sibling to all skills (not inside `core/`). For corpus access to work, agents must load the entire `skills/slds/` directory, not just individual skill files. Skills reference corpus via relative paths like `../_corpus/guidance/`.
+> **Note:** This corpus is copied from [`slds-mcp`](https://github.com/salesforce-ux/slds-mcp) and tracked in git. When slds-mcp is published to npm, this will become an imported dependency.
 
-## Overview
+## Contents
 
-The corpus contains:
-- **guidance/** - Human-readable guidance documents (47 files)
-- **metadata/** - Structured data in JSON/YAML format
+### guidance/ (680KB)
+Human-readable guidance documents for AI agents:
 
-## Setup Options
+| Directory | Content |
+|-----------|---------|
+| `styling-hooks/` | Hook usage guidance (color, spacing, typography, borders, shadows) |
+| `utilities/` | Utility class guides (grid, margin, padding, visibility, etc.) |
+| `blueprints/` | Component pattern index (85 blueprints) |
+| `uplift/` | SLDS 1→2 migration rules |
+| `guides/` | Root-level development guides |
+| `catalog.json` | Content index for agent discovery |
 
-### Option 1: Symlinks (Development - Recommended)
+### metadata/ (1.7MB)
+Structured data in JSON/YAML format:
 
-Create symbolic links to the slds-mcp package:
+| Directory | Content |
+|-----------|---------|
+| `styling-hooks/` | 469 hooks with values, descriptions, theme variants |
+| `utilities/` | 1,147 utility classes with CSS rules |
+| `blueprints/` | 85 YAML component files with HTML, classes, a11y |
+| `icons/` | 434 icons across 5 sprite sets |
 
-```bash
-# From this directory
-ln -s /path/to/slds-mcp/packages/guidance guidance
-ln -s /path/to/slds-mcp/packages/metadata metadata
-```
+## Updating the Corpus
 
-Example for typical setup:
-```bash
-ln -s /Users/shubick/slds-mcp/packages/guidance guidance
-ln -s /Users/shubick/slds-mcp/packages/metadata metadata
-```
-
-### Option 2: Copy (Distribution)
-
-Copy the guidance and metadata directories from the slds-mcp package:
-
-```bash
-cp -r /path/to/slds-mcp/packages/guidance ./guidance
-cp -r /path/to/slds-mcp/packages/metadata ./metadata
-```
-
-### Option 3: MCP Tools Only
-
-Skills can function without a local corpus when MCP server is running.
-The server provides `search_artifacts`, `get_artifact`, and `validate_slds_output` tools.
-
-## Directory Structure
-
-When set up, the structure should be:
-
-```
-_corpus/
-├── README.md (this file)
-├── guidance/
-│   ├── blueprints/         # Component patterns (85 blueprints)
-│   ├── styling-hooks/      # Hook usage guidance
-│   │   ├── index.md        # Main hooks guide
-│   │   ├── color/          # Color hooks
-│   │   ├── typography/     # Typography hooks
-│   │   ├── spacing-and-sizing/
-│   │   ├── borders/
-│   │   └── shadows/
-│   ├── utilities/          # Utility class guides (1,147 classes)
-│   │   ├── grid.md
-│   │   ├── margin.md
-│   │   ├── padding.md
-│   │   └── ...
-│   ├── uplift/             # Migration rules
-│   ├── guides/             # Root-level guides
-│   └── catalog.json        # Content index
-└── metadata/
-    ├── blueprints/         # 85 YAML component files
-    ├── styling-hooks/      # 469 hooks in JSON
-    │   └── hooks-index.json
-    ├── utilities/          # 1,147 utilities in JSON
-    │   └── utilities-index.json
-    └── icons/              # 434 icons across 5 sprite sets
-        ├── icons-utility.json
-        ├── icons-standard.json
-        ├── icons-actions.json
-        ├── icons-custom.json
-        └── icons-doctype.json
-```
-
-## Usage in Skills
-
-Skills reference corpus content via relative paths:
-
-```markdown
-See [Styling Hooks Guide](_corpus/guidance/styling-hooks/index.md)
-See [Button Blueprint](_corpus/metadata/blueprints/buttons.yaml)
-```
-
-When corpus is unavailable, skills fall back to:
-- `core/reference/` quick reference files
-- External SLDS documentation URLs
-- MCP tools (if available)
-
-## Verification
-
-To verify your setup:
+When slds-mcp is updated, sync the corpus:
 
 ```bash
-# Check symlinks exist
-ls -la _corpus/
+# From repo root
+./scripts/sync-corpus.sh
 
-# Check guidance content
-ls _corpus/guidance/
-
-# Check metadata content
-ls _corpus/metadata/
-
-# Count blueprints
-ls _corpus/metadata/blueprints/ | wc -l  # Should be ~85
-
-# Count hooks
-cat _corpus/metadata/styling-hooks/hooks-index.json | jq '.hooks | length'  # Should be ~469
+# Or with custom slds-mcp path
+./scripts/sync-corpus.sh /path/to/slds-mcp
 ```
 
-## Keeping Up to Date
+This will:
+1. Remove old guidance/ and metadata/
+2. Copy fresh content from slds-mcp
+3. Regenerate quick-ref files
+4. Prompt you to commit
 
-If using symlinks:
-- Corpus updates automatically when slds-mcp is updated
-- Run `git pull` in slds-mcp repository
+## How Skills Use This
 
-If using copies:
-- Periodically update by re-copying from slds-mcp
-- Track version in corpus metadata
+Skills reference corpus via relative paths in their frontmatter:
+
+```yaml
+corpus:
+  guidance: ../_corpus/guidance/
+  metadata: ../_corpus/metadata/
+  uses:
+    - ../_corpus/guidance/blueprints/index.md
+    - ../_corpus/metadata/styling-hooks/hooks-index.json
+  fallback: ../core/reference/
+```
+
+The fallback chain:
+1. Skill's own reference files
+2. Core skill's reference files
+3. Corpus guidance/ files
+4. Corpus metadata/ JSON/YAML
+5. MCP tools (if available)
+
+## Future: npm Integration
+
+When slds-mcp is published to npm:
+
+```bash
+npm install @salesforce-ux/slds-knowledge
+```
+
+Then this bundled corpus will be replaced with an imported dependency, keeping the same directory structure for compatibility.
+
+## Last Synced
+
+<!-- Update this when syncing -->
+**Date:** 2025-02-23
+**Source:** slds-mcp (local)

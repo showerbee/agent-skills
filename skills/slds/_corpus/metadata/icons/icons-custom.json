@@ -1,0 +1,2715 @@
+{
+  "name": "custom",
+  "description": "Custom icons are available for the identity of user created objects. Use these for generic shapes and symbols when you need a simple geometric or abstract icon.",
+  "whenToUse": "Custom object representation, generic shapes, abstract symbols, simple geometric icons",
+  "examples": [
+    "Custom objects",
+    "Generic shapes",
+    "Abstract concepts",
+    "Simple symbols"
+  ],
+  "icons": [
+    {
+      "sprite": "custom",
+      "symbol": "custom1",
+      "keywords": [
+        "heart",
+        "love",
+        "like",
+        "favorite",
+        "bookmark",
+        "preference"
+      ],
+      "className": "slds-icon-custom-custom1",
+      "visible": true,
+      "description": "Represents favorites or preferences with a heart shape indicating liked or saved items",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom2",
+      "keywords": [
+        "fan",
+        "wind",
+        "fresh",
+        "propeller",
+        "group",
+        "cluster",
+        "collection",
+        "flower",
+        "petals",
+        "nature",
+        "circle",
+        "dots",
+        "organic",
+        "bloom"
+      ],
+      "className": "slds-icon-custom-custom2",
+      "visible": true,
+      "description": "Represents a floral or organic pattern with circular petals arranged in a radial formation",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom3",
+      "keywords": [
+        "sun",
+        "warm",
+        "day",
+        "bright",
+        "light",
+        "settings",
+        "configuration",
+        "preferences",
+        "gear",
+        "cog",
+        "mechanical",
+        "system"
+      ],
+      "className": "slds-icon-custom-custom3",
+      "visible": true,
+      "description": "Represents system settings, configuration options, mechanical processes, or preference adjustments",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom4",
+      "keywords": [
+        "hexagon",
+        "polygon",
+        "shape",
+        "geometry",
+        "framework",
+        "module",
+        "geometric",
+        "structure",
+        "pattern"
+      ],
+      "className": "slds-icon-custom-custom4",
+      "visible": true,
+      "description": "Represents a hexagonal shape commonly used for geometric structures, modular components, or patterns.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom5",
+      "keywords": [
+        "leaf",
+        "nature",
+        "tree",
+        "green",
+        "painting",
+        "creativity",
+        "customization",
+        "paint",
+        "palette",
+        "brush",
+        "art",
+        "color",
+        "creative",
+        "design"
+      ],
+      "className": "slds-icon-custom-custom5",
+      "visible": true,
+      "description": "Represents artistic design, color selection, or creative customization options",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom6",
+      "keywords": [
+        "triangle",
+        "caution",
+        "yield",
+        "shape",
+        "hierarchy",
+        "structure",
+        "level",
+        "pyramid",
+        "geometric",
+        "arrow",
+        "pointer",
+        "direction"
+      ],
+      "className": "slds-icon-custom-custom6",
+      "visible": true,
+      "description": "Represents a triangular shape indicating hierarchy, priority levels, or directional navigation.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom7",
+      "keywords": [
+        "square",
+        "block",
+        "shape",
+        "container",
+        "tile",
+        "box",
+        "rectangle",
+        "blank",
+        "placeholder",
+        "frame"
+      ],
+      "className": "slds-icon-custom-custom7",
+      "visible": true,
+      "description": "Represents a square or rectangular shape for containers, placeholders, tiles, or framed content areas.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom8",
+      "keywords": [
+        "diamond",
+        "polygon",
+        "shape",
+        "gem",
+        "premium",
+        "quality",
+        "rhombus",
+        "geometric",
+        "value"
+      ],
+      "className": "slds-icon-custom-custom8",
+      "visible": true,
+      "description": "Represents premium features, high value items, quality indicators, or geometric shape selections.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom9",
+      "keywords": [
+        "lightning",
+        "bolt",
+        "flash",
+        "quick",
+        "accelerate",
+        "boost",
+        "energy",
+        "power",
+        "electricity",
+        "charge",
+        "fast",
+        "speed"
+      ],
+      "className": "slds-icon-custom-custom9",
+      "visible": true,
+      "description": "Represents high performance, rapid processing, energy efficiency, or accelerated actions and quick operations.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom10",
+      "keywords": [
+        "moon",
+        "night",
+        "sleep",
+        "dark",
+        "mode",
+        "crescent",
+        "lunar"
+      ],
+      "className": "slds-icon-custom-custom10",
+      "visible": true,
+      "description": "Represents night mode or dark theme settings with a crescent moon shape",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom11",
+      "keywords": [
+        "star",
+        "favorite",
+        "save",
+        "important",
+        "priority",
+        "premium",
+        "rating",
+        "bookmark",
+        "featured",
+        "highlight",
+        "award",
+        "excellence"
+      ],
+      "className": "slds-icon-custom-custom11",
+      "visible": true,
+      "description": "Represents favorites, featured items, ratings, or starred content for highlighting important or high-priority elements.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom12",
+      "keywords": [
+        "circle",
+        "dot",
+        "round",
+        "indicator",
+        "status",
+        "selection",
+        "shape",
+        "record",
+        "point",
+        "marker",
+        "button"
+      ],
+      "className": "slds-icon-custom-custom12",
+      "visible": true,
+      "description": "Represents a basic circular shape, record button, status indicator, or selection marker in user interfaces.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom13",
+      "keywords": [
+        "file",
+        "box",
+        "folder",
+        "repository",
+        "collection",
+        "documents",
+        "archive",
+        "storage",
+        "container",
+        "drawer",
+        "organize"
+      ],
+      "className": "slds-icon-custom-custom13",
+      "visible": true,
+      "description": "Represents archived files, storage containers, or organized document repositories for managing and storing information.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom14",
+      "keywords": [
+        "handshake",
+        "friendship",
+        "confirm",
+        "share",
+        "negotiation",
+        "contract",
+        "partner",
+        "negotiate",
+        "relationship",
+        "partnership",
+        "agreement",
+        "collaboration",
+        "deal",
+        "cooperation"
+      ],
+      "className": "slds-icon-custom-custom14",
+      "visible": true,
+      "description": "Represents partnerships, business agreements, collaboration opportunities, or contractual relationships between parties or organizations.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom15",
+      "keywords": [
+        "group",
+        "chat",
+        "friends",
+        "contacts",
+        "employees",
+        "customers",
+        "audience",
+        "users",
+        "people",
+        "team",
+        "profiles",
+        "members",
+        "community"
+      ],
+      "className": "slds-icon-custom-custom15",
+      "visible": true,
+      "description": "Represents multiple users, team members, contact groups, or community participants in collaborative environments.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom16",
+      "keywords": [
+        "bank",
+        "money",
+        "finance",
+        "building",
+        "capitol",
+        "monument",
+        "library",
+        "museum",
+        "financial",
+        "official",
+        "treasury",
+        "institution",
+        "pillars",
+        "columns"
+      ],
+      "className": "slds-icon-custom-custom16",
+      "visible": true,
+      "description": "Represents banking institutions, financial organizations, government buildings, or official entities with formal architectural structures.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom17",
+      "keywords": [
+        "money",
+        "cash",
+        "dollars",
+        "savings",
+        "currency",
+        "funds",
+        "budget",
+        "revenue",
+        "bag",
+        "dollar",
+        "finance",
+        "payment",
+        "wealth"
+      ],
+      "className": "slds-icon-custom-custom17",
+      "visible": true,
+      "description": "Represents monetary amounts, financial transactions, budget allocations, or cash payments in financial management contexts.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom18",
+      "keywords": [
+        "edit",
+        "write",
+        "document",
+        "form",
+        "note",
+        "record",
+        "list",
+        "pencil",
+        "checklist",
+        "paper"
+      ],
+      "className": "slds-icon-custom-custom18",
+      "visible": true,
+      "description": "Represents a document or form with editable list items and a pencil indicating modification capability",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom19",
+      "keywords": [
+        "wrench",
+        "maintenance",
+        "repair",
+        "tool",
+        "settings",
+        "configuration",
+        "configure",
+        "adjust",
+        "fix"
+      ],
+      "className": "slds-icon-custom-custom19",
+      "visible": true,
+      "description": "Represents tools, maintenance, configuration settings, or system adjustments and repair functions",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom20",
+      "keywords": [
+        "plane",
+        "travel",
+        "flight",
+        "air",
+        "trip",
+        "airplane",
+        "aviation",
+        "aircraft",
+        "transport"
+      ],
+      "className": "slds-icon-custom-custom20",
+      "visible": true,
+      "description": "Represents air travel, flight bookings, aviation services, or transportation by airplane",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom21",
+      "keywords": [
+        "screen",
+        "monitor",
+        "desktop",
+        "television",
+        "tv",
+        "computer",
+        "workstation",
+        "display",
+        "device"
+      ],
+      "className": "slds-icon-custom-custom21",
+      "visible": true,
+      "description": "Represents a desktop computer, monitor, or workstation display device for computing tasks",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom22",
+      "keywords": [
+        "telephone",
+        "call",
+        "talk",
+        "contact",
+        "phone",
+        "handset",
+        "communication",
+        "receiver"
+      ],
+      "className": "slds-icon-custom-custom22",
+      "visible": true,
+      "description": "Represents phone calls, telephone communication, or contact methods via voice calling",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom23",
+      "keywords": [
+        "email",
+        "envelope",
+        "letter",
+        "mail",
+        "message",
+        "inbox",
+        "communication"
+      ],
+      "className": "slds-icon-custom-custom23",
+      "visible": true,
+      "description": "Represents email messages, mail communication, or electronic correspondence and inbox management",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom24",
+      "keywords": [
+        "office",
+        "building",
+        "company",
+        "organization",
+        "business",
+        "enterprise",
+        "corporate"
+      ],
+      "className": "slds-icon-custom-custom24",
+      "visible": true,
+      "description": "Represents a business building, corporate office, company headquarters, or organizational structure",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom25",
+      "keywords": [
+        "clock",
+        "time",
+        "timer",
+        "alarm",
+        "reminder",
+        "alert",
+        "notification",
+        "schedule"
+      ],
+      "className": "slds-icon-custom-custom25",
+      "visible": true,
+      "description": "Represents alarm clock, time-based reminders, scheduled alerts, or notification settings",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom26",
+      "keywords": [
+        "flag",
+        "mark",
+        "priority",
+        "signal",
+        "bookmark",
+        "favorite",
+        "highlight",
+        "banner",
+        "marker"
+      ],
+      "className": "slds-icon-custom-custom26",
+      "visible": true,
+      "description": "Represents a flag marker for bookmarking, prioritizing, or highlighting important items",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom27",
+      "keywords": [
+        "laptop",
+        "computer",
+        "screen",
+        "notebook",
+        "portable",
+        "device",
+        "mobile"
+      ],
+      "className": "slds-icon-custom-custom27",
+      "visible": true,
+      "description": "Represents a laptop computer, portable device, or mobile workstation for computing",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom28",
+      "keywords": [
+        "telephone",
+        "mobile",
+        "cell",
+        "talk",
+        "tablet",
+        "device",
+        "smartphone",
+        "phone",
+        "cellular",
+        "handheld",
+        "touchscreen"
+      ],
+      "className": "slds-icon-custom-custom28",
+      "visible": true,
+      "description": "Represents a mobile phone, smartphone device, or handheld cellular communication tool",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom29",
+      "keywords": [
+        "telephone",
+        "mobile",
+        "cell",
+        "talk",
+        "tablet",
+        "stylus",
+        "pen",
+        "device",
+        "smartphone",
+        "write",
+        "phone",
+        "touchscreen"
+      ],
+      "className": "slds-icon-custom-custom29",
+      "visible": true,
+      "description": "Represents a smartphone with stylus or pen input for writing and drawing capabilities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom30",
+      "keywords": [
+        "satellite",
+        "signal",
+        "transmit",
+        "wifi",
+        "internet",
+        "wireless",
+        "broadcast",
+        "antenna",
+        "transmission",
+        "radio",
+        "waves"
+      ],
+      "className": "slds-icon-custom-custom30",
+      "visible": true,
+      "description": "Represents wireless signal broadcasting, wifi connectivity, antenna transmission, or radio communication",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom31",
+      "keywords": [
+        "car",
+        "vehicle",
+        "drive",
+        "automobile",
+        "travel",
+        "transportation",
+        "mobility",
+        "transport",
+        "automotive",
+        "wheels"
+      ],
+      "className": "slds-icon-custom-custom31",
+      "visible": true,
+      "description": "Represents a car or vehicle for transportation and automotive-related activities or records.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom32",
+      "keywords": [
+        "building",
+        "house",
+        "factory",
+        "plant",
+        "industry",
+        "operations",
+        "manufacturing",
+        "industrial",
+        "production",
+        "warehouse",
+        "facility"
+      ],
+      "className": "slds-icon-custom-custom32",
+      "visible": true,
+      "description": "Represents a factory or manufacturing facility for industrial production and operations management.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom33",
+      "keywords": [
+        "table",
+        "drawer",
+        "desk",
+        "workstation",
+        "cabinet",
+        "storage",
+        "furniture",
+        "workspace",
+        "drawers",
+        "office"
+      ],
+      "className": "slds-icon-custom-custom33",
+      "visible": true,
+      "description": "Represents a desk or workspace furniture with storage drawers for office environments.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom34",
+      "keywords": [
+        "virus",
+        "bug",
+        "insect",
+        "problem",
+        "warning",
+        "issue",
+        "troubleshoot",
+        "beetle",
+        "error",
+        "defect",
+        "testing",
+        "debug"
+      ],
+      "className": "slds-icon-custom-custom34",
+      "visible": true,
+      "description": "Represents a bug or insect commonly used for software errors or debugging activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom35",
+      "keywords": [
+        "microphone",
+        "speech",
+        "speak",
+        "talk",
+        "mic",
+        "audio",
+        "voice",
+        "recording",
+        "sound",
+        "broadcast"
+      ],
+      "className": "slds-icon-custom-custom35",
+      "visible": true,
+      "description": "Represents a microphone for audio recording, voice input, or broadcasting activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom36",
+      "keywords": [
+        "train",
+        "rail",
+        "travel",
+        "transportation",
+        "commute",
+        "route",
+        "bus",
+        "vehicle",
+        "transport",
+        "transit",
+        "public",
+        "shuttle"
+      ],
+      "className": "slds-icon-custom-custom36",
+      "visible": true,
+      "description": "Represents a bus or public transit vehicle for transportation and route management.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom37",
+      "keywords": [
+        "bridge",
+        "gate",
+        "overpass",
+        "travel",
+        "crossing",
+        "link",
+        "passage",
+        "connect",
+        "structure",
+        "connection",
+        "architecture",
+        "infrastructure",
+        "span"
+      ],
+      "className": "slds-icon-custom-custom37",
+      "visible": true,
+      "description": "Represents a bridge structure symbolizing connections, infrastructure, or linking between elements.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom38",
+      "keywords": [
+        "camera",
+        "photograph",
+        "picture",
+        "snapshot",
+        "shoot",
+        "media",
+        "photo",
+        "photography",
+        "capture",
+        "image",
+        "lens"
+      ],
+      "className": "slds-icon-custom-custom38",
+      "visible": true,
+      "description": "Represents a camera for taking photos, capturing images, or photography-related activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom39",
+      "keywords": [
+        "telescope",
+        "space",
+        "star",
+        "search",
+        "look",
+        "observatory",
+        "scope",
+        "watch",
+        "astronomy",
+        "observe",
+        "view",
+        "stargazing",
+        "lens"
+      ],
+      "className": "slds-icon-custom-custom39",
+      "visible": true,
+      "description": "Represents a telescope for observation, astronomy, or viewing distant objects and analysis.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom40",
+      "keywords": [
+        "creditcard",
+        "money",
+        "buy",
+        "purchase",
+        "billing",
+        "checkout",
+        "card",
+        "credit",
+        "payment",
+        "finance",
+        "transaction",
+        "banking"
+      ],
+      "className": "slds-icon-custom-custom40",
+      "visible": true,
+      "description": "Represents a credit card for payment processing, financial transactions, or billing activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom41",
+      "keywords": [
+        "money",
+        "cash",
+        "dollar",
+        "buy",
+        "currency",
+        "purchase",
+        "banknote",
+        "funds",
+        "wallet",
+        "bill",
+        "payment",
+        "finance"
+      ],
+      "className": "slds-icon-custom-custom41",
+      "visible": true,
+      "description": "Represents paper money or cash for financial transactions, currency, or payment methods.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom42",
+      "keywords": [
+        "box",
+        "storage",
+        "file",
+        "filing",
+        "cabinet",
+        "folder",
+        "container",
+        "archive",
+        "package",
+        "drawer",
+        "organize"
+      ],
+      "className": "slds-icon-custom-custom42",
+      "visible": true,
+      "description": "Represents a storage box or container for organizing, archiving, or managing documents and items.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom43",
+      "keywords": [
+        "diamond",
+        "jewel",
+        "premium",
+        "gem",
+        "treasure",
+        "quality",
+        "valuable",
+        "precious",
+        "crystal",
+        "luxury"
+      ],
+      "className": "slds-icon-custom-custom43",
+      "visible": true,
+      "description": "Represents a diamond or precious gem symbolizing value, premium quality, or luxury items.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom44",
+      "keywords": [
+        "hammer",
+        "tool",
+        "fix",
+        "repair",
+        "equipment",
+        "maintenance",
+        "construction",
+        "build",
+        "carpentry",
+        "work"
+      ],
+      "className": "slds-icon-custom-custom44",
+      "visible": true,
+      "description": "Represents a hammer tool for construction, building, repair work, or maintenance activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom45",
+      "keywords": [
+        "ticket",
+        "stub",
+        "movie",
+        "pass",
+        "access",
+        "show",
+        "workstation",
+        "pc",
+        "terminal",
+        "desktop",
+        "monitor",
+        "screen",
+        "computer",
+        "display"
+      ],
+      "className": "slds-icon-custom-custom45",
+      "visible": true,
+      "description": "Represents a desktop computer or workstation for computing and display purposes",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom46",
+      "keywords": [
+        "stamp",
+        "postage",
+        "mail",
+        "postmark",
+        "mailing",
+        "envelope",
+        "frame",
+        "border",
+        "perforated",
+        "edge",
+        "postal"
+      ],
+      "className": "slds-icon-custom-custom46",
+      "visible": true,
+      "description": "Represents a postage stamp or mail-related item with perforated edges",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom47",
+      "keywords": [
+        "knight",
+        "horse",
+        "chess",
+        "planning",
+        "strategic",
+        "gameplay",
+        "strategy",
+        "game",
+        "piece",
+        "board",
+        "tactical"
+      ],
+      "className": "slds-icon-custom-custom47",
+      "visible": true,
+      "description": "Represents strategic thinking or chess-like planning and tactical decision making",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom48",
+      "keywords": [
+        "winner",
+        "award",
+        "trophy",
+        "prize",
+        "accomplishment",
+        "recognition",
+        "achievement",
+        "cup",
+        "success",
+        "victory",
+        "champion"
+      ],
+      "className": "slds-icon-custom-custom48",
+      "visible": true,
+      "description": "Represents achievement, success, or winning an award or recognition",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom49",
+      "keywords": [
+        "record",
+        "disc",
+        "spin",
+        "vinyl",
+        "accuracy",
+        "precision",
+        "mission",
+        "target",
+        "bullseye",
+        "goal",
+        "aim",
+        "focus",
+        "objective",
+        "center"
+      ],
+      "className": "slds-icon-custom-custom49",
+      "visible": true,
+      "description": "Represents goals, objectives, or targeting specific aims and focus areas",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom50",
+      "keywords": [
+        "tent",
+        "circus",
+        "carnival",
+        "marketplace",
+        "vendor",
+        "merchant",
+        "store",
+        "shop",
+        "building",
+        "retail",
+        "commerce",
+        "storefront",
+        "awning",
+        "market"
+      ],
+      "className": "slds-icon-custom-custom50",
+      "visible": true,
+      "description": "Represents a retail store, shop, or marketplace for commerce activities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom51",
+      "keywords": [
+        "apple",
+        "fruit",
+        "food",
+        "healthy",
+        "wellness",
+        "learning",
+        "health",
+        "nutrition",
+        "education",
+        "fresh",
+        "organic"
+      ],
+      "className": "slds-icon-custom-custom51",
+      "visible": true,
+      "description": "Represents health, nutrition, education, or fresh food and wellness concepts",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom52",
+      "keywords": [
+        "football",
+        "sports",
+        "game",
+        "athletic",
+        "competition",
+        "activity",
+        "ball",
+        "athletics",
+        "recreation",
+        "team",
+        "play"
+      ],
+      "className": "slds-icon-custom-custom52",
+      "visible": true,
+      "description": "Represents sports activities, athletics, or team-based recreational games",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom53",
+      "keywords": [
+        "bell",
+        "alert",
+        "notification",
+        "notice",
+        "announcement",
+        "warning",
+        "alarm",
+        "reminder",
+        "sound",
+        "chime",
+        "attention"
+      ],
+      "className": "slds-icon-custom-custom53",
+      "visible": true,
+      "description": "Represents notifications, alerts, or reminders requiring attention or acknowledgment",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom54",
+      "keywords": [
+        "ship",
+        "boat",
+        "cruise",
+        "travel",
+        "shipping",
+        "navigation",
+        "transport",
+        "vessel",
+        "maritime",
+        "ocean",
+        "sailing"
+      ],
+      "className": "slds-icon-custom-custom54",
+      "visible": true,
+      "description": "Represents maritime shipping, cruise travel, or ocean vessel transportation",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom55",
+      "keywords": [
+        "book",
+        "read",
+        "knowledge",
+        "learning",
+        "documentation",
+        "publication",
+        "reading",
+        "library",
+        "education",
+        "literature",
+        "pages",
+        "open"
+      ],
+      "className": "slds-icon-custom-custom55",
+      "visible": true,
+      "description": "Represents books, reading materials, educational resources, or knowledge documentation",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom56",
+      "keywords": [
+        "bottle",
+        "wine",
+        "drink",
+        "refreshment",
+        "packaging",
+        "product",
+        "beverage",
+        "container",
+        "liquid",
+        "message",
+        "champagne",
+        "celebration"
+      ],
+      "className": "slds-icon-custom-custom56",
+      "visible": true,
+      "description": "Represents beverages, bottled products, or celebration with drinks and containers",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom57",
+      "keywords": [
+        "cube",
+        "box",
+        "square",
+        "shape",
+        "packaging",
+        "cargo",
+        "inventory",
+        "package",
+        "container",
+        "shipping",
+        "product",
+        "delivery",
+        "parcel"
+      ],
+      "className": "slds-icon-custom-custom57",
+      "visible": true,
+      "description": "Represents packages, shipping boxes, or inventory items for delivery and storage",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom58",
+      "keywords": [
+        "medical",
+        "doctor",
+        "health",
+        "staff",
+        "Caduceus",
+        "clinical",
+        "treatment",
+        "healthcare",
+        "hospital",
+        "medicine",
+        "wings"
+      ],
+      "className": "slds-icon-custom-custom58",
+      "visible": true,
+      "description": "Represents healthcare, medical services, or clinical treatment and hospital facilities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom59",
+      "keywords": [
+        "bottle",
+        "jar",
+        "barrel",
+        "prescription",
+        "medication",
+        "pharmacy",
+        "drug",
+        "container",
+        "cylinder",
+        "medicine",
+        "pill",
+        "capsule"
+      ],
+      "className": "slds-icon-custom-custom59",
+      "visible": true,
+      "description": "Represents a medicine bottle or pharmaceutical container for medications and prescriptions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom60",
+      "keywords": [
+        "umbrella",
+        "rain",
+        "weather",
+        "insurance",
+        "safeguard",
+        "security",
+        "protection",
+        "shield",
+        "coverage"
+      ],
+      "className": "slds-icon-custom-custom60",
+      "visible": true,
+      "description": "Represents protection, coverage, or insurance services providing shelter from risks or adverse conditions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom61",
+      "keywords": [
+        "tower",
+        "castle",
+        "rook",
+        "chess",
+        "game",
+        "protection",
+        "stronghold",
+        "secure",
+        "fortress",
+        "building",
+        "security",
+        "defense",
+        "structure"
+      ],
+      "className": "slds-icon-custom-custom61",
+      "visible": true,
+      "description": "Represents a fortified structure indicating security, protection, defense systems, or restricted access areas.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom62",
+      "keywords": [
+        "laptop",
+        "computer",
+        "screen",
+        "record",
+        "invoice",
+        "statement",
+        "document",
+        "paper",
+        "file",
+        "page",
+        "card",
+        "form",
+        "receipt"
+      ],
+      "className": "slds-icon-custom-custom62",
+      "visible": true,
+      "description": "Represents a document or paper form for records, invoices, statements, or written information.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom63",
+      "keywords": [
+        "chip",
+        "processor",
+        "cpu",
+        "computer",
+        "electronics",
+        "semiconductor",
+        "circuit",
+        "microchip",
+        "technology",
+        "hardware"
+      ],
+      "className": "slds-icon-custom-custom63",
+      "visible": true,
+      "description": "Represents a computer chip or processor indicating technology, hardware components, or electronic circuitry.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom64",
+      "keywords": [
+        "compass",
+        "navigation",
+        "map",
+        "location",
+        "guide",
+        "wayfinding",
+        "travel",
+        "direction",
+        "orientation",
+        "pointer",
+        "explore"
+      ],
+      "className": "slds-icon-custom-custom64",
+      "visible": true,
+      "description": "Represents a compass for navigation, direction finding, location services, or exploration and travel features.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom65",
+      "keywords": [
+        "cup",
+        "coffee",
+        "tea",
+        "drink",
+        "refreshment",
+        "break",
+        "beverage",
+        "mug",
+        "cafe"
+      ],
+      "className": "slds-icon-custom-custom65",
+      "visible": true,
+      "description": "Represents a coffee cup or beverage indicating break time, refreshments, cafe services, or hospitality.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom66",
+      "keywords": [
+        "domino",
+        "game",
+        "casino",
+        "risk",
+        "probability",
+        "lottery",
+        "dice",
+        "random",
+        "chance",
+        "gambling",
+        "play",
+        "dots"
+      ],
+      "className": "slds-icon-custom-custom66",
+      "visible": true,
+      "description": "Represents dice indicating random selection, chance, probability, gaming, or risk assessment features.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom67",
+      "keywords": [
+        "settings",
+        "configure",
+        "gears",
+        "menu",
+        "workflow",
+        "operations",
+        "mechanism",
+        "configuration",
+        "mechanical",
+        "process",
+        "automation",
+        "system"
+      ],
+      "className": "slds-icon-custom-custom67",
+      "visible": true,
+      "description": "Represents interconnected gears indicating mechanical processes, system operations, automation, or workflow configuration.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom68",
+      "keywords": [
+        "world",
+        "globe",
+        "web",
+        "internet",
+        "browser",
+        "worldwide",
+        "earth",
+        "international",
+        "global",
+        "sphere",
+        "planet",
+        "network"
+      ],
+      "className": "slds-icon-custom-custom68",
+      "visible": true,
+      "description": "Represents a globe indicating global reach, international services, worldwide network, or web connectivity.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom69",
+      "keywords": [
+        "guitar",
+        "music",
+        "song",
+        "musical",
+        "audio",
+        "performance",
+        "instrument",
+        "entertainment",
+        "strings",
+        "acoustic",
+        "sound"
+      ],
+      "className": "slds-icon-custom-custom69",
+      "visible": true,
+      "description": "Represents a guitar or musical instrument indicating music, entertainment, audio content, or performance features.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom70",
+      "keywords": [
+        "saw",
+        "tool",
+        "cut",
+        "lighting",
+        "brightness",
+        "lamp",
+        "flashlight",
+        "torch",
+        "light",
+        "beam",
+        "illumination",
+        "search"
+      ],
+      "className": "slds-icon-custom-custom70",
+      "visible": true,
+      "description": "Represents a flashlight or torch indicating illumination, search functions, brightness controls, or lighting tools.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom71",
+      "keywords": [
+        "headphone",
+        "listen",
+        "sound",
+        "hearing",
+        "multimedia",
+        "voice",
+        "headphones",
+        "audio",
+        "music",
+        "earphones",
+        "headset"
+      ],
+      "className": "slds-icon-custom-custom71",
+      "visible": true,
+      "description": "Represents headphones indicating audio playback, music listening, sound settings, or voice communication features.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom72",
+      "keywords": [
+        "helicopter",
+        "travel",
+        "flight",
+        "chopper",
+        "aircraft",
+        "aviation",
+        "rotor",
+        "transport",
+        "vehicle",
+        "aerial"
+      ],
+      "className": "slds-icon-custom-custom72",
+      "visible": true,
+      "description": "Represents helicopter transportation, aerial vehicles, or aviation-related services and logistics operations.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom73",
+      "keywords": [
+        "shield",
+        "badge",
+        "interstate",
+        "nut",
+        "seed",
+        "growth",
+        "acorn",
+        "oak",
+        "nature",
+        "plant",
+        "food"
+      ],
+      "className": "slds-icon-custom-custom73",
+      "visible": true,
+      "description": "Represents growth potential, natural resources, or foundational elements that develop into larger initiatives.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom74",
+      "keywords": [
+        "hotairballoon",
+        "flight",
+        "hotair",
+        "travel",
+        "balloon",
+        "sky",
+        "float",
+        "adventure",
+        "recreation"
+      ],
+      "className": "slds-icon-custom-custom74",
+      "visible": true,
+      "description": "Represents adventure, exploration, travel activities, or innovative ideas rising to new heights.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom75",
+      "keywords": [
+        "phone",
+        "call",
+        "international",
+        "worldwide",
+        "telecommunication",
+        "globe",
+        "communication",
+        "global",
+        "network"
+      ],
+      "className": "slds-icon-custom-custom75",
+      "visible": true,
+      "description": "Represents international communication, global calling services, or worldwide telecommunications and connectivity.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom76",
+      "keywords": [
+        "key",
+        "password",
+        "security",
+        "access",
+        "unlock",
+        "credential",
+        "authentication",
+        "permission"
+      ],
+      "className": "slds-icon-custom-custom76",
+      "visible": true,
+      "description": "Represents access control, authentication keys, security credentials, or unlocking permissions and features.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom77",
+      "keywords": [
+        "lock",
+        "password",
+        "security",
+        "unlocked",
+        "open",
+        "accessible",
+        "access",
+        "permission",
+        "protection",
+        "authentication"
+      ],
+      "className": "slds-icon-custom-custom77",
+      "visible": true,
+      "description": "Represents unlocked state, granted access, open permissions, or security settings allowing entry.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom78",
+      "keywords": [
+        "map",
+        "world",
+        "travel",
+        "navigation",
+        "directions",
+        "route",
+        "location",
+        "geography",
+        "direction",
+        "path"
+      ],
+      "className": "slds-icon-custom-custom78",
+      "visible": true,
+      "description": "Represents maps, navigation tools, location services, route planning, or geographic information and directions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom79",
+      "keywords": [
+        "tapemeasure",
+        "access",
+        "unlock",
+        "authentication",
+        "key",
+        "circle",
+        "security",
+        "permission",
+        "credential"
+      ],
+      "className": "slds-icon-custom-custom79",
+      "visible": true,
+      "description": "Represents key access, security authentication, credential management, or unlocking features and permissions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom80",
+      "keywords": [
+        "motorcycle",
+        "bike",
+        "travel",
+        "delivery",
+        "transport",
+        "vehicle",
+        "rider",
+        "scooter"
+      ],
+      "className": "slds-icon-custom-custom80",
+      "visible": true,
+      "description": "Represents motorcycle transportation, delivery services, vehicle types, or rider-based logistics and mobility.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom81",
+      "keywords": [
+        "music",
+        "notes",
+        "listen",
+        "sound",
+        "audio",
+        "song",
+        "note",
+        "melody",
+        "media",
+        "entertainment"
+      ],
+      "className": "slds-icon-custom-custom81",
+      "visible": true,
+      "description": "Represents music files, audio content, sound settings, media playback, or entertainment resources.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom82",
+      "keywords": [
+        "whistle",
+        "blow",
+        "alarm",
+        "click",
+        "select",
+        "touch",
+        "hand",
+        "pointer",
+        "cursor",
+        "interaction",
+        "gesture"
+      ],
+      "className": "slds-icon-custom-custom82",
+      "visible": true,
+      "description": "Represents click actions, touch interactions, pointer selections, or manual input and gesture controls.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom83",
+      "keywords": [
+        "pencil",
+        "pen",
+        "write",
+        "edit",
+        "modify",
+        "compose",
+        "draw",
+        "create",
+        "annotation"
+      ],
+      "className": "slds-icon-custom-custom83",
+      "visible": true,
+      "description": "Represents editing functions, writing tools, content creation, annotation features, or modification actions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom84",
+      "keywords": [
+        "stamp",
+        "approve",
+        "presentation",
+        "speaker",
+        "lecture",
+        "podium",
+        "stage",
+        "audience",
+        "public",
+        "speech"
+      ],
+      "className": "slds-icon-custom-custom84",
+      "visible": true,
+      "description": "Represents presentations, public speaking, stage events, lectures, or speaker and audience management.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom85",
+      "keywords": [
+        "house",
+        "realestate",
+        "sale",
+        "property",
+        "residence",
+        "home",
+        "building",
+        "real",
+        "estate",
+        "shelter"
+      ],
+      "className": "slds-icon-custom-custom85",
+      "visible": true,
+      "description": "Represents home properties, real estate, residential buildings, housing records, or property management.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom86",
+      "keywords": [
+        "medical",
+        "doctor",
+        "firstaid",
+        "hospital",
+        "healthcare",
+        "treatment",
+        "health",
+        "briefcase",
+        "case",
+        "cross",
+        "emergency",
+        "kit"
+      ],
+      "className": "slds-icon-custom-custom86",
+      "visible": true,
+      "description": "Represents medical services, healthcare resources, or first aid kits for emergency treatment and health management.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom87",
+      "keywords": [
+        "safe",
+        "key",
+        "lock",
+        "secure",
+        "confidential",
+        "encrypted",
+        "vault",
+        "security",
+        "storage",
+        "protection",
+        "door",
+        "secured"
+      ],
+      "className": "slds-icon-custom-custom87",
+      "visible": true,
+      "description": "Represents secure storage, vault access, or protected data repositories requiring authentication and security measures.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom88",
+      "keywords": [
+        "sail",
+        "boat",
+        "ship",
+        "marine",
+        "navigation",
+        "sailboat",
+        "nautical",
+        "vessel",
+        "maritime",
+        "sailing",
+        "yacht"
+      ],
+      "className": "slds-icon-custom-custom88",
+      "visible": true,
+      "description": "Represents maritime activities, sailing operations, or nautical services and water-based transportation or recreation.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom89",
+      "keywords": [
+        "saxophone",
+        "jazz",
+        "music",
+        "audio",
+        "entertainment",
+        "performance",
+        "instrument",
+        "sound",
+        "musical",
+        "brass",
+        "melody"
+      ],
+      "className": "slds-icon-custom-custom89",
+      "visible": true,
+      "description": "Represents music services, audio content, entertainment features, or creative media and performance-related activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom90",
+      "keywords": [
+        "balance",
+        "scales",
+        "weight",
+        "justice",
+        "fairness",
+        "compliance",
+        "judgment",
+        "scale",
+        "legal",
+        "law",
+        "measure",
+        "equilibrium"
+      ],
+      "className": "slds-icon-custom-custom90",
+      "visible": true,
+      "description": "Represents legal services, compliance management, balanced decision-making, or justice and fairness in processes.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom91",
+      "keywords": [
+        "protection",
+        "shield",
+        "security",
+        "protect",
+        "secure",
+        "safeguard",
+        "defense",
+        "guard",
+        "safety",
+        "warning",
+        "alert"
+      ],
+      "className": "slds-icon-custom-custom91",
+      "visible": true,
+      "description": "Represents security features, data protection, defensive measures, or safety protocols and risk mitigation strategies.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom92",
+      "keywords": [
+        "cruise",
+        "boat",
+        "travel",
+        "cargo",
+        "shipping",
+        "freight",
+        "ship",
+        "vessel",
+        "maritime",
+        "transport",
+        "ocean"
+      ],
+      "className": "slds-icon-custom-custom92",
+      "visible": true,
+      "description": "Represents shipping operations, maritime logistics, ocean freight services, or transportation and cargo delivery management.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom93",
+      "keywords": [
+        "shoppingcart",
+        "wheels",
+        "ecommerce",
+        "order",
+        "commerce",
+        "cart",
+        "shopping",
+        "purchase",
+        "basket",
+        "buy",
+        "checkout",
+        "retail",
+        "store"
+      ],
+      "className": "slds-icon-custom-custom93",
+      "visible": true,
+      "description": "Represents shopping features, purchase transactions, cart management, or retail operations and ecommerce checkout processes.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom94",
+      "keywords": [
+        "stethoscope",
+        "hear",
+        "listen",
+        "physician",
+        "clinical",
+        "patient",
+        "medical",
+        "health",
+        "doctor",
+        "examination",
+        "diagnosis",
+        "healthcare",
+        "checkup"
+      ],
+      "className": "slds-icon-custom-custom94",
+      "visible": true,
+      "description": "Represents medical examinations, healthcare diagnostics, clinical assessments, or patient health monitoring and physician services.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom95",
+      "keywords": [
+        "stopwatch",
+        "time",
+        "circle",
+        "measure",
+        "chronometer",
+        "timed",
+        "timer",
+        "clock",
+        "duration",
+        "countdown",
+        "speed",
+        "tracking"
+      ],
+      "className": "slds-icon-custom-custom95",
+      "visible": true,
+      "description": "Represents time tracking, countdown timers, duration measurement, or performance monitoring and timed activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom96",
+      "keywords": [
+        "signs",
+        "wayfinder",
+        "direction",
+        "navigate",
+        "guidance",
+        "signpost",
+        "directions",
+        "navigation",
+        "guide",
+        "wayfinding",
+        "pointer",
+        "path",
+        "route"
+      ],
+      "className": "slds-icon-custom-custom96",
+      "visible": true,
+      "description": "Represents navigation options, directional guidance, route selection, or wayfinding tools and path decision-making features.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom97",
+      "keywords": [
+        "temprature",
+        "thermometer",
+        "cold",
+        "measure",
+        "metrics",
+        "tracking",
+        "temperature",
+        "heat",
+        "gauge",
+        "measurement",
+        "scale",
+        "monitor",
+        "reading"
+      ],
+      "className": "slds-icon-custom-custom97",
+      "visible": true,
+      "description": "Represents temperature monitoring, measurement tracking, metric gauges, or performance indicators and threshold monitoring systems.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom98",
+      "keywords": [
+        "truck",
+        "wheels",
+        "move",
+        "transport",
+        "shipment",
+        "courier",
+        "dispatch",
+        "delivery",
+        "vehicle",
+        "shipping",
+        "logistics",
+        "freight",
+        "cargo"
+      ],
+      "className": "slds-icon-custom-custom98",
+      "visible": true,
+      "description": "Represents delivery services, freight transportation, logistics operations, or shipping and cargo dispatch management activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom99",
+      "keywords": [
+        "TV",
+        "antenna",
+        "screen",
+        "entertainment",
+        "viewing",
+        "streaming",
+        "television",
+        "monitor",
+        "display",
+        "broadcast",
+        "media",
+        "video"
+      ],
+      "className": "slds-icon-custom-custom99",
+      "visible": true,
+      "description": "Represents video content, broadcast media, screen displays, or television services and multimedia entertainment features.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom100",
+      "keywords": [
+        "desktop",
+        "computer",
+        "monitor",
+        "display",
+        "screen",
+        "presentation"
+      ],
+      "className": "slds-icon-custom-custom100",
+      "visible": true,
+      "description": "Represents display or presentation mode with a computer monitor or screen device",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom101",
+      "keywords": [
+        "target",
+        "campaign",
+        "user",
+        "locate",
+        "find",
+        "search",
+        "location",
+        "pin",
+        "navigate",
+        "marker"
+      ],
+      "className": "slds-icon-custom-custom101",
+      "visible": true,
+      "description": "Represents location search or finding targets with a location pin and search magnifier combined",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom102",
+      "keywords": [
+        "bar",
+        "graph",
+        "measure",
+        "analytics",
+        "statistics",
+        "metrics",
+        "chart",
+        "bars",
+        "growth",
+        "data"
+      ],
+      "className": "slds-icon-custom-custom102",
+      "visible": true,
+      "description": "Represents data analytics or statistics with ascending bar chart showing growth and performance metrics",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom103",
+      "keywords": [
+        "people",
+        "team",
+        "group",
+        "meeting",
+        "addressbook",
+        "community",
+        "users",
+        "collaboration",
+        "crowd"
+      ],
+      "className": "slds-icon-custom-custom103",
+      "visible": true,
+      "description": "Represents team or group collaboration with multiple person silhouettes indicating community or users",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom104",
+      "keywords": [
+        "layout",
+        "builder",
+        "app",
+        "dashboard",
+        "organize",
+        "grid",
+        "tiles",
+        "sections",
+        "blocks"
+      ],
+      "className": "slds-icon-custom-custom104",
+      "visible": true,
+      "description": "Represents dashboard layout or grid organization with rectangular sections for organizing content or tiles",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom105",
+      "keywords": [
+        "email",
+        "envelope",
+        "letter",
+        "mail",
+        "message",
+        "communication",
+        "send"
+      ],
+      "className": "slds-icon-custom-custom105",
+      "visible": true,
+      "description": "Represents email or messaging communication with an envelope for sending and receiving mail",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom106",
+      "keywords": [
+        "location",
+        "map",
+        "here",
+        "pin",
+        "address",
+        "position",
+        "whereabouts",
+        "marker",
+        "place",
+        "pointer",
+        "navigation",
+        "geolocation"
+      ],
+      "className": "slds-icon-custom-custom106",
+      "visible": true,
+      "description": "Represents a location marker or map pin for indicating geographic positions and addresses on maps.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom107",
+      "keywords": [
+        "home",
+        "house",
+        "entrance",
+        "mainpage",
+        "main",
+        "start",
+        "dashboard",
+        "building",
+        "residence",
+        "homepage",
+        "dwelling",
+        "property"
+      ],
+      "className": "slds-icon-custom-custom107",
+      "visible": true,
+      "description": "Represents a home page, main dashboard, or residential property in navigation and property management contexts.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom108",
+      "keywords": [
+        "settings",
+        "configure",
+        "gears",
+        "menu",
+        "preferences",
+        "options",
+        "tools",
+        "configuration",
+        "cogs",
+        "mechanical",
+        "process",
+        "automation",
+        "workflow"
+      ],
+      "className": "slds-icon-custom-custom108",
+      "visible": true,
+      "description": "Represents system settings, configuration options, or automated processes involving multiple interconnected components or workflows.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom109",
+      "keywords": [
+        "gauge",
+        "speed",
+        "meter",
+        "graph",
+        "metrics",
+        "analytics",
+        "monitor",
+        "speedometer",
+        "dashboard",
+        "performance",
+        "measurement",
+        "progress"
+      ],
+      "className": "slds-icon-custom-custom109",
+      "visible": true,
+      "description": "Represents performance metrics, speed indicators, or measurement gauges for tracking progress and key performance indicators.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom110",
+      "keywords": [
+        "telephone",
+        "mobile",
+        "cell",
+        "talk",
+        "tablet",
+        "device",
+        "portable",
+        "wireless",
+        "phone",
+        "smartphone",
+        "cellular",
+        "handheld",
+        "screen"
+      ],
+      "className": "slds-icon-custom-custom110",
+      "visible": true,
+      "description": "Represents mobile devices, smartphones, or mobile-responsive features for accessing applications on handheld devices.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom111",
+      "keywords": [
+        "personal",
+        "settings",
+        "configure",
+        "gear",
+        "menu",
+        "administrator",
+        "management",
+        "permissions",
+        "user",
+        "person",
+        "profile",
+        "account",
+        "configuration",
+        "preferences"
+      ],
+      "className": "slds-icon-custom-custom111",
+      "visible": true,
+      "description": "Represents user account settings, profile configuration, or administrative preferences for managing individual user options.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom112",
+      "keywords": [
+        "talk",
+        "chat",
+        "message",
+        "conversation",
+        "messaging",
+        "comments",
+        "feedback",
+        "communication",
+        "dialogue",
+        "bubbles",
+        "discussion"
+      ],
+      "className": "slds-icon-custom-custom112",
+      "visible": true,
+      "description": "Represents chat conversations, messaging features, or communication threads between multiple participants in a dialogue.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "custom",
+      "symbol": "custom113",
+      "keywords": [
+        "laptop",
+        "computer",
+        "screen",
+        "workspace",
+        "machine",
+        "terminal",
+        "desktop",
+        "device",
+        "workstation",
+        "notebook",
+        "monitor"
+      ],
+      "className": "slds-icon-custom-custom113",
+      "visible": true,
+      "description": "Represents laptop computers, desktop workstations, or computing devices for accessing applications and performing work tasks.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    }
+  ]
+}

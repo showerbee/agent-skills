@@ -11,19 +11,19 @@ CORE_DIR="$SKILLS_DIR/core"
 echo "=== SLDS Skills Validation ==="
 echo ""
 
-# Check 1: Corpus symlinks exist and resolve
-echo "1. Checking corpus symlinks..."
-if [ -L "$CORPUS_DIR/guidance" ] && [ -d "$CORPUS_DIR/guidance" ]; then
-  echo "   ✓ guidance symlink valid"
+# Check 1: Corpus directories exist
+echo "1. Checking corpus directories..."
+if [ -d "$CORPUS_DIR/guidance" ]; then
+  echo "   ✓ guidance/ exists"
 else
-  echo "   ✗ guidance symlink missing or broken"
+  echo "   ✗ guidance/ missing"
   exit 1
 fi
 
-if [ -L "$CORPUS_DIR/metadata" ] && [ -d "$CORPUS_DIR/metadata" ]; then
-  echo "   ✓ metadata symlink valid"
+if [ -d "$CORPUS_DIR/metadata" ]; then
+  echo "   ✓ metadata/ exists"
 else
-  echo "   ✗ metadata symlink missing or broken"
+  echo "   ✗ metadata/ missing"
   exit 1
 fi
 

@@ -1,0 +1,1285 @@
+{
+  "name": "utility",
+  "description": "Utility icons represent general interface elements and actions. Use these for navigation, search, settings, and common UI patterns.",
+  "whenToUse": "Navigation elements, search functionality, settings, common UI controls",
+  "examples": [
+    "Search bars",
+    "Navigation menus",
+    "Settings panels",
+    "Status indicators"
+  ],
+  "icons": [
+    {
+      "sprite": "utility",
+      "symbol": "add",
+      "keywords": [
+        "plus",
+        "create",
+        "new",
+        "addition",
+        "add",
+        "insert",
+        "cross",
+        "positive"
+      ],
+      "className": "slds-icon-utility-add",
+      "visible": true,
+      "description": "Represents adding or creating a new item or inserting content into the system",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "adduser",
+      "keywords": [
+        "user",
+        "person",
+        "add",
+        "team",
+        "contact",
+        "plus",
+        "adduser",
+        "invite",
+        "member",
+        "create",
+        "profile",
+        "avatar"
+      ],
+      "className": "slds-icon-utility-adduser",
+      "visible": true,
+      "description": "Represents adding a new user or inviting someone to join with user profile creation",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "animal_and_nature",
+      "keywords": [
+        "nature",
+        "animal",
+        "wildlife",
+        "bear",
+        "cody",
+        "animals",
+        "face",
+        "creature",
+        "mammal"
+      ],
+      "className": "slds-icon-utility-animal-and-nature",
+      "visible": true,
+      "description": "Represents animal and nature related content, emoji categories, or environmental data and wildlife information",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "announcement",
+      "keywords": [
+        "notification",
+        "speaker",
+        "announce",
+        "megaphone",
+        "news",
+        "announcement",
+        "broadcast",
+        "notify",
+        "alert",
+        "message",
+        "amplifier",
+        "sound",
+        "bullhorn",
+        "loudspeaker"
+      ],
+      "className": "slds-icon-utility-announcement",
+      "visible": true,
+      "description": "Represents announcements, broadcasts, or important messages that need to be communicated to users or teams",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "answer_best",
+      "keywords": [
+        "best",
+        "answer",
+        "correct",
+        "solution",
+        "check",
+        "chat",
+        "speechbubble",
+        "verified",
+        "approved",
+        "accepted",
+        "bubble",
+        "message",
+        "checkmark",
+        "star"
+      ],
+      "className": "slds-icon-utility-answer-best",
+      "visible": true,
+      "description": "Represents the best or verified answer in a conversation marked with checkmark and star",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "answer_private",
+      "keywords": [
+        "private",
+        "answer",
+        "secret",
+        "confidential",
+        "checkmark",
+        "speechbubble",
+        "secure",
+        "restricted",
+        "chat",
+        "bubble",
+        "message",
+        "check",
+        "lock"
+      ],
+      "className": "slds-icon-utility-answer-private",
+      "visible": true,
+      "description": "Indicates a private or restricted answer in a conversation marked with checkmark and lock",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "answer_public",
+      "keywords": [
+        "public",
+        "answer",
+        "open",
+        "shared",
+        "speechbubble",
+        "reply",
+        "comment",
+        "feedback",
+        "chat",
+        "bubble",
+        "checkmark",
+        "message",
+        "conversation",
+        "verified",
+        "communication",
+        "response"
+      ],
+      "className": "slds-icon-utility-answer-public",
+      "visible": true,
+      "description": "Represents a public answer or verified response in a conversation or community discussion thread",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "approval",
+      "keywords": [
+        "approve",
+        "check",
+        "accept",
+        "success",
+        "stamp",
+        "approval",
+        "authorize",
+        "verify",
+        "confirm",
+        "seal",
+        "authorized",
+        "verified",
+        "official",
+        "mark"
+      ],
+      "className": "slds-icon-utility-approval",
+      "visible": true,
+      "description": "Represents approval processes, authorization workflows, or official verification and sign-off on documents or requests",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "apps",
+      "keywords": [
+        "applications",
+        "menu",
+        "grid",
+        "launcher",
+        "switcher",
+        "waffle",
+        "apps",
+        "programs",
+        "squares",
+        "tiles",
+        "blocks"
+      ],
+      "className": "slds-icon-utility-apps",
+      "visible": true,
+      "description": "Represents application launcher, app menu, or grid view for accessing multiple applications and programs",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "arrowdown",
+      "keywords": [
+        "down",
+        "arrow",
+        "expand",
+        "show",
+        "arrowdown",
+        "descend",
+        "decrease",
+        "sort",
+        "move",
+        "direction"
+      ],
+      "className": "slds-icon-utility-arrowdown",
+      "visible": true,
+      "description": "Represents downward direction for sorting, scrolling, or moving items in descending order",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "arrowup",
+      "keywords": [
+        "up",
+        "arrow",
+        "collapse",
+        "hide",
+        "arrowup",
+        "ascend",
+        "increase",
+        "sort",
+        "move",
+        "direction"
+      ],
+      "className": "slds-icon-utility-arrowup",
+      "visible": true,
+      "description": "Represents upward direction for sorting, scrolling, or moving items in ascending order",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "attach",
+      "keywords": [
+        "attachment",
+        "paperclip",
+        "file",
+        "link",
+        "attach",
+        "clip",
+        "connect",
+        "fasten",
+        "join"
+      ],
+      "className": "slds-icon-utility-attach",
+      "visible": true,
+      "description": "Indicates attaching files or documents to records, emails, or other content items",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "back",
+      "keywords": [
+        "previous",
+        "return",
+        "go back",
+        "navigate",
+        "left",
+        "arrow",
+        "back",
+        "undo",
+        "pointing",
+        "navigation"
+      ],
+      "className": "slds-icon-utility-back",
+      "visible": true,
+      "description": "Represents navigation action to go back to the previous page or screen location.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "ban",
+      "keywords": [
+        "block",
+        "prohibit",
+        "forbidden",
+        "restrict",
+        "hold",
+        "donotenter",
+        "ban",
+        "deny",
+        "circle",
+        "minus",
+        "subtract",
+        "remove"
+      ],
+      "className": "slds-icon-utility-ban",
+      "visible": true,
+      "description": "Indicates prohibition or blocking action to prevent access or remove permissions from resources.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "bulb",
+      "keywords": [
+        "lightbulb",
+        "idea",
+        "inspiration",
+        "light"
+      ],
+      "className": "slds-icon-utility-bulb",
+      "visible": true
+    },
+    {
+      "sprite": "utility",
+      "symbol": "case",
+      "keywords": [
+        "support",
+        "ticket",
+        "issue",
+        "help",
+        "service",
+        "case",
+        "briefcase",
+        "suitcase",
+        "container",
+        "business",
+        "folder",
+        "handle"
+      ],
+      "className": "slds-icon-utility-case",
+      "visible": true,
+      "description": "Represents customer support cases, service tickets, or issue tracking records",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "chart",
+      "keywords": [
+        "graph",
+        "analytics",
+        "data",
+        "visualization",
+        "pie",
+        "chart",
+        "report",
+        "statistics",
+        "circle",
+        "segment"
+      ],
+      "className": "slds-icon-utility-chart",
+      "visible": true,
+      "description": "Represents displaying data visualizations, graphs, or statistical information in chart format",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "chat",
+      "keywords": [
+        "message",
+        "conversation",
+        "talk",
+        "discussion",
+        "chat",
+        "messaging",
+        "communicate",
+        "bubble",
+        "speech",
+        "dots",
+        "communication",
+        "dialogue",
+        "ellipsis"
+      ],
+      "className": "slds-icon-utility-chat",
+      "visible": true,
+      "description": "Represents initiating or accessing chat conversations and messaging functionality",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "check",
+      "keywords": [
+        "success",
+        "complete",
+        "done",
+        "verified",
+        "select",
+        "check",
+        "confirm",
+        "approve",
+        "validate",
+        "verify",
+        "checkmark",
+        "tick",
+        "validation",
+        "correct"
+      ],
+      "className": "slds-icon-utility-check",
+      "visible": true,
+      "description": "Represents confirmation, approval, validation, or successful completion of an action or task",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "chevronleft",
+      "keywords": [
+        "left",
+        "previous",
+        "back",
+        "arrow",
+        "chevronleft",
+        "navigate",
+        "return",
+        "backward",
+        "chevron",
+        "westward"
+      ],
+      "className": "slds-icon-utility-chevronleft",
+      "visible": true,
+      "description": "Represents navigating backward, returning to previous content, or moving left in a sequence",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "chevronright",
+      "keywords": [
+        "right",
+        "next",
+        "forward",
+        "arrow",
+        "chevronright",
+        "navigate",
+        "advance",
+        "chevron",
+        "ahead",
+        "eastward"
+      ],
+      "className": "slds-icon-utility-chevronright",
+      "visible": true,
+      "description": "Represents navigating forward, proceeding to next content, or moving right in a sequence",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "close",
+      "keywords": [
+        "exit",
+        "cancel",
+        "dismiss",
+        "x",
+        "back",
+        "close",
+        "remove",
+        "cross"
+      ],
+      "className": "slds-icon-utility-close",
+      "visible": true,
+      "description": "Represents closing a window, dialog, modal, or dismissing a notification or message from the interface.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "delete",
+      "keywords": [
+        "remove",
+        "trash",
+        "erase",
+        "eliminate",
+        "garbage",
+        "delete",
+        "discard",
+        "bin",
+        "waste"
+      ],
+      "className": "slds-icon-utility-delete",
+      "visible": true,
+      "description": "Represents delete action to permanently remove or discard items by moving them to trash or recycle bin.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "description",
+      "keywords": [
+        "text",
+        "document",
+        "content",
+        "details",
+        "description",
+        "notes",
+        "information",
+        "summary",
+        "lines",
+        "paper",
+        "page",
+        "writing"
+      ],
+      "className": "slds-icon-utility-description",
+      "visible": true,
+      "description": "Represents a description field or area containing detailed text information about an item.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "download",
+      "keywords": [
+        "save",
+        "export",
+        "get",
+        "retrieve",
+        "download",
+        "fetch",
+        "arrow",
+        "down",
+        "tray",
+        "import",
+        "transfer",
+        "descending"
+      ],
+      "className": "slds-icon-utility-download",
+      "visible": true,
+      "description": "Represents the action to download or save files and data from the system to local storage.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "edit",
+      "keywords": [
+        "modify",
+        "change",
+        "update",
+        "pencil",
+        "pen",
+        "write",
+        "edit",
+        "revise",
+        "compose",
+        "draw",
+        "annotate"
+      ],
+      "className": "slds-icon-utility-edit",
+      "visible": true,
+      "description": "Represents the action to edit or modify existing content, records, or text fields.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "email",
+      "keywords": [
+        "mail",
+        "message",
+        "correspondence",
+        "inbox",
+        "envelope",
+        "letter",
+        "email",
+        "send",
+        "communication"
+      ],
+      "className": "slds-icon-utility-email",
+      "visible": true,
+      "description": "Represents email messages, correspondence, or the action to send or compose electronic mail.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "error",
+      "keywords": [
+        "problem",
+        "issue",
+        "warning",
+        "alert",
+        "failure",
+        "error",
+        "forbidden",
+        "denied",
+        "blocked",
+        "invalid",
+        "circle",
+        "slash",
+        "prohibition",
+        "stop",
+        "cancel",
+        "restrict"
+      ],
+      "className": "slds-icon-utility-error",
+      "visible": true,
+      "description": "Represents an error or prohibition with a circle and diagonal slash indicating something is blocked or forbidden.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "event",
+      "keywords": [
+        "calendar",
+        "schedule",
+        "appointment",
+        "meeting",
+        "date",
+        "event",
+        "grid",
+        "month",
+        "planner",
+        "time"
+      ],
+      "className": "slds-icon-utility-event",
+      "visible": true,
+      "description": "Represents an event or appointment with a calendar grid showing scheduled dates or planned meetings and activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "filter",
+      "keywords": [
+        "sort",
+        "refine",
+        "narrow",
+        "search",
+        "funnel",
+        "reduce",
+        "sift",
+        "order",
+        "filter",
+        "criteria",
+        "arrow",
+        "downward",
+        "list"
+      ],
+      "className": "slds-icon-utility-filter",
+      "visible": true,
+      "description": "Represents filtering or refining data to narrow down results based on specific criteria or conditions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "forward",
+      "keywords": [
+        "next",
+        "advance",
+        "proceed",
+        "continue",
+        "arrow",
+        "forward",
+        "navigate",
+        "right",
+        "direction",
+        "navigation"
+      ],
+      "className": "slds-icon-utility-forward",
+      "visible": true,
+      "description": "Represents forward navigation, advancing to the next item, or proceeding to the following step or page.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "help",
+      "keywords": [
+        "support",
+        "assistance",
+        "question",
+        "info",
+        "questionmark",
+        "help",
+        "information",
+        "answer",
+        "faq",
+        "guide",
+        "mark",
+        "query"
+      ],
+      "className": "slds-icon-utility-help",
+      "visible": true,
+      "description": "Represents help or support functionality, providing access to assistance and information resources.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "home",
+      "keywords": [
+        "dashboard",
+        "main",
+        "start",
+        "landing",
+        "beginning",
+        "overview",
+        "summary",
+        "house",
+        "app",
+        "homepage",
+        "home",
+        "residence",
+        "building",
+        "roof",
+        "dwelling"
+      ],
+      "className": "slds-icon-utility-home",
+      "visible": true,
+      "description": "Indicates the home page or main dashboard, providing navigation to the primary starting location.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "info",
+      "keywords": [
+        "information",
+        "details",
+        "help",
+        "learn",
+        "question",
+        "explain",
+        "info",
+        "about",
+        "circle",
+        "letter",
+        "tooltip"
+      ],
+      "className": "slds-icon-utility-info",
+      "visible": true,
+      "description": "Represents information or help content available in a solid filled circle",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "like",
+      "keywords": [
+        "favorite",
+        "thumbs up",
+        "approve",
+        "like",
+        "thumbsup",
+        "love",
+        "endorse",
+        "recommend",
+        "thumbs",
+        "up",
+        "positive",
+        "agreement"
+      ],
+      "className": "slds-icon-utility-like",
+      "visible": true,
+      "description": "Represents approval, endorsement, positive feedback, or the action to like or favorite content.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "link",
+      "keywords": [
+        "connect",
+        "url",
+        "hyperlink",
+        "reference",
+        "website",
+        "link",
+        "chain",
+        "attach",
+        "connection",
+        "join"
+      ],
+      "className": "slds-icon-utility-link",
+      "visible": true,
+      "description": "Represents hyperlinks, URLs, connections between resources, or the action to link items together.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "location",
+      "keywords": [
+        "place",
+        "map",
+        "address",
+        "where",
+        "navigation",
+        "travel",
+        "location",
+        "geography",
+        "destination",
+        "pin",
+        "marker"
+      ],
+      "className": "slds-icon-utility-location",
+      "visible": true,
+      "description": "Represents geographic locations, addresses, map markers, or navigation points for spatial reference and wayfinding.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "lock",
+      "keywords": [
+        "secure",
+        "private",
+        "protected",
+        "locked",
+        "lock",
+        "password",
+        "security",
+        "restricted",
+        "padlock",
+        "keyhole"
+      ],
+      "className": "slds-icon-utility-lock",
+      "visible": true,
+      "description": "Represents security, locked status, restricted access, privacy protection, or content that requires authentication.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "menu",
+      "keywords": [
+        "navigation",
+        "options",
+        "list",
+        "hamburger"
+      ],
+      "className": "slds-icon-utility-menu",
+      "visible": true
+    },
+    {
+      "sprite": "utility",
+      "symbol": "more",
+      "keywords": [
+        "additional",
+        "extra",
+        "options",
+        "ellipsis",
+        "viewall",
+        "expand",
+        "showmore",
+        "ellipses",
+        "more",
+        "menu",
+        "actions",
+        "dots",
+        "three",
+        "circle"
+      ],
+      "className": "slds-icon-utility-more",
+      "visible": true,
+      "description": "Indicates additional options or actions available through a menu of choices",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "new",
+      "keywords": [
+        "create",
+        "add",
+        "fresh",
+        "start",
+        "new",
+        "insert",
+        "plus",
+        "circle",
+        "positive"
+      ],
+      "className": "slds-icon-utility-new",
+      "visible": true,
+      "description": "Represents the action to create or add a new item or record",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "notification",
+      "keywords": [
+        "alert",
+        "bell",
+        "message",
+        "update",
+        "notification",
+        "reminder",
+        "updates",
+        "ring",
+        "chime"
+      ],
+      "className": "slds-icon-utility-notification",
+      "visible": true,
+      "description": "Indicates notifications, alerts, or reminders that require user attention",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "phone",
+      "keywords": [
+        "call",
+        "telephone",
+        "contact",
+        "dial"
+      ],
+      "className": "slds-icon-utility-phone",
+      "visible": true
+    },
+    {
+      "sprite": "utility",
+      "symbol": "refresh",
+      "keywords": [
+        "reload",
+        "update",
+        "sync",
+        "renew",
+        "restart",
+        "refresh",
+        "arrow",
+        "circular",
+        "rotate",
+        "curved"
+      ],
+      "className": "slds-icon-utility-refresh",
+      "visible": true,
+      "description": "Represents the action to refresh or reload content to display the most current information.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "save",
+      "keywords": [
+        "store",
+        "keep",
+        "preserve",
+        "submit",
+        "persist",
+        "commit",
+        "finalize",
+        "disk",
+        "floppydisc",
+        "disc",
+        "save",
+        "download",
+        "floppy",
+        "storage"
+      ],
+      "className": "slds-icon-utility-save",
+      "visible": true,
+      "description": "Represents save action to store or persist changes made to records, files, or configurations.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "search",
+      "keywords": [
+        "find",
+        "lookup",
+        "query",
+        "magnifying glass",
+        "discover",
+        "locate",
+        "filter",
+        "explore",
+        "magnifyingglass",
+        "look",
+        "search",
+        "magnify",
+        "glass"
+      ],
+      "className": "slds-icon-utility-search",
+      "visible": true,
+      "description": "Represents search functionality for finding records, content, or data by entering keywords or criteria.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "settings",
+      "keywords": [
+        "configure",
+        "preferences",
+        "options",
+        "gear",
+        "settings",
+        "gears",
+        "menu",
+        "configuration",
+        "controls",
+        "cog",
+        "tools",
+        "mechanical"
+      ],
+      "className": "slds-icon-utility-settings",
+      "visible": true,
+      "description": "Represents settings, configurations, preferences, or system options for customizing application behavior and user experience.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "share",
+      "keywords": [
+        "send",
+        "distribute",
+        "publish",
+        "social",
+        "share",
+        "export",
+        "arrow",
+        "upload",
+        "box",
+        "outward",
+        "forward",
+        "curved"
+      ],
+      "className": "slds-icon-utility-share",
+      "visible": true,
+      "description": "Represents the action to share or export content with an arrow pointing outward from a box.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "star",
+      "keywords": [
+        "favorite",
+        "rating",
+        "important",
+        "highlight"
+      ],
+      "className": "slds-icon-utility-star",
+      "visible": true
+    },
+    {
+      "sprite": "utility",
+      "symbol": "success",
+      "keywords": [
+        "check",
+        "complete",
+        "done",
+        "verified",
+        "victory",
+        "correct",
+        "success",
+        "completed",
+        "passed",
+        "validated",
+        "checkmark",
+        "circle",
+        "confirmed",
+        "approved"
+      ],
+      "className": "slds-icon-utility-success",
+      "visible": true,
+      "description": "Indicates successful completion, confirmation, or approval of an action, task, or validation process.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "upload",
+      "keywords": [
+        "import",
+        "add",
+        "send",
+        "transfer",
+        "file",
+        "document",
+        "submit",
+        "upload",
+        "publish",
+        "share",
+        "arrow",
+        "upward",
+        "tray",
+        "cloud"
+      ],
+      "className": "slds-icon-utility-upload",
+      "visible": true,
+      "description": "Represents uploading files or data from local storage to a server or cloud service.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "user",
+      "keywords": [
+        "person",
+        "profile",
+        "account",
+        "avatar",
+        "user",
+        "contact",
+        "individual"
+      ],
+      "className": "slds-icon-utility-user",
+      "visible": true,
+      "description": "Represents a user account or individual person, indicating personal profile information or contact records.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "warning",
+      "keywords": [
+        "caution",
+        "alert",
+        "attention",
+        "notice",
+        "yield",
+        "problem",
+        "unsuccessful",
+        "error",
+        "warning",
+        "danger",
+        "exclamation",
+        "triangle"
+      ],
+      "className": "slds-icon-utility-warning",
+      "visible": true,
+      "description": "Represents warning or caution message with triangle and exclamation point",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "utility",
+      "symbol": "world",
+      "keywords": [
+        "globe",
+        "earth",
+        "international",
+        "global",
+        "planet",
+        "world",
+        "worldwide",
+        "geography",
+        "language",
+        "continents",
+        "sphere",
+        "map"
+      ],
+      "className": "slds-icon-utility-world",
+      "visible": true,
+      "description": "Represents global settings, international features, world regions, or geographic data and localization options",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    }
+  ]
+}

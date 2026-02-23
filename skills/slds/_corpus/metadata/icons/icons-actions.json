@@ -1,0 +1,2176 @@
+{
+  "name": "action",
+  "description": "Action icons represent user interactions and commands. Use these for buttons, menu items, and interactive elements that perform specific functions.",
+  "whenToUse": "Buttons, menu items, action items, interactive controls",
+  "examples": [
+    "Save buttons",
+    "Delete actions",
+    "Edit forms",
+    "Navigation controls"
+  ],
+  "icons": [
+    {
+      "sprite": "action",
+      "symbol": "add_contact",
+      "keywords": [
+        "add",
+        "user",
+        "customer",
+        "addition",
+        "contact",
+        "create",
+        "new",
+        "insert",
+        "person",
+        "profile",
+        "plus",
+        "people"
+      ],
+      "className": "slds-icon-action-add-contact",
+      "visible": true,
+      "description": "Represents adding a new contact or user to the system or contact list",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "add_file",
+      "keywords": [
+        "add",
+        "document",
+        "paper",
+        "addition",
+        "file",
+        "upload",
+        "attach",
+        "insert",
+        "page",
+        "plus",
+        "create"
+      ],
+      "className": "slds-icon-action-add-file",
+      "visible": true,
+      "description": "Represents adding or uploading a new file or document to the system",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "add_photo_video",
+      "keywords": [
+        "add",
+        "camera",
+        "picture",
+        "movie",
+        "addition",
+        "photo",
+        "video",
+        "upload",
+        "attach",
+        "capture",
+        "media",
+        "plus",
+        "image"
+      ],
+      "className": "slds-icon-action-add-photo-video",
+      "visible": true,
+      "description": "Represents adding photos or videos to records or uploading media content",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "add_relationship",
+      "keywords": [
+        "add",
+        "handshake",
+        "partnership",
+        "addition",
+        "relationship",
+        "connect",
+        "associate",
+        "link",
+        "plus",
+        "square",
+        "boxes",
+        "create"
+      ],
+      "className": "slds-icon-action-add-relationship",
+      "visible": true,
+      "description": "Represents creating a new relationship or connection between records or entities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "adjust_value",
+      "keywords": [
+        "adjust",
+        "value",
+        "modify",
+        "edit",
+        "configure",
+        "slider",
+        "pencil",
+        "settings",
+        "change"
+      ],
+      "className": "slds-icon-action-adjust-value",
+      "visible": true,
+      "description": "Represents adjusting or modifying a value or setting with editing or configuration controls",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "announcement",
+      "keywords": [
+        "notification",
+        "speaker",
+        "noisemaker",
+        "loudspeaker",
+        "shout",
+        "announcement",
+        "broadcast",
+        "notify",
+        "alert",
+        "message",
+        "megaphone",
+        "amplifier",
+        "sound",
+        "bullhorn"
+      ],
+      "className": "slds-icon-action-announcement",
+      "visible": true,
+      "description": "Represents announcements, broadcasts, or important messages that need to be communicated to users or teams",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "apex",
+      "keywords": [
+        "code",
+        "apex",
+        "programming",
+        "development",
+        "chevron",
+        "bracket",
+        "greater",
+        "underscore",
+        "terminal"
+      ],
+      "className": "slds-icon-action-apex",
+      "visible": true,
+      "description": "Represents code development, programming language features, or technical customization and scripting capabilities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "approval",
+      "keywords": [
+        "acceptance",
+        "agreement",
+        "consent",
+        "success",
+        "checkmark",
+        "approval",
+        "authorize",
+        "approve",
+        "verify",
+        "confirm",
+        "stamp",
+        "seal",
+        "authorized",
+        "verified",
+        "official"
+      ],
+      "className": "slds-icon-action-approval",
+      "visible": true,
+      "description": "Represents approval processes, authorization workflows, or official verification and sign-off on documents or requests",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "back",
+      "keywords": [
+        "previous",
+        "before",
+        "reverse",
+        "arrow",
+        "back",
+        "return",
+        "navigate",
+        "undo",
+        "left",
+        "pointing",
+        "navigation"
+      ],
+      "className": "slds-icon-action-back",
+      "visible": true,
+      "description": "Represents navigation action to go back to the previous page or screen location.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "bug",
+      "keywords": [
+        "issue",
+        "crash",
+        "insect",
+        "bug",
+        "error",
+        "defect",
+        "problem",
+        "troubleshoot"
+      ],
+      "className": "slds-icon-action-bug",
+      "visible": true,
+      "description": "Represents software bugs, errors, defects, or issues that require troubleshooting and resolution.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "call",
+      "keywords": [
+        "phone",
+        "ring",
+        "reachout",
+        "call",
+        "telephone",
+        "handset",
+        "receiver",
+        "communication",
+        "contact",
+        "dial"
+      ],
+      "className": "slds-icon-action-call",
+      "visible": true,
+      "description": "Represents making or receiving phone calls and telephone communication actions",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "canvas",
+      "keywords": [
+        "picture",
+        "puzzle",
+        "paint",
+        "painting",
+        "canvas",
+        "integration",
+        "app",
+        "extension",
+        "connect",
+        "piece",
+        "addon"
+      ],
+      "className": "slds-icon-action-canvas",
+      "visible": true,
+      "description": "Represents canvas apps or third-party integrations that extend platform functionality.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "change_owner",
+      "keywords": [
+        "change",
+        "user",
+        "alter",
+        "modify",
+        "replace",
+        "owner",
+        "reassign",
+        "transfer",
+        "delegate",
+        "assign",
+        "person",
+        "arrow",
+        "circular",
+        "profile",
+        "rotation"
+      ],
+      "className": "slds-icon-action-change-owner",
+      "visible": true,
+      "description": "Represents transferring or reassigning ownership of a record or item to another user",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "change_record_type",
+      "keywords": [
+        "change",
+        "file",
+        "alter",
+        "modify",
+        "replace",
+        "record",
+        "type",
+        "convert",
+        "transform",
+        "switch",
+        "squares",
+        "rectangles",
+        "arrows",
+        "circular",
+        "rotation"
+      ],
+      "className": "slds-icon-action-change-record-type",
+      "visible": true,
+      "description": "Represents changing or converting the type of a record from one category to another",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "check",
+      "keywords": [
+        "success",
+        "mark",
+        "checkbox",
+        "checkmark",
+        "check",
+        "confirm",
+        "approve",
+        "validate",
+        "verify",
+        "complete",
+        "tick",
+        "validation",
+        "correct"
+      ],
+      "className": "slds-icon-action-check",
+      "visible": true,
+      "description": "Represents confirmation, approval, validation, or successful completion of an action or task",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "clone",
+      "keywords": [
+        "duplicate",
+        "copy",
+        "reproduce",
+        "twofer",
+        "clone",
+        "replicate",
+        "document",
+        "papers",
+        "stack",
+        "multiple"
+      ],
+      "className": "slds-icon-action-clone",
+      "visible": true,
+      "description": "Represents the action to create a duplicate copy of an existing record or item.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "close",
+      "keywords": [
+        "exit",
+        "x",
+        "depart",
+        "escape",
+        "close",
+        "cancel",
+        "dismiss",
+        "remove",
+        "cross"
+      ],
+      "className": "slds-icon-action-close",
+      "visible": true,
+      "description": "Represents closing a window, dialog, modal, or dismissing a notification or message from the interface.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "defer",
+      "keywords": [
+        "delay",
+        "postpone",
+        "clock",
+        "defer",
+        "reschedule",
+        "time",
+        "schedule",
+        "wait",
+        "later"
+      ],
+      "className": "slds-icon-action-defer",
+      "visible": true,
+      "description": "Represents the action to postpone or delay a task or activity to a later time.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "delete",
+      "keywords": [
+        "trash",
+        "trashcan",
+        "erase",
+        "remove",
+        "destroy",
+        "cancel",
+        "discard",
+        "eliminate",
+        "delete",
+        "bin",
+        "garbage",
+        "waste"
+      ],
+      "className": "slds-icon-action-delete",
+      "visible": true,
+      "description": "Represents delete action to permanently remove or discard items by moving them to trash or recycle bin.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "description",
+      "keywords": [
+        "text",
+        "written",
+        "content",
+        "description",
+        "details",
+        "notes",
+        "information",
+        "summary",
+        "document",
+        "lines",
+        "paper",
+        "page",
+        "writing"
+      ],
+      "className": "slds-icon-action-description",
+      "visible": true,
+      "description": "Represents a description field or area containing detailed text information about an item.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "dial_in",
+      "keywords": [
+        "phone",
+        "call",
+        "dots",
+        "3x3",
+        "dial",
+        "keypad",
+        "number",
+        "telephone",
+        "grid"
+      ],
+      "className": "slds-icon-action-dial-in",
+      "visible": true,
+      "description": "Represents the action to dial in or make a phone call using a numeric keypad.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "download",
+      "keywords": [
+        "download",
+        "file",
+        "digitize",
+        "save",
+        "export",
+        "fetch",
+        "retrieve",
+        "arrow",
+        "down",
+        "tray",
+        "import",
+        "transfer",
+        "descending"
+      ],
+      "className": "slds-icon-action-download",
+      "visible": true,
+      "description": "Represents the action to download or save files and data from the system to local storage.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "edit",
+      "keywords": [
+        "create",
+        "editing",
+        "pencil",
+        "edit",
+        "modify",
+        "change",
+        "update",
+        "revise",
+        "write",
+        "compose",
+        "draw",
+        "annotate"
+      ],
+      "className": "slds-icon-action-edit",
+      "visible": true,
+      "description": "Represents the action to edit or modify existing content, records, or text fields.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "edit_groups",
+      "keywords": [
+        "update",
+        "add",
+        "pencil",
+        "edit",
+        "groups",
+        "manage",
+        "members",
+        "team",
+        "people",
+        "users",
+        "group"
+      ],
+      "className": "slds-icon-action-edit-groups",
+      "visible": true,
+      "description": "Represents the action to edit or manage group membership and user assignments within teams.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "edit_relationship",
+      "keywords": [
+        "update",
+        "add",
+        "pencil",
+        "affiliation",
+        "edit",
+        "relationship",
+        "connection",
+        "association",
+        "link",
+        "arrow",
+        "mapping"
+      ],
+      "className": "slds-icon-action-edit-relationship",
+      "visible": true,
+      "description": "Represents the action to edit or modify relationships and connections between records or entities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "email",
+      "keywords": [
+        "mail",
+        "message",
+        "email",
+        "correspondence",
+        "send",
+        "envelope",
+        "letter",
+        "communication"
+      ],
+      "className": "slds-icon-action-email",
+      "visible": true,
+      "description": "Represents email messages, correspondence, or the action to send or compose electronic mail.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "fallback",
+      "keywords": [
+        "alternative",
+        "contigency",
+        "planb",
+        "reserve",
+        "fallback",
+        "default",
+        "backup",
+        "substitute",
+        "lightning",
+        "bolt",
+        "electric",
+        "power",
+        "energy",
+        "flash",
+        "quick"
+      ],
+      "className": "slds-icon-action-fallback",
+      "visible": true,
+      "description": "Represents fallback option or default alternative when primary action or resource is unavailable.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "filter",
+      "keywords": [
+        "find",
+        "sort",
+        "narrow",
+        "funnel",
+        "filter",
+        "refine",
+        "search",
+        "criteria",
+        "arrow",
+        "downward",
+        "reduce",
+        "list"
+      ],
+      "className": "slds-icon-action-filter",
+      "visible": true,
+      "description": "Represents filtering or refining data to narrow down results based on specific criteria or conditions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "flow",
+      "keywords": [
+        "progress",
+        "direction",
+        "forward",
+        "groove",
+        "flow",
+        "automation",
+        "workflow",
+        "process",
+        "sequence",
+        "progression",
+        "waves",
+        "stream",
+        "lines",
+        "movement",
+        "motion"
+      ],
+      "className": "slds-icon-action-flow",
+      "visible": true,
+      "description": "Represents flows or automated processes that execute sequential actions and business logic without code.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "follow",
+      "keywords": [
+        "add",
+        "follower",
+        "plus",
+        "social",
+        "follow",
+        "subscribe",
+        "watch",
+        "track",
+        "document"
+      ],
+      "className": "slds-icon-action-follow",
+      "visible": true,
+      "description": "Represents the action to follow or subscribe to a record to receive updates and notifications.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "following",
+      "keywords": [
+        "check",
+        "follow",
+        "add",
+        "following",
+        "subscribe",
+        "track",
+        "watch",
+        "monitor",
+        "checkmark",
+        "person",
+        "profile",
+        "verified",
+        "user",
+        "approved",
+        "confirmation"
+      ],
+      "className": "slds-icon-action-following",
+      "visible": true,
+      "description": "Represents the action of following or subscribing to a user or record with confirmation status",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "freeze_user",
+      "keywords": [
+        "snowflake",
+        "block",
+        "archive",
+        "freeze",
+        "user",
+        "deactivate",
+        "suspend",
+        "disable",
+        "lock",
+        "cold",
+        "ice"
+      ],
+      "className": "slds-icon-action-freeze-user",
+      "visible": true,
+      "description": "Indicates freezing or suspending a user account to prevent access or activity",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "goal",
+      "keywords": [
+        "flag",
+        "target",
+        "achievement",
+        "aim",
+        "goal",
+        "objective",
+        "milestone",
+        "checkered",
+        "finish",
+        "racing"
+      ],
+      "className": "slds-icon-action-goal",
+      "visible": true,
+      "description": "Represents goals, targets, or objectives to be achieved or completed",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "google_news",
+      "keywords": [
+        "googlenews?",
+        "google",
+        "news",
+        "articles",
+        "feed",
+        "updates",
+        "headlines",
+        "newspaper",
+        "article",
+        "media",
+        "publication",
+        "content",
+        "document"
+      ],
+      "className": "slds-icon-action-google-news",
+      "visible": true,
+      "description": "Indicates news articles, media feeds, or content updates from external sources",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "info",
+      "keywords": [
+        "help",
+        "information",
+        "tip",
+        "support",
+        "tooltip",
+        "info",
+        "details",
+        "about",
+        "circle",
+        "letter"
+      ],
+      "className": "slds-icon-action-info",
+      "visible": true,
+      "description": "Represents information or help content available in a solid filled circle",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "join_group",
+      "keywords": [
+        "people",
+        "plus",
+        "add",
+        "team",
+        "join",
+        "group",
+        "subscribe",
+        "enroll",
+        "person",
+        "member"
+      ],
+      "className": "slds-icon-action-join-group",
+      "visible": true,
+      "description": "Represents joining or adding a user to a group, team, or community",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "lead_convert",
+      "keywords": [
+        "arrow",
+        "change",
+        "transform",
+        "lead",
+        "convert",
+        "process",
+        "rotate",
+        "circular",
+        "refresh",
+        "cycle"
+      ],
+      "className": "slds-icon-action-lead-convert",
+      "visible": true,
+      "description": "Indicates converting a lead into an account, contact, or opportunity",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "leave_group",
+      "keywords": [
+        "people",
+        "minus",
+        "close",
+        "leave",
+        "group",
+        "remove",
+        "exit",
+        "unsubscribe",
+        "withdraw",
+        "person",
+        "subtract",
+        "member"
+      ],
+      "className": "slds-icon-action-leave-group",
+      "visible": true,
+      "description": "Represents leaving or removing a user from a group, team, or community",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "log_a_call",
+      "keywords": [
+        "callhistory",
+        "notes",
+        "phone",
+        "book",
+        "log",
+        "call",
+        "record",
+        "logging",
+        "notebook",
+        "document",
+        "communication"
+      ],
+      "className": "slds-icon-action-log-a-call",
+      "visible": true,
+      "description": "Represents logging or recording a phone call with notes in a document or notebook.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "log_event",
+      "keywords": [
+        "pencil",
+        "calendar",
+        "notes",
+        "log",
+        "event",
+        "schedule",
+        "appointment",
+        "edit",
+        "date",
+        "write"
+      ],
+      "className": "slds-icon-action-log-event",
+      "visible": true,
+      "description": "Represents logging or creating an event, appointment, or calendar entry",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "manage_perm_sets",
+      "keywords": [
+        "permission",
+        "approval",
+        "access",
+        "manage",
+        "perm",
+        "sets",
+        "permissions",
+        "security",
+        "settings",
+        "grid",
+        "squares",
+        "organize",
+        "layout",
+        "arrange",
+        "tiles"
+      ],
+      "className": "slds-icon-action-manage-perm-sets",
+      "visible": true,
+      "description": "Indicates managing permission sets, security settings, or access control configurations",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "map",
+      "keywords": [
+        "location",
+        "place",
+        "map",
+        "navigation",
+        "geography",
+        "directions",
+        "pin",
+        "marker",
+        "route"
+      ],
+      "className": "slds-icon-action-map",
+      "visible": true,
+      "description": "Represents map views, geographic locations, or navigation features for finding places",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "more",
+      "keywords": [
+        "viewall",
+        "expand",
+        "showmore",
+        "ellipses",
+        "more",
+        "menu",
+        "options",
+        "actions",
+        "dots",
+        "ellipsis",
+        "three",
+        "circle"
+      ],
+      "className": "slds-icon-action-more",
+      "visible": true,
+      "description": "Indicates additional options or actions available through a menu of choices",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new",
+      "keywords": [
+        "fresh",
+        "more",
+        "extra",
+        "new",
+        "add",
+        "create",
+        "insert",
+        "plus",
+        "circle",
+        "positive"
+      ],
+      "className": "slds-icon-action-new",
+      "visible": true,
+      "description": "Represents the action to create or add a new item or record",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_account",
+      "keywords": [
+        "buildings",
+        "scale",
+        "company",
+        "new",
+        "account",
+        "organization",
+        "business",
+        "customer",
+        "building",
+        "corporate",
+        "office",
+        "structure"
+      ],
+      "className": "slds-icon-action-new-account",
+      "visible": true,
+      "description": "Indicates creating a new account or company record in the system",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_campaign",
+      "keywords": [
+        "operation",
+        "new",
+        "campaign",
+        "marketing",
+        "outreach",
+        "initiative",
+        "target",
+        "bullseye",
+        "circle",
+        "rings",
+        "concentric",
+        "aim",
+        "goal",
+        "center"
+      ],
+      "className": "slds-icon-action-new-campaign",
+      "visible": true,
+      "description": "Represents creating a new marketing campaign to target specific audiences and track engagement goals.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_case",
+      "keywords": [
+        "bug",
+        "event",
+        "state",
+        "incident",
+        "support",
+        "ticket",
+        "new",
+        "case",
+        "issue",
+        "request",
+        "briefcase",
+        "suitcase",
+        "handle",
+        "business",
+        "container"
+      ],
+      "className": "slds-icon-action-new-case",
+      "visible": true,
+      "description": "Represents creating a new customer service case or support ticket for issue tracking and resolution.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_child_case",
+      "keywords": [
+        "bug",
+        "event",
+        "state",
+        "incident",
+        "support",
+        "ticket",
+        "new",
+        "child",
+        "case",
+        "subcase",
+        "linked",
+        "dependent",
+        "briefcase",
+        "plus",
+        "add"
+      ],
+      "className": "slds-icon-action-new-child-case",
+      "visible": true,
+      "description": "Represents creating a new child case that is related to or nested under an existing parent case.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_contact",
+      "keywords": [
+        "rolodex",
+        "profilecard",
+        "person",
+        "team",
+        "company",
+        "new",
+        "contact",
+        "lead",
+        "customer",
+        "individual",
+        "record",
+        "profile",
+        "user",
+        "card",
+        "details"
+      ],
+      "className": "slds-icon-action-new-contact",
+      "visible": true,
+      "description": "Represents creating a new contact record with personal information and details for relationship management.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_event",
+      "keywords": [
+        "happening",
+        "pontintime",
+        "party",
+        "new",
+        "event",
+        "booking",
+        "reservation",
+        "reminder",
+        "calendar",
+        "schedule",
+        "date",
+        "appointment",
+        "meeting",
+        "time",
+        "planning"
+      ],
+      "className": "slds-icon-action-new-event",
+      "visible": true,
+      "description": "Represents creating a new calendar event, scheduling an appointment, or adding a meeting to the timeline.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_group",
+      "keywords": [
+        "multiple",
+        "many",
+        "teams",
+        "people",
+        "new",
+        "group",
+        "team",
+        "members",
+        "collaboration",
+        "community",
+        "users",
+        "silhouettes"
+      ],
+      "className": "slds-icon-action-new-group",
+      "visible": true,
+      "description": "Represents creating a new group or team of users for collaboration and organization purposes.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_lead",
+      "keywords": [
+        "sale",
+        "new",
+        "lead",
+        "prospect",
+        "contact",
+        "customer",
+        "individual",
+        "person",
+        "star",
+        "arms",
+        "human",
+        "standing",
+        "figure",
+        "raised"
+      ],
+      "className": "slds-icon-action-new-lead",
+      "visible": true,
+      "description": "Represents creating a new sales lead or potential customer in the system.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_note",
+      "keywords": [
+        "write",
+        "task",
+        "report",
+        "new",
+        "note",
+        "memo",
+        "annotation",
+        "comment",
+        "remark",
+        "document",
+        "lines",
+        "paper",
+        "pencil",
+        "writing",
+        "edit"
+      ],
+      "className": "slds-icon-action-new-note",
+      "visible": true,
+      "description": "Represents creating a new note or written annotation with editable text content.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_notebook",
+      "keywords": [
+        "binder",
+        "journal",
+        "diary",
+        "workbook",
+        "new",
+        "notebook",
+        "notepad",
+        "collection",
+        "notes",
+        "document",
+        "lines",
+        "paper",
+        "list",
+        "text",
+        "page"
+      ],
+      "className": "slds-icon-action-new-notebook",
+      "visible": true,
+      "description": "Represents creating a new notebook or collection of notes for organizing information.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_opportunity",
+      "keywords": [
+        "sale",
+        "potential",
+        "happening",
+        "new",
+        "opportunity",
+        "deal",
+        "prospect",
+        "business",
+        "crown",
+        "royalty",
+        "achievement",
+        "winner",
+        "success",
+        "top",
+        "premium"
+      ],
+      "className": "slds-icon-action-new-opportunity",
+      "visible": true,
+      "description": "Represents creating a new sales opportunity or potential deal in the pipeline.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_person_account",
+      "keywords": [
+        "add",
+        "create",
+        "person",
+        "individual",
+        "customer",
+        "contact",
+        "profile",
+        "new",
+        "account",
+        "building",
+        "business",
+        "company"
+      ],
+      "className": "slds-icon-action-new-person-account",
+      "visible": true,
+      "description": "Represents creating a new person account combining individual contact and business information.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "new_task",
+      "keywords": [
+        "event",
+        "todo",
+        "new",
+        "task",
+        "assignment",
+        "activity",
+        "action",
+        "checklist",
+        "checkmark",
+        "list",
+        "items",
+        "completed",
+        "checkbox"
+      ],
+      "className": "slds-icon-action-new-task",
+      "visible": true,
+      "description": "Represents creating a new task or actionable item on a checklist or to-do list.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "password_unlock",
+      "keywords": [
+        "open",
+        "access",
+        "password",
+        "unlock",
+        "security",
+        "authentication",
+        "credentials",
+        "lock",
+        "padlock",
+        "unlocked",
+        "keyhole"
+      ],
+      "className": "slds-icon-action-password-unlock",
+      "visible": true,
+      "description": "Represents unlocking or resetting a password to regain access to secured content or accounts.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "preview",
+      "keywords": [
+        "examine",
+        "see",
+        "view",
+        "snapshot",
+        "preview",
+        "display",
+        "inspect",
+        "eye",
+        "visibility",
+        "watch",
+        "observe",
+        "show"
+      ],
+      "className": "slds-icon-action-preview",
+      "visible": true,
+      "description": "Represents preview or view functionality to display content before finalizing or publishing",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "priority",
+      "keywords": [
+        "order",
+        "arrangement",
+        "rank",
+        "preference",
+        "seniority",
+        "priority",
+        "importance",
+        "urgent",
+        "critical",
+        "flag",
+        "banner",
+        "marker",
+        "important",
+        "alert",
+        "notice"
+      ],
+      "className": "slds-icon-action-priority",
+      "visible": true,
+      "description": "Represents priority level or importance marker to flag critical or high-priority items",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "question_post_action",
+      "keywords": [
+        "question",
+        "ask",
+        "inquiry",
+        "help",
+        "support",
+        "post",
+        "submit",
+        "action",
+        "mark",
+        "unknown"
+      ],
+      "className": "slds-icon-action-question-post-action",
+      "visible": true,
+      "description": "Represents posting a question or requesting help and information from others.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "quote",
+      "keywords": [
+        "price",
+        "value",
+        "estimate",
+        "quote",
+        "pricing",
+        "proposal",
+        "tag",
+        "label",
+        "discount",
+        "sale",
+        "commerce"
+      ],
+      "className": "slds-icon-action-quote",
+      "visible": true,
+      "description": "Represents pricing quotes, sales estimates, or product pricing information in commerce and sales contexts",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "recall",
+      "keywords": [
+        "retract",
+        "withdraw",
+        "recant",
+        "recall",
+        "retrieve",
+        "undo",
+        "return",
+        "revert",
+        "arrow",
+        "curved",
+        "back",
+        "reverse",
+        "counterclockwise"
+      ],
+      "className": "slds-icon-action-recall",
+      "visible": true,
+      "description": "Represents recalling or retrieving previously sent items or reversing an action.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "record",
+      "keywords": [
+        "document",
+        "reference",
+        "source",
+        "record",
+        "data",
+        "entry",
+        "item",
+        "circle",
+        "dot",
+        "button",
+        "solid",
+        "point"
+      ],
+      "className": "slds-icon-action-record",
+      "visible": true,
+      "description": "Represents a data record, database entry, or object instance in the system",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "refresh",
+      "keywords": [
+        "revive",
+        "renew",
+        "restore",
+        "refresh",
+        "reload",
+        "update",
+        "sync",
+        "arrow",
+        "circular",
+        "rotate",
+        "curved"
+      ],
+      "className": "slds-icon-action-refresh",
+      "visible": true,
+      "description": "Represents the action to refresh or reload content to display the most current information.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "reject",
+      "keywords": [
+        "deny",
+        "refuse",
+        "decline",
+        "reject",
+        "dismiss",
+        "cross",
+        "close",
+        "cancel",
+        "delete",
+        "remove",
+        "negative"
+      ],
+      "className": "slds-icon-action-reject",
+      "visible": true,
+      "description": "Represents the action to reject, decline, or cancel a request, proposal, or item.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "remove",
+      "keywords": [
+        "delete",
+        "erase",
+        "eliminate",
+        "remove",
+        "clear",
+        "cross",
+        "close",
+        "cancel",
+        "dismiss"
+      ],
+      "className": "slds-icon-action-remove",
+      "visible": true,
+      "description": "Represents the action to remove, delete, or clear an item from a list or collection.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "remove_relationship",
+      "keywords": [
+        "unlink",
+        "delete",
+        "untether",
+        "remove",
+        "relationship",
+        "disconnect",
+        "detach",
+        "separate",
+        "cards",
+        "squares",
+        "minus",
+        "subtract"
+      ],
+      "className": "slds-icon-action-remove-relationship",
+      "visible": true,
+      "description": "Represents removing or disconnecting a relationship or association between two records or objects.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "reset_password",
+      "keywords": [
+        "changepassword",
+        "updatepassword",
+        "revisepassword",
+        "reset",
+        "password",
+        "change",
+        "update",
+        "recover",
+        "credentials",
+        "lock",
+        "padlock",
+        "arrow",
+        "circular",
+        "refresh",
+        "security"
+      ],
+      "className": "slds-icon-action-reset-password",
+      "visible": true,
+      "description": "Represents the action to reset or change a user password with a lock and refresh arrow symbol",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "scan_disabled",
+      "keywords": [
+        "scan",
+        "disabled",
+        "barcode",
+        "scanning",
+        "reader",
+        "inactive",
+        "lines",
+        "scanner",
+        "brackets",
+        "corners",
+        "gray"
+      ],
+      "className": "slds-icon-action-scan-disabled",
+      "visible": true,
+      "description": "Indicates that barcode or QR code scanning functionality is currently disabled or unavailable.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "scan_enabled",
+      "keywords": [
+        "scan",
+        "enabled",
+        "barcode",
+        "scanning",
+        "reader",
+        "active",
+        "lines",
+        "scanner",
+        "brackets",
+        "corners",
+        "blue"
+      ],
+      "className": "slds-icon-action-scan-enabled",
+      "visible": true,
+      "description": "Indicates that barcode or QR code scanning functionality is enabled and ready to use.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "script",
+      "keywords": [
+        "dialogue",
+        "quote",
+        "text",
+        "script",
+        "code",
+        "template",
+        "quotes",
+        "quotation",
+        "marks",
+        "speech"
+      ],
+      "className": "slds-icon-action-script",
+      "visible": true,
+      "description": "Represents a script, template, or predefined text content used for automation or guidance.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "share",
+      "keywords": [
+        "send",
+        "share",
+        "distribute",
+        "export",
+        "arrow",
+        "upload",
+        "box",
+        "outward",
+        "forward",
+        "curved"
+      ],
+      "className": "slds-icon-action-share",
+      "visible": true,
+      "description": "Represents the action to share or export content with an arrow pointing outward from a box.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "share_file",
+      "keywords": [
+        "send",
+        "tag",
+        "document",
+        "share",
+        "file",
+        "attach",
+        "distribute",
+        "link",
+        "chain",
+        "attachment",
+        "connection",
+        "paper"
+      ],
+      "className": "slds-icon-action-share-file",
+      "visible": true,
+      "description": "Represents sharing a file or document with others using a link or attachment connection.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "share_link",
+      "keywords": [
+        "send",
+        "url",
+        "share",
+        "link",
+        "hyperlink",
+        "connection",
+        "reference",
+        "chain",
+        "circular"
+      ],
+      "className": "slds-icon-action-share-link",
+      "visible": true,
+      "description": "Represents sharing or creating a hyperlink or URL to connect and distribute content.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "share_poll",
+      "keywords": [
+        "send",
+        "opinion",
+        "share",
+        "poll",
+        "survey",
+        "questionnaire",
+        "vote",
+        "feedback",
+        "list",
+        "lines",
+        "bars",
+        "form",
+        "items"
+      ],
+      "className": "slds-icon-action-share-poll",
+      "visible": true,
+      "description": "Represents sharing or distributing a poll, survey, or questionnaire to gather responses and feedback.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "share_post",
+      "keywords": [
+        "send",
+        "share",
+        "post",
+        "comment",
+        "message",
+        "discuss",
+        "bubble",
+        "speech",
+        "chat",
+        "conversation",
+        "tail"
+      ],
+      "className": "slds-icon-action-share-post",
+      "visible": true,
+      "description": "Represents sharing a post or message in a conversation or social feed.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "share_thanks",
+      "keywords": [
+        "send",
+        "like",
+        "gratitude",
+        "share",
+        "thanks",
+        "appreciation",
+        "recognition",
+        "acknowledge",
+        "gift",
+        "present",
+        "box",
+        "bow",
+        "ribbon"
+      ],
+      "className": "slds-icon-action-share-thanks",
+      "visible": true,
+      "description": "Represents sharing thanks, appreciation, or recognition with others through a gesture or message.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "sort",
+      "keywords": [
+        "arrows",
+        "arrange",
+        "categorize",
+        "sort",
+        "order",
+        "organize",
+        "ascending",
+        "descending",
+        "vertical",
+        "direction"
+      ],
+      "className": "slds-icon-action-sort",
+      "visible": true,
+      "description": "Indicates sorting functionality to arrange items in ascending or descending order",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "submit_for_approval",
+      "keywords": [
+        "stamp",
+        "submit",
+        "approval",
+        "request",
+        "review",
+        "person",
+        "user",
+        "arrow",
+        "upload",
+        "profile",
+        "send"
+      ],
+      "className": "slds-icon-action-submit-for-approval",
+      "visible": true,
+      "description": "Represents submitting content or requests to another user for approval or review in a workflow process.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "update",
+      "keywords": [
+        "refresh",
+        "sync",
+        "modify",
+        "change",
+        "revise",
+        "upgrade",
+        "reload",
+        "update",
+        "synchronize",
+        "circular",
+        "arrow",
+        "cycle",
+        "rotate"
+      ],
+      "className": "slds-icon-action-update",
+      "visible": true,
+      "description": "Represents the action to refresh or update content with circular arrows indicating synchronization or reload",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "update_status",
+      "keywords": [
+        "status",
+        "progress",
+        "state",
+        "condition",
+        "change",
+        "modify",
+        "set",
+        "update",
+        "confirm",
+        "approve",
+        "verify",
+        "message",
+        "chat",
+        "checkmark",
+        "approval",
+        "notification"
+      ],
+      "className": "slds-icon-action-update-status",
+      "visible": true,
+      "description": "Represents updating or confirming status with a message bubble containing a checkmark for approval",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "upload",
+      "keywords": [
+        "sync",
+        "cloud",
+        "backup",
+        "upload",
+        "transfer",
+        "send",
+        "publish",
+        "share",
+        "arrow",
+        "upward",
+        "tray"
+      ],
+      "className": "slds-icon-action-upload",
+      "visible": true,
+      "description": "Represents uploading files or data from local storage to a server or cloud service.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "user",
+      "keywords": [
+        "person",
+        "customer",
+        "profile",
+        "avatar",
+        "user",
+        "account",
+        "contact",
+        "individual"
+      ],
+      "className": "slds-icon-action-user",
+      "visible": true,
+      "description": "Represents a user account or individual person, indicating personal profile information or contact records.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "user_activation",
+      "keywords": [
+        "enable",
+        "activate",
+        "user",
+        "account",
+        "unlock",
+        "permissions",
+        "access",
+        "activation",
+        "switch",
+        "arrows",
+        "bidirectional",
+        "exchange",
+        "swap",
+        "transfer",
+        "sync",
+        "toggle"
+      ],
+      "className": "slds-icon-action-user-activation",
+      "visible": true,
+      "description": "Represents user activation or enabling accounts with bidirectional arrows indicating exchange or toggle action",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "view_relationship",
+      "keywords": [
+        "look",
+        "view",
+        "relationship",
+        "connection",
+        "hierarchy",
+        "structure",
+        "squares",
+        "overlap",
+        "layers"
+      ],
+      "className": "slds-icon-action-view-relationship",
+      "visible": true,
+      "description": "Represents viewing relationships or connections between records with overlapping squares showing hierarchical structure",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "action",
+      "symbol": "web_link",
+      "keywords": [
+        "globe",
+        "earth",
+        "connection",
+        "web",
+        "link",
+        "internet",
+        "website",
+        "external",
+        "world",
+        "browser"
+      ],
+      "className": "slds-icon-action-web-link",
+      "visible": true,
+      "description": "Represents a web link or internet connection with a globe showing continents for external navigation",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    }
+  ]
+}

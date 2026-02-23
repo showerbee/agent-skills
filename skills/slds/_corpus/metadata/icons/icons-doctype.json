@@ -1,0 +1,992 @@
+{
+  "name": "doctype",
+  "description": "Doctype icons represent file types when a preview or image is unavailable. Use these for document attachments, file previews, and file type representation.",
+  "whenToUse": "File attachments, document previews, file type indicators, document management",
+  "examples": [
+    "File uploads",
+    "Document lists",
+    "Attachment previews",
+    "File type identification"
+  ],
+  "icons": [
+    {
+      "sprite": "doctype",
+      "symbol": "ai",
+      "keywords": [
+        "adobe",
+        "illustrator",
+        "image",
+        "vector",
+        "ai",
+        "design",
+        "document",
+        "file",
+        "yellow",
+        "folded",
+        "corner",
+        "text"
+      ],
+      "className": "slds-icon-doctype-ai",
+      "visible": true,
+      "description": "Represents Adobe Illustrator vector graphics files with AI file extension for design and illustration work",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "attachment",
+      "keywords": [
+        "file",
+        "paperclip",
+        "attachment",
+        "attach",
+        "clip",
+        "linked",
+        "document",
+        "link",
+        "gray",
+        "folded",
+        "corner"
+      ],
+      "className": "slds-icon-doctype-attachment",
+      "visible": true,
+      "description": "Represents attached files or documents linked to records with paperclip symbol indicating file attachment",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "audio",
+      "keywords": [
+        "music",
+        "sound",
+        "audio",
+        "recording",
+        "document",
+        "file",
+        "note",
+        "blue",
+        "folded",
+        "corner"
+      ],
+      "className": "slds-icon-doctype-audio",
+      "visible": true,
+      "description": "Represents audio files containing music or sound recordings with musical note symbol for playback",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "box_notes",
+      "keywords": [
+        "pencil",
+        "text",
+        "box",
+        "notes",
+        "memo",
+        "writing",
+        "document",
+        "file",
+        "notepad",
+        "lines",
+        "teal",
+        "folded",
+        "corner"
+      ],
+      "className": "slds-icon-doctype-box-notes",
+      "visible": true,
+      "description": "Represents Box Notes documents for collaborative note-taking and text editing with notepad symbol",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "csv",
+      "keywords": [
+        "spreadsheet",
+        "sheet",
+        "comma",
+        "csv",
+        "data",
+        "table",
+        "document",
+        "file",
+        "green",
+        "folded",
+        "corner",
+        "text"
+      ],
+      "className": "slds-icon-doctype-csv",
+      "visible": true,
+      "description": "Represents comma-separated values files for tabular data storage and spreadsheet import or export",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "eps",
+      "keywords": [
+        "adobe",
+        "illustrator",
+        "image",
+        "eps",
+        "vector",
+        "postscript",
+        "graphic",
+        "document",
+        "file",
+        "yellow",
+        "folded",
+        "corner",
+        "text"
+      ],
+      "className": "slds-icon-doctype-eps",
+      "visible": true,
+      "description": "Represents encapsulated PostScript vector graphics files for high-quality printing and design work",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "excel",
+      "keywords": [
+        "microsoft",
+        "spreadsheet",
+        "sheet",
+        "xls",
+        "xlsx",
+        "excel",
+        "workbook",
+        "table",
+        "document",
+        "file",
+        "green",
+        "folded",
+        "corner"
+      ],
+      "className": "slds-icon-doctype-excel",
+      "visible": true,
+      "description": "Represents Microsoft Excel spreadsheet files containing data tables formulas and charts for analysis",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "exe",
+      "keywords": [
+        "program",
+        "binary",
+        "exe",
+        "executable",
+        "application",
+        "document",
+        "file",
+        "gray",
+        "folded",
+        "corner",
+        "text"
+      ],
+      "className": "slds-icon-doctype-exe",
+      "visible": true,
+      "description": "Represents executable program files that run applications or install software on Windows systems",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "flash",
+      "keywords": [
+        "adobe",
+        "animation",
+        "flash",
+        "video",
+        "multimedia",
+        "document",
+        "file",
+        "red",
+        "folded",
+        "corner",
+        "text"
+      ],
+      "className": "slds-icon-doctype-flash",
+      "visible": true,
+      "description": "Represents Adobe Flash files containing animations interactive content or multimedia for web playback",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "folder",
+      "keywords": [
+        "directory",
+        "container",
+        "collection",
+        "archive",
+        "storage",
+        "organize",
+        "folder",
+        "files",
+        "tab"
+      ],
+      "className": "slds-icon-doctype-folder",
+      "visible": true,
+      "description": "Represents folders or directories for organizing and storing files, documents, and other content in a hierarchical structure.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "gdoc",
+      "keywords": [
+        "google",
+        "text",
+        "gdoc",
+        "document",
+        "writing",
+        "file",
+        "blue",
+        "folded",
+        "corner",
+        "lines"
+      ],
+      "className": "slds-icon-doctype-gdoc",
+      "visible": true,
+      "description": "Represents Google Docs text documents for collaborative word processing and document creation online",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "gdocs",
+      "keywords": [
+        "google",
+        "gdocs",
+        "document",
+        "text",
+        "writing",
+        "file",
+        "blue",
+        "folded",
+        "corner",
+        "letter"
+      ],
+      "className": "slds-icon-doctype-gdocs",
+      "visible": true,
+      "description": "Represents Google Docs documents for creating and editing text content collaboratively in cloud",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "gform",
+      "keywords": [
+        "google",
+        "gform",
+        "form",
+        "survey",
+        "questionnaire",
+        "document",
+        "file",
+        "purple",
+        "folded",
+        "corner",
+        "list",
+        "checkboxes"
+      ],
+      "className": "slds-icon-doctype-gform",
+      "visible": true,
+      "description": "Represents Google Forms for creating surveys questionnaires and data collection forms with responses",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "gpres",
+      "keywords": [
+        "google",
+        "presentation",
+        "slides",
+        "gpres",
+        "slideshow",
+        "document",
+        "file",
+        "yellow",
+        "folded",
+        "corner"
+      ],
+      "className": "slds-icon-doctype-gpres",
+      "visible": true,
+      "description": "Represents Google Slides presentation files for creating and displaying slideshow presentations collaboratively online",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "gsheet",
+      "keywords": [
+        "google",
+        "spreadsheet",
+        "gsheet",
+        "excel",
+        "worksheet",
+        "table",
+        "grid",
+        "cells",
+        "rows",
+        "columns",
+        "data",
+        "green"
+      ],
+      "className": "slds-icon-doctype-gsheet",
+      "visible": true,
+      "description": "Represents a spreadsheet document with tabular data organized in rows and columns for data analysis and calculations",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "html",
+      "keywords": [
+        "code",
+        "web",
+        "html",
+        "webpage",
+        "markup",
+        "brackets",
+        "tags",
+        "development",
+        "programming",
+        "orange"
+      ],
+      "className": "slds-icon-doctype-html",
+      "visible": true,
+      "description": "Represents an HTML file containing markup code for web pages and web application interfaces",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "image",
+      "keywords": [
+        "picture",
+        "photo",
+        "graphic",
+        "visual",
+        "media",
+        "artwork",
+        "image",
+        "frame",
+        "landscape",
+        "mountains"
+      ],
+      "className": "slds-icon-doctype-image",
+      "visible": true,
+      "description": "Represents image files or photo content, indicating visual media and picture-based resources.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "keynote",
+      "keywords": [
+        "apple",
+        "presentation",
+        "slides",
+        "keynote",
+        "deck",
+        "orange",
+        "text",
+        "key"
+      ],
+      "className": "slds-icon-doctype-keynote",
+      "visible": true,
+      "description": "Represents a presentation file containing slides with text, images, and multimedia for delivering information visually",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "library_folder",
+      "keywords": [
+        "building",
+        "library",
+        "folder",
+        "repository",
+        "collection",
+        "archive",
+        "storage",
+        "columns",
+        "blue"
+      ],
+      "className": "slds-icon-doctype-library-folder",
+      "visible": true,
+      "description": "Represents a library folder containing organized collections of resources, documents, or assets for reuse and reference",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "link",
+      "keywords": [
+        "chain",
+        "link",
+        "hyperlink",
+        "url",
+        "connect",
+        "reference",
+        "attach",
+        "connection",
+        "join"
+      ],
+      "className": "slds-icon-doctype-link",
+      "visible": true,
+      "description": "Represents hyperlinks, URLs, connections between resources, or the action to link items together.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "mp4",
+      "keywords": [
+        "video",
+        "audio",
+        "mp4",
+        "movie",
+        "media",
+        "film",
+        "playback",
+        "purple",
+        "multimedia"
+      ],
+      "className": "slds-icon-doctype-mp4",
+      "visible": true,
+      "description": "Represents a video file in MP4 format containing motion pictures, recordings, or multimedia content for playback",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "overlay",
+      "keywords": [
+        "layer",
+        "cover",
+        "mask",
+        "filter",
+        "transparency",
+        "blend",
+        "overlay",
+        "composite",
+        "arrangement",
+        "stack",
+        "overlapping",
+        "squares",
+        "purple"
+      ],
+      "className": "slds-icon-doctype-overlay",
+      "visible": true,
+      "description": "Represents an overlay element that layers content on top of other elements for enhanced visual presentation",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "pack",
+      "keywords": [
+        "box",
+        "java",
+        "pack",
+        "package",
+        "bundle",
+        "archive",
+        "compressed",
+        "container",
+        "blue"
+      ],
+      "className": "slds-icon-doctype-pack",
+      "visible": true,
+      "description": "Represents a packaged or compressed file bundle containing multiple files or resources grouped together for distribution",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "pages",
+      "keywords": [
+        "apple",
+        "text",
+        "pages",
+        "document",
+        "writing",
+        "file",
+        "page",
+        "blue",
+        "content"
+      ],
+      "className": "slds-icon-doctype-pages",
+      "visible": true,
+      "description": "Represents a document file containing formatted text, images, and layouts for word processing and content creation",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "pdf",
+      "keywords": [
+        "adobe",
+        "acrobat",
+        "document",
+        "pdf",
+        "reader",
+        "file",
+        "portable",
+        "red",
+        "text"
+      ],
+      "className": "slds-icon-doctype-pdf",
+      "visible": true,
+      "description": "Represents a PDF document with fixed formatting that preserves layout and appearance across different devices and platforms",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "ppt",
+      "keywords": [
+        "microsoft",
+        "presentation",
+        "slides",
+        "ppt",
+        "slideshow",
+        "deck",
+        "orange",
+        "text"
+      ],
+      "className": "slds-icon-doctype-ppt",
+      "visible": true,
+      "description": "Represents a PowerPoint presentation file with slides containing text, charts, images for business or educational presentations",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "psd",
+      "keywords": [
+        "adobe",
+        "photoshop",
+        "image",
+        "psd",
+        "design",
+        "graphics",
+        "editing",
+        "layers",
+        "blue"
+      ],
+      "className": "slds-icon-doctype-psd",
+      "visible": true,
+      "description": "Represents a Photoshop document with layered graphics and images for professional photo editing and design work",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "quip_doc",
+      "keywords": [
+        "text",
+        "quip",
+        "doc",
+        "document",
+        "writing",
+        "collaborative",
+        "lines",
+        "blue",
+        "content"
+      ],
+      "className": "slds-icon-doctype-quip-doc",
+      "visible": true,
+      "description": "Represents a collaborative document for team writing, editing, and real-time content creation with multiple contributors",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "quip_sheet",
+      "keywords": [
+        "spreadsheet",
+        "quip",
+        "sheet",
+        "table",
+        "grid",
+        "data",
+        "cells",
+        "columns",
+        "rows"
+      ],
+      "className": "slds-icon-doctype-quip-sheet",
+      "visible": true,
+      "description": "Represents Quip spreadsheet functionality for creating and editing collaborative tables, grids, and data sheets within documents.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "quip_slide",
+      "keywords": [
+        "presentation",
+        "quip",
+        "slide",
+        "slides",
+        "deck",
+        "document",
+        "purple",
+        "lines",
+        "list",
+        "file",
+        "folded"
+      ],
+      "className": "slds-icon-doctype-quip-slide",
+      "visible": true,
+      "description": "Represents a Quip presentation or slide document file with horizontal lines indicating content structure",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "rtf",
+      "keywords": [
+        "rich",
+        "text",
+        "format",
+        "rtf",
+        "document",
+        "file",
+        "blue",
+        "folded",
+        "letters"
+      ],
+      "className": "slds-icon-doctype-rtf",
+      "visible": true,
+      "description": "Represents a Rich Text Format document file with text formatting capabilities and standard file appearance",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "shared_folder",
+      "keywords": [
+        "collaboration",
+        "shared",
+        "team",
+        "group",
+        "network",
+        "access",
+        "permissions",
+        "folder",
+        "sharing",
+        "people",
+        "users",
+        "share",
+        "blue"
+      ],
+      "className": "slds-icon-doctype-shared-folder",
+      "visible": true,
+      "description": "Represents a shared folder accessible by multiple users or team members for collaborative file storage",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "slide",
+      "keywords": [
+        "presentation",
+        "slide",
+        "slideshow",
+        "deck",
+        "document",
+        "blue",
+        "rectangle",
+        "frame",
+        "file",
+        "folded"
+      ],
+      "className": "slds-icon-doctype-slide",
+      "visible": true,
+      "description": "Represents a presentation slide document file for creating and displaying slideshow content and visual presentations",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "stypi",
+      "keywords": [
+        "text",
+        "stypi",
+        "document",
+        "notes",
+        "lines",
+        "yellow",
+        "writing",
+        "file",
+        "folded"
+      ],
+      "className": "slds-icon-doctype-stypi",
+      "visible": true,
+      "description": "Represents a Stypi collaborative text document with horizontal lines indicating text content and editing capability",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "txt",
+      "keywords": [
+        "text",
+        "txt",
+        "plaintext",
+        "document",
+        "file",
+        "yellow",
+        "plain",
+        "letters",
+        "folded",
+        "simple"
+      ],
+      "className": "slds-icon-doctype-txt",
+      "visible": true,
+      "description": "Represents a plain text file with simple unformatted text content and basic file structure",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "unknown",
+      "keywords": [
+        "blank",
+        "file",
+        "unknown",
+        "generic",
+        "unidentified",
+        "document",
+        "gray",
+        "empty",
+        "folded"
+      ],
+      "className": "slds-icon-doctype-unknown",
+      "visible": true,
+      "description": "Represents an unknown or unrecognized file type with no specific format or application association",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "video",
+      "keywords": [
+        "triangle",
+        "play",
+        "video",
+        "camera",
+        "recording",
+        "media",
+        "film",
+        "camcorder"
+      ],
+      "className": "slds-icon-doctype-video",
+      "visible": true,
+      "description": "Represents video content or recording functionality, indicating video files, streaming, or camera features.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "visio",
+      "keywords": [
+        "microsoft",
+        "flowchart",
+        "diagram",
+        "visio",
+        "drawing",
+        "blue",
+        "file",
+        "shapes",
+        "letters",
+        "folded"
+      ],
+      "className": "slds-icon-doctype-visio",
+      "visible": true,
+      "description": "Represents a Visio diagram or flowchart file for creating technical drawings and visual diagrams",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "webex",
+      "keywords": [
+        "cisco",
+        "video",
+        "conference",
+        "conferencing",
+        "meeting",
+        "webex",
+        "green",
+        "circle",
+        "communication",
+        "file",
+        "folded"
+      ],
+      "className": "slds-icon-doctype-webex",
+      "visible": true,
+      "description": "Represents a Webex meeting or video conference file for virtual meetings and online collaboration",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "word",
+      "keywords": [
+        "microsoft",
+        "doc",
+        "docx",
+        "text",
+        "word",
+        "document",
+        "writing",
+        "file",
+        "blue",
+        "letters",
+        "folded",
+        "processing"
+      ],
+      "className": "slds-icon-doctype-word",
+      "visible": true,
+      "description": "Represents a Word document file for text editing and document creation with formatted content",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "xml",
+      "keywords": [
+        "extensible",
+        "markup",
+        "language",
+        "xml",
+        "data",
+        "code",
+        "document",
+        "file",
+        "text",
+        "page",
+        "folded",
+        "corner"
+      ],
+      "className": "slds-icon-doctype-xml",
+      "visible": true,
+      "description": "Represents an XML file format for structured data markup and configuration files",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "doctype",
+      "symbol": "zip",
+      "keywords": [
+        "compressed",
+        "compression",
+        "archive",
+        "zip",
+        "package",
+        "document",
+        "file",
+        "page",
+        "folded",
+        "corner"
+      ],
+      "className": "slds-icon-doctype-zip",
+      "visible": true,
+      "description": "Represents a ZIP compressed archive file containing multiple files or folders",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    }
+  ]
+}

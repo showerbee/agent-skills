@@ -1,0 +1,3460 @@
+{
+  "name": "standard",
+  "description": "Standard icons represent Salesforce objects and entities. Use these for representing records, objects, and data types in your application.",
+  "whenToUse": "Object representation, record types, entity icons, data visualization",
+  "examples": [
+    "Account records",
+    "Contact profiles",
+    "Case tickets",
+    "Opportunity deals"
+  ],
+  "icons": [
+    {
+      "sprite": "standard",
+      "symbol": "account",
+      "keywords": [
+        "buildings",
+        "company",
+        "organization",
+        "business",
+        "account",
+        "enterprise",
+        "corporate",
+        "offices",
+        "structure"
+      ],
+      "className": "slds-icon-standard-account",
+      "visible": true,
+      "description": "Represents an account or organization such as a company or business entity with multiple locations",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "account_info",
+      "keywords": [
+        "information",
+        "details",
+        "data",
+        "profile",
+        "summary",
+        "overview",
+        "account",
+        "info",
+        "customer",
+        "building",
+        "circle",
+        "help",
+        "query"
+      ],
+      "className": "slds-icon-standard-account-info",
+      "visible": true,
+      "description": "Represents account information or details view for accessing business entity data and properties",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "account_score",
+      "keywords": [
+        "rating",
+        "points",
+        "metrics",
+        "score",
+        "evaluation",
+        "assessment",
+        "performance",
+        "account",
+        "quality",
+        "ranking",
+        "building",
+        "checkmark",
+        "verified",
+        "approved"
+      ],
+      "className": "slds-icon-standard-account-score",
+      "visible": true,
+      "description": "Represents account scoring or rating system for evaluating customer quality and engagement levels",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "action_list_component",
+      "keywords": [
+        "list",
+        "action",
+        "component",
+        "menu",
+        "options",
+        "items",
+        "bullets",
+        "tasks",
+        "lines"
+      ],
+      "className": "slds-icon-standard-action-list-component",
+      "visible": true,
+      "description": "Represents a component displaying actionable list items or menu options for user selection",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "actions_and_buttons",
+      "keywords": [
+        "arrow",
+        "target",
+        "actions",
+        "buttons",
+        "click",
+        "interaction",
+        "button",
+        "action",
+        "bullseye",
+        "goal"
+      ],
+      "className": "slds-icon-standard-actions-and-buttons",
+      "visible": true,
+      "description": "Represents interactive elements and clickable buttons for triggering actions within the interface",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "activation_target",
+      "keywords": [
+        "activation",
+        "target",
+        "goal",
+        "destination",
+        "objective",
+        "arrow",
+        "square",
+        "aim",
+        "direction"
+      ],
+      "className": "slds-icon-standard-activation-target",
+      "visible": true,
+      "description": "Represents the target destination or objective for activation campaigns and engagement strategies",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "activations",
+      "keywords": [
+        "activations",
+        "trigger",
+        "start",
+        "launch",
+        "network",
+        "connection",
+        "flow",
+        "nodes",
+        "arrows",
+        "boxes"
+      ],
+      "className": "slds-icon-standard-activations",
+      "visible": true,
+      "description": "Represents activation processes or enabling features through connected workflows and triggers",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "ad_event_action",
+      "keywords": [
+        "incident",
+        "action",
+        "measures",
+        "prevention",
+        "adverse",
+        "event",
+        "ad",
+        "trigger",
+        "lightning",
+        "bolt",
+        "triangle",
+        "warning",
+        "energy",
+        "power"
+      ],
+      "className": "slds-icon-standard-ad-event-action",
+      "visible": true,
+      "description": "Represents an action triggered by adverse events requiring immediate attention or response",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "ad_event_cause",
+      "keywords": [
+        "incident",
+        "adverse",
+        "event",
+        "reason",
+        "cause",
+        "ad",
+        "origin",
+        "source",
+        "lightning",
+        "bolt",
+        "question",
+        "query",
+        "triangle"
+      ],
+      "className": "slds-icon-standard-ad-event-cause",
+      "visible": true,
+      "description": "Represents the root cause or origin of an adverse event for investigation purposes",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "ad_event_effect",
+      "keywords": [
+        "consequence",
+        "effect",
+        "adverse",
+        "event",
+        "incident",
+        "ad",
+        "impact",
+        "result",
+        "lightning",
+        "bolt",
+        "triangle",
+        "flag",
+        "warning"
+      ],
+      "className": "slds-icon-standard-ad-event-effect",
+      "visible": true,
+      "description": "Represents the effects or consequences resulting from an adverse event occurrence",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "ad_event_factor",
+      "keywords": [
+        "adverse",
+        "event",
+        "incident",
+        "factor",
+        "condition",
+        "contributing",
+        "ad",
+        "element",
+        "contributor",
+        "component",
+        "lightning",
+        "bolt",
+        "triangle",
+        "arrows",
+        "converge"
+      ],
+      "className": "slds-icon-standard-ad-event-factor",
+      "visible": true,
+      "description": "Represents contributing factors or elements that influence adverse event outcomes and severity",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "ad_event_info",
+      "keywords": [
+        "information",
+        "incident",
+        "info",
+        "supporting",
+        "adverse",
+        "event",
+        "ad",
+        "alert",
+        "notification",
+        "details",
+        "triangle",
+        "warning",
+        "exclamation",
+        "lines",
+        "document"
+      ],
+      "className": "slds-icon-standard-ad-event-info",
+      "visible": true,
+      "description": "Represents information or details about an adverse event with warning indicator and list elements",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "ad_event_outcome",
+      "keywords": [
+        "adverse",
+        "event",
+        "incident",
+        "resolution",
+        "status",
+        "outcome",
+        "result",
+        "ad",
+        "alert",
+        "broadcast",
+        "notification",
+        "triangle",
+        "warning",
+        "exclamation",
+        "waves"
+      ],
+      "className": "slds-icon-standard-ad-event-outcome",
+      "visible": true,
+      "description": "Indicates the outcome or result of an adverse event with broadcasting signal waves",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "ad_event_party",
+      "keywords": [
+        "incident",
+        "adverse",
+        "event",
+        "party",
+        "ad",
+        "alert",
+        "participant",
+        "contact",
+        "person",
+        "triangle",
+        "warning",
+        "exclamation",
+        "user",
+        "profile"
+      ],
+      "className": "slds-icon-standard-ad-event-party",
+      "visible": true,
+      "description": "Represents a person or party involved in an adverse event with warning indicator",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "address",
+      "keywords": [
+        "pin",
+        "location",
+        "address",
+        "place",
+        "maps",
+        "geography",
+        "map",
+        "marker",
+        "pointer"
+      ],
+      "className": "slds-icon-standard-address",
+      "visible": true,
+      "description": "Represents a physical address or geographic location for contacts and business entities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "adverse_event",
+      "keywords": [
+        "incident",
+        "adverse",
+        "event",
+        "entry",
+        "warning",
+        "alert",
+        "danger",
+        "triangle",
+        "lightning",
+        "bolt",
+        "caution",
+        "hazard"
+      ],
+      "className": "slds-icon-standard-adverse-event",
+      "visible": true,
+      "description": "Indicates an adverse event or incident with lightning bolt warning symbol inside triangle",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "agent_home",
+      "keywords": [
+        "agent",
+        "home",
+        "workspace",
+        "homepage",
+        "console",
+        "house",
+        "dashboard",
+        "bars",
+        "chart",
+        "building",
+        "base"
+      ],
+      "className": "slds-icon-standard-agent-home",
+      "visible": true,
+      "description": "Represents the agent home dashboard or main workspace with performance metrics and activity overview",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "agent_session",
+      "keywords": [
+        "chat",
+        "barchart",
+        "service",
+        "agent",
+        "session",
+        "conversation",
+        "interaction",
+        "messaging",
+        "bubble",
+        "bars",
+        "activity",
+        "metrics",
+        "communication"
+      ],
+      "className": "slds-icon-standard-agent-session",
+      "visible": true,
+      "description": "Represents an active agent session with chat or communication metrics and conversation tracking",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "aggregate",
+      "keywords": [
+        "Aggregation",
+        "aggregate",
+        "combine",
+        "summarize",
+        "consolidate",
+        "circles",
+        "arrow",
+        "merge",
+        "flow",
+        "collect"
+      ],
+      "className": "slds-icon-standard-aggregate",
+      "visible": true,
+      "description": "Represents aggregating or combining multiple data sources or items into a consolidated output",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "aggregation_policy",
+      "keywords": [
+        "aggregation",
+        "policy",
+        "rules",
+        "consolidation",
+        "grouping",
+        "circles",
+        "arrow",
+        "upload",
+        "merge",
+        "combine",
+        "organize"
+      ],
+      "className": "slds-icon-standard-aggregation-policy",
+      "visible": true,
+      "description": "Represents policies or rules governing how data or items are aggregated and combined together",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "ai_accelerator_card",
+      "keywords": [
+        "EinsteinPredictions&Recommendations",
+        "Predictioncard",
+        "Acceleratorcard",
+        "prediction",
+        "recommendation",
+        "insights",
+        "nextbestaction",
+        "NBA",
+        "ai",
+        "accelerator",
+        "card",
+        "acceleration",
+        "growth",
+        "performance",
+        "analytics"
+      ],
+      "className": "slds-icon-standard-ai-accelerator-card",
+      "visible": true,
+      "description": "Represents AI acceleration features or performance improvements shown with upward trending arrow chart",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "all",
+      "keywords": [
+        "icons",
+        "all",
+        "everything",
+        "complete",
+        "total",
+        "shapes",
+        "hexagon",
+        "square",
+        "circle",
+        "diamond",
+        "variety",
+        "multiple"
+      ],
+      "className": "slds-icon-standard-all",
+      "visible": true,
+      "description": "Represents viewing all items, showing complete collections, or selecting everything in a set",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "announcement",
+      "keywords": [
+        "megaphone",
+        "call",
+        "announcement",
+        "broadcast",
+        "notify",
+        "alert",
+        "message",
+        "speaker",
+        "amplifier",
+        "sound",
+        "bullhorn",
+        "loudspeaker"
+      ],
+      "className": "slds-icon-standard-announcement",
+      "visible": true,
+      "description": "Represents announcements, broadcasts, or important messages that need to be communicated to users or teams",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "answer_best",
+      "keywords": [
+        "check",
+        "correct",
+        "chat",
+        "speechbubble",
+        "answer",
+        "best",
+        "verified",
+        "approved",
+        "accepted",
+        "solution",
+        "bubble",
+        "message",
+        "checkmark",
+        "star"
+      ],
+      "className": "slds-icon-standard-answer-best",
+      "visible": true,
+      "description": "Represents the best or verified answer in a conversation marked with checkmark and star",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "answer_private",
+      "keywords": [
+        "checkmark",
+        "speechbubble",
+        "answer",
+        "private",
+        "secure",
+        "restricted",
+        "confidential",
+        "chat",
+        "bubble",
+        "message",
+        "check",
+        "lock"
+      ],
+      "className": "slds-icon-standard-answer-private",
+      "visible": true,
+      "description": "Indicates a private or restricted answer in a conversation marked with checkmark and lock",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "answer_public",
+      "keywords": [
+        "speechbubble",
+        "answer",
+        "public",
+        "reply",
+        "comment",
+        "feedback",
+        "chat",
+        "bubble",
+        "checkmark",
+        "message",
+        "conversation",
+        "verified",
+        "communication",
+        "response"
+      ],
+      "className": "slds-icon-standard-answer-public",
+      "visible": true,
+      "description": "Represents a public answer or verified response in a conversation or community discussion thread",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "apex",
+      "keywords": [
+        "code",
+        "developer",
+        "apex",
+        "programming",
+        "development",
+        "chevron",
+        "bracket",
+        "greater",
+        "underscore",
+        "terminal"
+      ],
+      "className": "slds-icon-standard-apex",
+      "visible": true,
+      "description": "Represents code development, programming language features, or technical customization and scripting capabilities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "apex_plugin",
+      "keywords": [
+        "plug",
+        "extension",
+        "plug-in",
+        "apex",
+        "plugin",
+        "addon",
+        "component",
+        "cone",
+        "megaphone",
+        "sparkles",
+        "magic",
+        "wand"
+      ],
+      "className": "slds-icon-standard-apex-plugin",
+      "visible": true,
+      "description": "Represents code plugins, extensions, or add-on components that enhance functionality with additional capabilities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "app",
+      "keywords": [
+        "squares",
+        "frame",
+        "app",
+        "program",
+        "software",
+        "platform",
+        "window",
+        "application",
+        "interface",
+        "screen",
+        "panel",
+        "container"
+      ],
+      "className": "slds-icon-standard-app",
+      "visible": true,
+      "description": "Represents a general application or software program interface within the system",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "app_form_participant",
+      "keywords": [
+        "ParticipantinApplicationForm",
+        "ApplicantinForm",
+        "FormParticipant",
+        "ApplicationUser",
+        "app",
+        "form",
+        "participant",
+        "member",
+        "respondent",
+        "attendee",
+        "person",
+        "profile",
+        "user",
+        "list",
+        "lines"
+      ],
+      "className": "slds-icon-standard-app-form-participant",
+      "visible": true,
+      "description": "Represents a participant in an application form or survey response collection process",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "app_form_product_participant",
+      "keywords": [
+        "ProductFormUser",
+        "FormFillerforProduct",
+        "ParticipantinProductForm",
+        "UserCompletingProductApplication",
+        "ApplicantinProductForm",
+        "ProductFormParticipant",
+        "ProductApplicationUser",
+        "UserinProductForm",
+        "app",
+        "form",
+        "product",
+        "participant",
+        "inventory",
+        "catalog",
+        "choices"
+      ],
+      "className": "slds-icon-standard-app-form-product-participant",
+      "visible": true,
+      "description": "Represents product participants or items selected in an application form with multiple selection options",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "approval",
+      "keywords": [
+        "stamp",
+        "approved",
+        "approval",
+        "authorize",
+        "approve",
+        "verify",
+        "confirm",
+        "seal",
+        "authorized",
+        "verified",
+        "official",
+        "mark"
+      ],
+      "className": "slds-icon-standard-approval",
+      "visible": true,
+      "description": "Represents approval processes, authorization workflows, or official verification and sign-off on documents or requests",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "apps",
+      "keywords": [
+        "waffle",
+        "applauncer",
+        "menu",
+        "apps",
+        "applications",
+        "launcher",
+        "programs",
+        "grid",
+        "squares",
+        "tiles",
+        "blocks"
+      ],
+      "className": "slds-icon-standard-apps",
+      "visible": true,
+      "description": "Represents application launcher, app menu, or grid view for accessing multiple applications and programs",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "apps_admin",
+      "keywords": [
+        "applauncher",
+        "menu",
+        "apps",
+        "admin",
+        "administration",
+        "settings",
+        "control",
+        "grid",
+        "window",
+        "frame",
+        "container",
+        "management",
+        "configuration",
+        "panel"
+      ],
+      "className": "slds-icon-standard-apps-admin",
+      "visible": true,
+      "description": "Represents administrative settings and management interface for configuring and controlling applications",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "article",
+      "keywords": [
+        "book",
+        "library",
+        "read",
+        "article",
+        "documentation",
+        "guide",
+        "reference",
+        "document",
+        "pages",
+        "reading",
+        "content",
+        "publication",
+        "text",
+        "knowledge"
+      ],
+      "className": "slds-icon-standard-article",
+      "visible": true,
+      "description": "Represents an article or knowledge base document containing information and reference content",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "asset_action",
+      "keywords": [
+        "asset",
+        "action",
+        "modify",
+        "change",
+        "update",
+        "barcode",
+        "scanner",
+        "edit",
+        "pencil",
+        "inventory",
+        "tracking"
+      ],
+      "className": "slds-icon-standard-asset-action",
+      "visible": true,
+      "description": "Represents an action to edit or modify asset information with barcode scanning and tracking capabilities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "asset_action_source",
+      "keywords": [
+        "asset",
+        "action",
+        "source",
+        "origin",
+        "transfer",
+        "locate",
+        "barcode",
+        "scanner",
+        "arrow",
+        "tracking",
+        "navigation"
+      ],
+      "className": "slds-icon-standard-asset-action-source",
+      "visible": true,
+      "description": "Represents the source location or origin of an asset action with tracking and navigation capabilities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "asset_audit",
+      "keywords": [
+        "assetvalidation",
+        "review",
+        "check",
+        "task",
+        "analysis",
+        "asset",
+        "audit",
+        "verify",
+        "inspection",
+        "barcode",
+        "scan",
+        "checkmark",
+        "validation",
+        "approval",
+        "inspect"
+      ],
+      "className": "slds-icon-standard-asset-audit",
+      "visible": true,
+      "description": "Represents asset auditing functionality to verify and validate inventory with scanning and approval",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "asset_downtime_period",
+      "keywords": [
+        "asset",
+        "downtime",
+        "period",
+        "maintenance",
+        "offline",
+        "unavailable",
+        "barcode",
+        "clock",
+        "time",
+        "duration",
+        "schedule"
+      ],
+      "className": "slds-icon-standard-asset-downtime-period",
+      "visible": true,
+      "description": "Represents asset downtime period or maintenance schedule tracking when assets are unavailable or offline",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "asset_hierarchy",
+      "keywords": [
+        "asset",
+        "hierarchy",
+        "structure",
+        "organization",
+        "tree",
+        "barcode",
+        "network",
+        "connections",
+        "relationships"
+      ],
+      "className": "slds-icon-standard-asset-hierarchy",
+      "visible": true,
+      "description": "Represents asset hierarchy and organizational structure showing relationships and connections between tracked assets",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "asset_object",
+      "keywords": [
+        "asset",
+        "object",
+        "inventory",
+        "tracking",
+        "container",
+        "barcode",
+        "storage",
+        "box"
+      ],
+      "className": "slds-icon-standard-asset-object",
+      "visible": true,
+      "description": "Indicates physical asset or inventory item with barcode for tracking and management purposes",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "asset_relationship",
+      "keywords": [
+        "diagram",
+        "asset",
+        "relationship",
+        "connection",
+        "dependency",
+        "hierarchy",
+        "triangle",
+        "nodes",
+        "network",
+        "links",
+        "circular"
+      ],
+      "className": "slds-icon-standard-asset-relationship",
+      "visible": true,
+      "description": "Represents relationships and dependencies between assets or connected items in a network structure.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "asset_state_period",
+      "keywords": [
+        "asset",
+        "state",
+        "period",
+        "timeline",
+        "duration",
+        "tracking",
+        "cabinet",
+        "clock",
+        "time",
+        "storage",
+        "locker",
+        "schedule"
+      ],
+      "className": "slds-icon-standard-asset-state-period",
+      "visible": true,
+      "description": "Represents the time period or schedule associated with asset states and tracking over time.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "asset_warranty",
+      "keywords": [
+        "asset",
+        "warranty",
+        "guarantee",
+        "coverage",
+        "container",
+        "barcode",
+        "checkmark",
+        "protection"
+      ],
+      "className": "slds-icon-standard-asset-warranty",
+      "visible": true,
+      "description": "Indicates assets under warranty coverage with validated protection and guarantee status",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "assigned_resource",
+      "keywords": [
+        "arrow",
+        "resource",
+        "assigned",
+        "allocation",
+        "distribution",
+        "scheduling",
+        "circle",
+        "rotation",
+        "refresh",
+        "sync",
+        "assignment"
+      ],
+      "className": "slds-icon-standard-assigned-resource",
+      "visible": true,
+      "description": "Represents the allocation and assignment of resources to tasks, projects, or work orders.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "assignment",
+      "keywords": [
+        "equalsign",
+        "lines",
+        "assignment",
+        "assign",
+        "allocate",
+        "distribute",
+        "equals",
+        "balance"
+      ],
+      "className": "slds-icon-standard-assignment",
+      "visible": true,
+      "description": "Represents assignment or allocation of tasks, resources, or responsibilities to team members",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "attach",
+      "keywords": [
+        "paperclip",
+        "attach",
+        "attachment",
+        "link",
+        "clip",
+        "connect",
+        "fasten",
+        "join"
+      ],
+      "className": "slds-icon-standard-attach",
+      "visible": true,
+      "description": "Indicates attaching files or documents to records, emails, or other content items",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "attribute_based_pricing",
+      "keywords": [
+        "criteriabasedpricing",
+        "variablebasedpricing",
+        "segmentbasedpricing",
+        "elementsbasedpricing",
+        "parametersbasedpricing",
+        "attribute",
+        "pricing",
+        "configuration",
+        "customization",
+        "shapes",
+        "square",
+        "triangle",
+        "circle",
+        "tag",
+        "variety"
+      ],
+      "className": "slds-icon-standard-attribute-based-pricing",
+      "visible": true,
+      "description": "Represents pricing strategies based on product attributes, configurations, or customizable options.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "avatar",
+      "keywords": [
+        "user",
+        "profile",
+        "person",
+        "avatar",
+        "contact",
+        "head",
+        "silhouette",
+        "account"
+      ],
+      "className": "slds-icon-standard-avatar",
+      "visible": true,
+      "description": "Represents user profiles, personal accounts, or individual contact information in the system.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "avatar_loading",
+      "keywords": [
+        "loadingavatar",
+        "profileloading",
+        "avatar",
+        "loading",
+        "profile",
+        "user",
+        "person",
+        "placeholder",
+        "pending"
+      ],
+      "className": "slds-icon-standard-avatar-loading",
+      "visible": true,
+      "description": "Represents a user profile that is currently loading or being retrieved from the system.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "bill_of_materials",
+      "keywords": [
+        "price",
+        "fulfillment",
+        "bundle",
+        "gear",
+        "configure",
+        "bill",
+        "materials",
+        "components",
+        "parts",
+        "inventory",
+        "grid",
+        "blocks",
+        "settings",
+        "assembly"
+      ],
+      "className": "slds-icon-standard-bill-of-materials",
+      "visible": true,
+      "description": "Represents the list of components, parts, and materials required to manufacture or assemble products.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "billing",
+      "keywords": [
+        "invoice",
+        "payment",
+        "bill",
+        "receipt",
+        "billing",
+        "charges",
+        "document",
+        "dollar",
+        "financial"
+      ],
+      "className": "slds-icon-standard-billing",
+      "visible": true,
+      "description": "Represents billing information and financial invoices for payment processing and account charges management.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "bot",
+      "keywords": [
+        "robot",
+        "bot",
+        "face",
+        "machine",
+        "AI",
+        "chatbot",
+        "automation",
+        "assistant",
+        "automated"
+      ],
+      "className": "slds-icon-standard-bot",
+      "visible": true,
+      "description": "Represents automated bots, chatbots, or artificial intelligence assistants for customer service interactions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "bot_training",
+      "keywords": [
+        "training",
+        "fixing",
+        "chatbot",
+        "tool",
+        "bot",
+        "configuration",
+        "setup",
+        "chat",
+        "bubble",
+        "wrench",
+        "settings",
+        "conversation"
+      ],
+      "className": "slds-icon-standard-bot-training",
+      "visible": true,
+      "description": "Represents training, configuring, or setting up automated chatbots and AI assistant capabilities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "branch_merge",
+      "keywords": [
+        "merge",
+        "chart",
+        "connect",
+        "connectors",
+        "branches",
+        "branch",
+        "versioning",
+        "workflow",
+        "arrows",
+        "split",
+        "fork",
+        "branching",
+        "convergence",
+        "paths"
+      ],
+      "className": "slds-icon-standard-branch-merge",
+      "visible": true,
+      "description": "Represents branching and merging operations in version control, workflows, or decision paths.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "brand",
+      "keywords": [
+        "branding",
+        "palatte",
+        "paint",
+        "styling",
+        "brand",
+        "theming",
+        "appearance",
+        "palette",
+        "color",
+        "design",
+        "creative",
+        "brush",
+        "art",
+        "customization"
+      ],
+      "className": "slds-icon-standard-brand",
+      "visible": true,
+      "description": "Represents brand customization and design settings including colors, themes, and visual identity options",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "budget",
+      "keywords": [
+        "budget",
+        "finance",
+        "money",
+        "financial",
+        "spending",
+        "calculator",
+        "grid",
+        "spreadsheet",
+        "table",
+        "rows",
+        "columns",
+        "numbers",
+        "calculation"
+      ],
+      "className": "slds-icon-standard-budget",
+      "visible": true,
+      "description": "Represents budget management and financial planning with spreadsheet-style data organization and calculations",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "budget_allocation",
+      "keywords": [
+        "arrangement",
+        "distribution",
+        "budget",
+        "allocation",
+        "distribute",
+        "assign",
+        "divide",
+        "apportionment",
+        "spreadsheet",
+        "hierarchy",
+        "network",
+        "tree",
+        "nodes",
+        "branches",
+        "connected"
+      ],
+      "className": "slds-icon-standard-budget-allocation",
+      "visible": true,
+      "description": "Represents the distribution and allocation of budget across different departments or categories in hierarchical structure",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "budget_category_value",
+      "keywords": [
+        "Budget",
+        "BudgetCategory",
+        "Value",
+        "category",
+        "financial",
+        "calculator",
+        "grid",
+        "rows",
+        "compute",
+        "table",
+        "finance",
+        "money"
+      ],
+      "className": "slds-icon-standard-budget-category-value",
+      "visible": true,
+      "description": "Represents budget category values or financial calculations organized in rows or categories.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "budget_period",
+      "keywords": [
+        "Budget",
+        "Period",
+        "Time",
+        "Interval",
+        "Estimate",
+        "timeframe",
+        "schedule",
+        "calculator",
+        "grid",
+        "clock",
+        "rows"
+      ],
+      "className": "slds-icon-standard-budget-period",
+      "visible": true,
+      "description": "Represents budget periods or financial timeframes with time-based calculations and scheduling.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "bundle_config",
+      "keywords": [
+        "bundle",
+        "config",
+        "configure",
+        "settings",
+        "package",
+        "circles",
+        "dots",
+        "gear",
+        "group",
+        "collection"
+      ],
+      "className": "slds-icon-standard-bundle-config",
+      "visible": true,
+      "description": "Represents configuration settings for bundled items, packages, or grouped product collections.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "bundle_policy",
+      "keywords": [
+        "bundle",
+        "policy",
+        "rules",
+        "governance",
+        "circles",
+        "dots",
+        "gavel",
+        "hammer",
+        "group"
+      ],
+      "className": "slds-icon-standard-bundle-policy",
+      "visible": true,
+      "description": "Represents policies, rules, or governance settings applied to bundled items or product groups.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "bundles_pricing",
+      "keywords": [
+        "Packagebasedpricing",
+        "Clustersbasedpricing",
+        "Setbasedpricing",
+        "Groupbasedpricing",
+        "bundles",
+        "pricing",
+        "cost",
+        "package",
+        "deals",
+        "tag",
+        "price",
+        "label",
+        "dollar",
+        "product",
+        "value"
+      ],
+      "className": "slds-icon-standard-bundles-pricing",
+      "visible": true,
+      "description": "Represents pricing information and cost details for bundled products or package deals and offerings",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "business_hours",
+      "keywords": [
+        "time",
+        "clock",
+        "hours",
+        "minutes",
+        "working",
+        "business",
+        "schedule",
+        "operating",
+        "availability",
+        "circular",
+        "arrow",
+        "rotation",
+        "cycle"
+      ],
+      "className": "slds-icon-standard-business-hours",
+      "visible": true,
+      "description": "Represents business operating hours and availability schedules including time zones and working periods",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "buyer_account",
+      "keywords": [
+        "cart",
+        "buy",
+        "shop",
+        "buyer",
+        "account",
+        "customer",
+        "purchaser",
+        "commerce",
+        "building",
+        "shopping",
+        "purchase",
+        "store",
+        "retail"
+      ],
+      "className": "slds-icon-standard-buyer-account",
+      "visible": true,
+      "description": "Represents buyer or customer accounts in commerce systems including purchasing capabilities and shopping activities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "buyer_group",
+      "keywords": [
+        "buyers",
+        "shoppers",
+        "group",
+        "buyer",
+        "customers",
+        "purchasers",
+        "segment",
+        "audience",
+        "people",
+        "users",
+        "cart",
+        "team",
+        "shopping",
+        "multiple"
+      ],
+      "className": "slds-icon-standard-buyer-group",
+      "visible": true,
+      "description": "Represents groups of buyers or customer segments with shared purchasing characteristics and shopping behaviors",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "buyer_group_qualifier",
+      "keywords": [
+        "qualifier",
+        "qualification",
+        "buyer",
+        "group",
+        "qualify",
+        "eligibility",
+        "people",
+        "users",
+        "checkmark",
+        "verify",
+        "approve"
+      ],
+      "className": "slds-icon-standard-buyer-group-qualifier",
+      "visible": true,
+      "description": "Represents qualifying criteria or eligibility requirements for buyer groups or customer segments.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "calculated_dimension",
+      "keywords": [
+        "calculated",
+        "field",
+        "text",
+        "dimension",
+        "calc",
+        "formula",
+        "computation",
+        "measure",
+        "metric",
+        "equals",
+        "letters",
+        "calculation",
+        "math",
+        "equation",
+        "variables"
+      ],
+      "className": "slds-icon-standard-calculated-dimension",
+      "visible": true,
+      "description": "Represents calculated dimensions or custom metrics derived from formulas and mathematical expressions in analytics",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "calculated_insights",
+      "keywords": [
+        "calculated",
+        "insights",
+        "analytics",
+        "metrics",
+        "analysis",
+        "line",
+        "chart",
+        "graph",
+        "trend",
+        "data"
+      ],
+      "className": "slds-icon-standard-calculated-insights",
+      "visible": true,
+      "description": "Represents calculated insights, analytics, or data-driven metrics showing trends and performance.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "calculated_measure",
+      "keywords": [
+        "calculated",
+        "field",
+        "number",
+        "measure",
+        "calc",
+        "formula",
+        "metric",
+        "analytics",
+        "hashtag",
+        "calculation",
+        "math",
+        "compute"
+      ],
+      "className": "slds-icon-standard-calculated-measure",
+      "visible": true,
+      "description": "Represents calculated measures or computed metrics used in analytics and reporting.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "calibration",
+      "keywords": [
+        "analysis",
+        "assessment",
+        "adjust",
+        "determination",
+        "calibration",
+        "settings",
+        "adjustment",
+        "configure",
+        "tune",
+        "sliders",
+        "controls",
+        "knobs",
+        "levels"
+      ],
+      "className": "slds-icon-standard-calibration",
+      "visible": true,
+      "description": "Represents calibration settings or adjustment controls for fine-tuning system parameters and configurations.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "call",
+      "keywords": [
+        "dial",
+        "phone",
+        "reachout",
+        "call",
+        "telephone",
+        "ring",
+        "handset",
+        "receiver",
+        "communication",
+        "contact"
+      ],
+      "className": "slds-icon-standard-call",
+      "visible": true,
+      "description": "Represents making or receiving phone calls and telephone communication actions",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "call_coaching",
+      "keywords": [
+        "call",
+        "coaching",
+        "training",
+        "monitoring",
+        "listening",
+        "phone",
+        "handset",
+        "waveform",
+        "audio",
+        "sound"
+      ],
+      "className": "slds-icon-standard-call-coaching",
+      "visible": true,
+      "description": "Represents call coaching or monitoring features for training and evaluating phone conversations.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "call_history",
+      "keywords": [
+        "caller",
+        "history",
+        "timetravel",
+        "call",
+        "log",
+        "records",
+        "past",
+        "phone",
+        "handset",
+        "clock",
+        "time",
+        "circular",
+        "arrow"
+      ],
+      "className": "slds-icon-standard-call-history",
+      "visible": true,
+      "description": "Represents call history or phone log showing past calls and communication records.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "campaign",
+      "keywords": [
+        "operation",
+        "movement",
+        "campaign",
+        "target",
+        "marketing",
+        "goal",
+        "bullseye",
+        "circles",
+        "concentric",
+        "aim",
+        "focus"
+      ],
+      "className": "slds-icon-standard-campaign",
+      "visible": true,
+      "description": "Represents marketing campaigns, targeted initiatives, and goal-focused activities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "campaign_members",
+      "keywords": [
+        "target",
+        "campaign",
+        "operation",
+        "members",
+        "participants",
+        "audience",
+        "contacts",
+        "bullseye",
+        "person",
+        "user",
+        "member",
+        "participant"
+      ],
+      "className": "slds-icon-standard-campaign-members",
+      "visible": true,
+      "description": "Represents campaign members or participants included in marketing outreach and engagement activities.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "cancel_checkout",
+      "keywords": [
+        "cancel",
+        "checkout",
+        "abort",
+        "remove",
+        "stop",
+        "cart",
+        "shopping",
+        "close",
+        "delete"
+      ],
+      "className": "slds-icon-standard-cancel-checkout",
+      "visible": true,
+      "description": "Represents canceling or aborting a checkout process or removing items from shopping cart.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "canvas",
+      "keywords": [
+        "system",
+        "puzzle",
+        "canvas",
+        "integration",
+        "app",
+        "extension",
+        "connect",
+        "piece",
+        "addon"
+      ],
+      "className": "slds-icon-standard-canvas",
+      "visible": true,
+      "description": "Represents canvas apps or third-party integrations that extend platform functionality.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "capacity_plan",
+      "keywords": [
+        "capacity",
+        "plan",
+        "schedule",
+        "planning",
+        "calendar",
+        "clock",
+        "time",
+        "date",
+        "agenda"
+      ],
+      "className": "slds-icon-standard-capacity-plan",
+      "visible": true,
+      "description": "Represents capacity planning, scheduling resources, and time management activities",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "care_request_reviewer",
+      "keywords": [
+        "care",
+        "request",
+        "reviewer",
+        "review",
+        "approval",
+        "verification",
+        "inspector",
+        "document",
+        "checklist",
+        "person",
+        "user"
+      ],
+      "className": "slds-icon-standard-care-request-reviewer",
+      "visible": true,
+      "description": "Represents care request reviewers who evaluate and approve healthcare or service requests.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "carousel",
+      "keywords": [
+        "modal",
+        "flip",
+        "swipethrough",
+        "windows",
+        "slides",
+        "slideshow",
+        "carousel",
+        "gallery",
+        "rotation",
+        "images",
+        "presentation",
+        "frames"
+      ],
+      "className": "slds-icon-standard-carousel",
+      "visible": true,
+      "description": "Represents carousel or slideshow components for displaying rotating images and content.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "case",
+      "keywords": [
+        "case",
+        "service",
+        "support",
+        "ticket",
+        "issue",
+        "briefcase",
+        "suitcase",
+        "container",
+        "business",
+        "folder",
+        "handle"
+      ],
+      "className": "slds-icon-standard-case",
+      "visible": true,
+      "description": "Represents customer support cases, service tickets, or issue tracking records",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "case_change_status",
+      "keywords": [
+        "update",
+        "case",
+        "change",
+        "status",
+        "modify",
+        "briefcase",
+        "lightning",
+        "bolt",
+        "action"
+      ],
+      "className": "slds-icon-standard-case-change-status",
+      "visible": true,
+      "description": "Represents changing case status or updating the state of customer support tickets.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "case_comment",
+      "keywords": [
+        "reply",
+        "response",
+        "case",
+        "comment",
+        "message",
+        "note",
+        "feedback",
+        "briefcase",
+        "bubble",
+        "chat",
+        "communication"
+      ],
+      "className": "slds-icon-standard-case-comment",
+      "visible": true,
+      "description": "Represents adding comments or notes to customer service cases for tracking communication.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "case_email",
+      "keywords": [
+        "email",
+        "mail",
+        "message",
+        "case",
+        "correspondence",
+        "ticket",
+        "support",
+        "briefcase",
+        "envelope",
+        "letter",
+        "communication"
+      ],
+      "className": "slds-icon-standard-case-email",
+      "visible": true,
+      "description": "Represents case-related email communication or email activity within a support case management context.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "case_log_a_call",
+      "keywords": [
+        "phone",
+        "talk",
+        "conversation",
+        "outreach",
+        "case",
+        "log",
+        "call",
+        "ticket",
+        "support",
+        "briefcase",
+        "telephone",
+        "handset",
+        "contact",
+        "communication"
+      ],
+      "className": "slds-icon-standard-case-log-a-call",
+      "visible": true,
+      "description": "Represents logging or recording a phone call activity associated with a customer support case.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "case_milestone",
+      "keywords": [
+        "status",
+        "timer",
+        "countdown",
+        "case",
+        "milestone",
+        "goal",
+        "achievement",
+        "deadline",
+        "briefcase",
+        "flag",
+        "marker",
+        "checkpoint",
+        "target"
+      ],
+      "className": "slds-icon-standard-case-milestone",
+      "visible": true,
+      "description": "Represents important milestones or key progress points tracked within a case management workflow.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "case_transcript",
+      "keywords": [
+        "chat",
+        "conversation",
+        "case",
+        "transcript",
+        "log",
+        "history",
+        "briefcase",
+        "document",
+        "paper",
+        "record",
+        "notes"
+      ],
+      "className": "slds-icon-standard-case-transcript",
+      "visible": true,
+      "description": "Represents a written transcript or documentation of case interactions and communication history.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "case_wrap_up",
+      "keywords": [
+        "case",
+        "wrap",
+        "up",
+        "closure",
+        "resolution",
+        "completed",
+        "briefcase",
+        "checkmark",
+        "check",
+        "complete",
+        "done",
+        "finish",
+        "approved"
+      ],
+      "className": "slds-icon-standard-case-wrap-up",
+      "visible": true,
+      "description": "Represents the completion or wrap-up stage of a customer support case resolution process.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "catalog",
+      "keywords": [
+        "swatches",
+        "types",
+        "catalog",
+        "library",
+        "directory",
+        "inventory",
+        "palette",
+        "samples",
+        "colors",
+        "collection",
+        "options"
+      ],
+      "className": "slds-icon-standard-catalog",
+      "visible": true,
+      "description": "Represents a catalog or collection of items, products, or options available for selection.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "category",
+      "keywords": [
+        "swatches",
+        "selected",
+        "type",
+        "category",
+        "classification",
+        "grouping",
+        "taxonomy",
+        "palette",
+        "samples",
+        "folders",
+        "sections",
+        "organization"
+      ],
+      "className": "slds-icon-standard-category",
+      "visible": true,
+      "description": "Represents categorization or grouping of items into organized sections or classifications.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "change_request",
+      "keywords": [
+        "ticket",
+        "proposal",
+        "change",
+        "request",
+        "modify",
+        "update",
+        "revision",
+        "alteration",
+        "briefcase",
+        "arrows",
+        "swap",
+        "exchange",
+        "circular",
+        "business",
+        "rotation"
+      ],
+      "className": "slds-icon-standard-change-request",
+      "visible": true,
+      "description": "Represents submitting or managing a formal request to modify or update existing configurations or processes",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "changes",
+      "keywords": [
+        "diffs",
+        "updates",
+        "modifications",
+        "changes",
+        "adjustments",
+        "revisions",
+        "plus",
+        "minus",
+        "add",
+        "subtract",
+        "mathematical",
+        "adjustment",
+        "increase",
+        "decrease"
+      ],
+      "className": "slds-icon-standard-changes",
+      "visible": true,
+      "description": "Represents viewing or tracking modifications, additions, and deletions made to records or data",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "channel_program_history",
+      "keywords": [
+        "globe",
+        "equator",
+        "longitude",
+        "channel",
+        "program",
+        "history",
+        "timeline",
+        "record",
+        "tracking",
+        "circular",
+        "arrows",
+        "refresh",
+        "cycle",
+        "world"
+      ],
+      "className": "slds-icon-standard-channel-program-history",
+      "visible": true,
+      "description": "Represents the historical activity or timeline of events within a partner channel program.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "channel_program_levels",
+      "keywords": [
+        "analytics",
+        "piechart",
+        "channel",
+        "program",
+        "levels",
+        "tiers",
+        "ranks",
+        "grades",
+        "layers",
+        "stack",
+        "globe",
+        "hierarchy",
+        "world"
+      ],
+      "className": "slds-icon-standard-channel-program-levels",
+      "visible": true,
+      "description": "Represents different tier levels or hierarchical rankings within a partner channel program structure.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "channel_program_members",
+      "keywords": [
+        "radiobutton",
+        "selected",
+        "channel",
+        "program",
+        "members",
+        "partners",
+        "participants",
+        "affiliates",
+        "person",
+        "user",
+        "globe",
+        "profile",
+        "member",
+        "world",
+        "participant"
+      ],
+      "className": "slds-icon-standard-channel-program-members",
+      "visible": true,
+      "description": "Represents individual members or partners enrolled in a channel partnership program.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "channel_programs",
+      "keywords": [
+        "person",
+        "flag",
+        "customer",
+        "channel",
+        "programs",
+        "partnerships",
+        "affiliates",
+        "partners",
+        "globe",
+        "world",
+        "sphere",
+        "network",
+        "global",
+        "international"
+      ],
+      "className": "slds-icon-standard-channel-programs",
+      "visible": true,
+      "description": "Represents partner channel programs for managing relationships with distributors, resellers, or affiliates.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "chart",
+      "keywords": [
+        "venndiagram",
+        "rings",
+        "chart",
+        "graph",
+        "report",
+        "analytics",
+        "statistics",
+        "visualization",
+        "pie",
+        "circle",
+        "segment",
+        "data"
+      ],
+      "className": "slds-icon-standard-chart",
+      "visible": true,
+      "description": "Represents displaying data visualizations, graphs, or statistical information in chart format",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "checkout",
+      "keywords": [
+        "checkout",
+        "purchase",
+        "buy",
+        "complete",
+        "finalize",
+        "cart",
+        "shopping",
+        "checkmark",
+        "basket",
+        "confirm"
+      ],
+      "className": "slds-icon-standard-checkout",
+      "visible": true,
+      "description": "Represents completing a purchase or finalizing a shopping cart transaction",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "choice",
+      "keywords": [
+        "whistle",
+        "choice",
+        "select",
+        "option",
+        "pick",
+        "decide",
+        "circle",
+        "rings",
+        "target",
+        "concentric",
+        "radio",
+        "bullseye"
+      ],
+      "className": "slds-icon-standard-choice",
+      "visible": true,
+      "description": "Represents selecting from multiple options or making a choice in forms or configuration settings",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "client",
+      "keywords": [
+        "source",
+        "window",
+        "editor",
+        "client",
+        "customer",
+        "user",
+        "account",
+        "person",
+        "badge",
+        "profile",
+        "identification",
+        "card"
+      ],
+      "className": "slds-icon-standard-client",
+      "visible": true,
+      "description": "Represents a client account or customer profile with identification credentials.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "cms",
+      "keywords": [
+        "x",
+        "algebra",
+        "code",
+        "cms",
+        "content",
+        "management",
+        "publishing",
+        "website",
+        "link",
+        "chain",
+        "connected",
+        "circles",
+        "interlocked",
+        "connection"
+      ],
+      "className": "slds-icon-standard-cms",
+      "visible": true,
+      "description": "Represents content management system functionality for creating, organizing, and publishing digital content and web pages.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "coaching",
+      "keywords": [
+        "training",
+        "mentoring",
+        "guidance",
+        "development",
+        "teaching",
+        "support",
+        "improvement",
+        "coaching",
+        "whistle",
+        "sports",
+        "coach",
+        "instruction"
+      ],
+      "className": "slds-icon-standard-coaching",
+      "visible": true,
+      "description": "Represents coaching activities, training sessions, or mentorship programs for skill development.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "code_playground",
+      "keywords": [
+        "development",
+        "coding",
+        "programming",
+        "sandbox",
+        "testing",
+        "playground",
+        "developer",
+        "code",
+        "window",
+        "brackets",
+        "editor",
+        "chevrons"
+      ],
+      "className": "slds-icon-standard-code-playground",
+      "visible": true,
+      "description": "Represents a code editor or development environment for testing and experimenting with code.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "code_set",
+      "keywords": [
+        "code",
+        "set",
+        "coding",
+        "programming",
+        "script",
+        "document",
+        "file",
+        "hashtag",
+        "lines",
+        "page"
+      ],
+      "className": "slds-icon-standard-code-set",
+      "visible": true,
+      "description": "Represents a code file or document containing programming instructions and syntax.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "code_set_bundle",
+      "keywords": [
+        "code",
+        "set",
+        "bundle",
+        "package",
+        "collection",
+        "documents",
+        "files",
+        "multiple",
+        "stack",
+        "hashtag",
+        "pages"
+      ],
+      "className": "slds-icon-standard-code-set-bundle",
+      "visible": true,
+      "description": "Represents a bundled collection of code files or multiple programming documents grouped together.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "collection",
+      "keywords": [
+        "collection",
+        "saved",
+        "bookmarks",
+        "favorites",
+        "library",
+        "notebook",
+        "book",
+        "bookmark",
+        "pages",
+        "document",
+        "journal"
+      ],
+      "className": "slds-icon-standard-collection",
+      "visible": true,
+      "description": "Represents a collection of saved items, bookmarks, or grouped content organized together for easy access.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "collection_variable",
+      "keywords": [
+        "variable",
+        "data",
+        "collection",
+        "array",
+        "list",
+        "dataset",
+        "storage",
+        "square",
+        "formula",
+        "code",
+        "brackets",
+        "function"
+      ],
+      "className": "slds-icon-standard-collection-variable",
+      "visible": true,
+      "description": "Represents a collection variable in automation or code, storing multiple values or data items together.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "connect_wallet",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "wallet",
+        "connect",
+        "link",
+        "blockchain",
+        "cryptocurrency",
+        "chain",
+        "connection",
+        "person",
+        "user"
+      ],
+      "className": "slds-icon-standard-connect-wallet",
+      "visible": true,
+      "description": "Represents connecting a digital wallet or blockchain account for cryptocurrency transactions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "connected_apps",
+      "keywords": [
+        "lightning",
+        "box",
+        "applications",
+        "connected",
+        "apps",
+        "integration",
+        "connection",
+        "link",
+        "bolt",
+        "power",
+        "energy",
+        "electric"
+      ],
+      "className": "slds-icon-standard-connected-apps",
+      "visible": true,
+      "description": "Represents connected applications and integrations with external systems using lightning bolt to indicate powered connections.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "constant",
+      "keywords": [
+        "pi",
+        "code",
+        "constant",
+        "variable",
+        "value",
+        "formula",
+        "number",
+        "mathematical",
+        "calculation"
+      ],
+      "className": "slds-icon-standard-constant",
+      "visible": true,
+      "description": "Represents a constant value or mathematical formula using the pi symbol to indicate fixed numerical variables.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "contact",
+      "keywords": [
+        "profile",
+        "businesscard",
+        "contact",
+        "person",
+        "user",
+        "account",
+        "card",
+        "badge",
+        "identity",
+        "information"
+      ],
+      "className": "slds-icon-standard-contact",
+      "visible": true,
+      "description": "Represents a contact record or person profile with identification card showing user information and account details.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "contact_list",
+      "keywords": [
+        "bulletpoints",
+        "radiobuttons",
+        "contact",
+        "list",
+        "directory",
+        "roster",
+        "registry",
+        "rows",
+        "items",
+        "grid",
+        "table",
+        "entries",
+        "records"
+      ],
+      "className": "slds-icon-standard-contact-list",
+      "visible": true,
+      "description": "Represents a list view of multiple contact records organized in rows or table format.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "contact_request",
+      "keywords": [
+        "speechbubble",
+        "arrow",
+        "contact",
+        "request",
+        "message",
+        "call",
+        "inquiry",
+        "bubble",
+        "phone",
+        "communication",
+        "reply",
+        "chat"
+      ],
+      "className": "slds-icon-standard-contact-request",
+      "visible": true,
+      "description": "Represents a contact request or communication inquiry with message bubble and phone icon indicating callback action.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "contract",
+      "keywords": [
+        "contract",
+        "agreement",
+        "deal",
+        "terms",
+        "negotiation",
+        "arrows",
+        "exchange",
+        "direction",
+        "converge",
+        "center",
+        "focus",
+        "meeting"
+      ],
+      "className": "slds-icon-standard-contract",
+      "visible": true,
+      "description": "Represents a contract or agreement with converging arrows indicating mutual exchange and meeting of terms.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "contract_line_item",
+      "keywords": [
+        "contract",
+        "list",
+        "line",
+        "item",
+        "items",
+        "details",
+        "entries",
+        "document",
+        "paper",
+        "star",
+        "bullets",
+        "lines"
+      ],
+      "className": "slds-icon-standard-contract-line-item",
+      "visible": true,
+      "description": "Represents individual line items or entries within a contract document with bulleted list and star marker.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "contract_line_outcome",
+      "keywords": [
+        "contract",
+        "line",
+        "outcome",
+        "result",
+        "agreement",
+        "progress",
+        "document",
+        "file",
+        "star",
+        "arrow",
+        "forward",
+        "lines"
+      ],
+      "className": "slds-icon-standard-contract-line-outcome",
+      "visible": true,
+      "description": "Represents contract line item outcomes with document and forward arrow indicating results and progress of agreement terms.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "contract_line_outcome_data",
+      "keywords": [
+        "contract",
+        "line",
+        "outcome",
+        "data",
+        "verified",
+        "confirmed",
+        "complete",
+        "document",
+        "file",
+        "star",
+        "checkmark",
+        "approved"
+      ],
+      "className": "slds-icon-standard-contract-line-outcome-data",
+      "visible": true,
+      "description": "Represents verified contract line outcome data with checkmark indicating completed and confirmed agreement information.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "contract_payment",
+      "keywords": [
+        "compensation",
+        "payment",
+        "contract",
+        "billing",
+        "invoice",
+        "money",
+        "document",
+        "file",
+        "star",
+        "currency",
+        "dollar"
+      ],
+      "className": "slds-icon-standard-contract-payment",
+      "visible": true,
+      "description": "Represents contract payment and billing information with document and currency symbols indicating financial transactions.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "cost_model",
+      "keywords": [
+        "dollar",
+        "hierarchy",
+        "model",
+        "cost",
+        "pricing",
+        "budget",
+        "finance",
+        "funnel",
+        "money",
+        "currency",
+        "filter",
+        "network",
+        "nodes"
+      ],
+      "className": "slds-icon-standard-cost-model",
+      "visible": true,
+      "description": "Represents cost modeling or pricing structure with funnel filter and dollar sign connected to network nodes.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "coupon_codes",
+      "keywords": [
+        "coupons",
+        "codes",
+        "deals",
+        "coupon",
+        "discount",
+        "voucher",
+        "promotion",
+        "offer",
+        "ticket",
+        "stars",
+        "perforated"
+      ],
+      "className": "slds-icon-standard-coupon-codes",
+      "visible": true,
+      "description": "Represents promotional coupon codes, discounts, or vouchers that can be applied to purchases or transactions.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_category_wallet_group",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "wallet",
+        "group",
+        "category",
+        "allow",
+        "discount",
+        "folder",
+        "hexagon",
+        "shield",
+        "person",
+        "user",
+        "profile",
+        "badge"
+      ],
+      "className": "slds-icon-standard-crypto-category-wallet-group",
+      "visible": true,
+      "description": "Represents a crypto wallet category or group with hexagonal badge containing user profile and folder elements.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_product",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "product",
+        "token",
+        "asset",
+        "inventory",
+        "hexagon",
+        "shield",
+        "badge",
+        "barcode",
+        "lines",
+        "scan",
+        "code"
+      ],
+      "className": "slds-icon-standard-crypto-product",
+      "visible": true,
+      "description": "Represents a crypto product or digital asset with hexagonal badge containing barcode or vertical line pattern.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_product_category_wallet_role",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "product",
+        "category",
+        "wallet",
+        "role",
+        "permission",
+        "access",
+        "user",
+        "hexagon",
+        "person",
+        "briefcase",
+        "badge",
+        "folder"
+      ],
+      "className": "slds-icon-standard-crypto-product-category-wallet-role",
+      "visible": true,
+      "description": "Represents crypto product wallet role or user permissions with hexagonal badge showing person and briefcase or folder.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_transaction",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "transaction",
+        "transfer",
+        "exchange",
+        "trade",
+        "document",
+        "paper",
+        "hexagon",
+        "arrows",
+        "swap",
+        "bidirectional"
+      ],
+      "className": "slds-icon-standard-crypto-transaction",
+      "visible": true,
+      "description": "Represents a crypto transaction or exchange with document and hexagonal badge containing bidirectional arrows for transfer.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_transaction_envelope",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "transaction",
+        "group",
+        "item",
+        "change",
+        "envelope",
+        "package",
+        "bundle",
+        "transfer",
+        "hexagon",
+        "badge",
+        "document",
+        "arrows"
+      ],
+      "className": "slds-icon-standard-crypto-transaction-envelope",
+      "visible": true,
+      "description": "Represents a crypto transaction envelope or package with hexagonal badge containing lightning bolts or exchange arrows.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_transaction_envelope_change_snapshot",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "transaction",
+        "group",
+        "change",
+        "log",
+        "item",
+        "snapshot",
+        "envelope",
+        "record",
+        "history",
+        "version",
+        "hexagon",
+        "badge"
+      ],
+      "className": "slds-icon-standard-crypto-transaction-envelope-change-snapshot",
+      "visible": true,
+      "description": "Represents a snapshot or record of crypto transaction envelope changes with hexagonal badge showing checkmark and list.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_transaction_envelope_item",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "transaction",
+        "group",
+        "item",
+        "change",
+        "envelope",
+        "entry",
+        "exchange",
+        "hexagon",
+        "badge",
+        "arrows",
+        "lightning",
+        "transfer"
+      ],
+      "className": "slds-icon-standard-crypto-transaction-envelope-item",
+      "visible": true,
+      "description": "Represents individual items within a crypto transaction envelope with hexagonal badge showing bidirectional lightning bolt arrows.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_wallet",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "wallet",
+        "digital",
+        "blockchain",
+        "account",
+        "person",
+        "profile",
+        "container",
+        "storage",
+        "holder"
+      ],
+      "className": "slds-icon-standard-crypto-wallet",
+      "visible": true,
+      "description": "Represents a cryptocurrency wallet or digital asset storage container associated with a user profile or account holder.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_wallet_group",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "wallet",
+        "group",
+        "item",
+        "allow",
+        "discount",
+        "verified",
+        "collection",
+        "checkmark",
+        "multiple",
+        "layers",
+        "approved",
+        "validated"
+      ],
+      "className": "slds-icon-standard-crypto-wallet-group",
+      "visible": true,
+      "description": "Represents a verified group or collection of cryptocurrency wallets with validation status indicated by checkmark.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "crypto_wallet_group_item",
+      "keywords": [
+        "web3",
+        "nft",
+        "crypto",
+        "wallet",
+        "group",
+        "item",
+        "allow",
+        "discount",
+        "verified",
+        "approved",
+        "checkmark",
+        "validated",
+        "confirmation",
+        "single"
+      ],
+      "className": "slds-icon-standard-crypto-wallet-group-item",
+      "visible": true,
+      "description": "Represents an individual verified item within a cryptocurrency wallet group with validation confirmation checkmark.",
+      "directionality": {
+        "type": "directional",
+        "hasRtl": true
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "currency",
+      "keywords": [
+        "bill",
+        "currency",
+        "money",
+        "payment",
+        "financial",
+        "cash",
+        "dollar",
+        "banknote"
+      ],
+      "className": "slds-icon-standard-currency",
+      "visible": true,
+      "description": "Represents monetary values, currency settings, or financial transactions involving different forms of money or payment.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "currency_input",
+      "keywords": [
+        "money",
+        "coin",
+        "currency",
+        "input",
+        "amount",
+        "financial",
+        "value",
+        "field",
+        "box",
+        "semicircle",
+        "form",
+        "entry",
+        "textbox"
+      ],
+      "className": "slds-icon-standard-currency-input",
+      "visible": true,
+      "description": "Indicates an input field specifically designed for entering currency amounts or monetary values in forms.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "custody_chain_entry",
+      "keywords": [
+        "custody",
+        "chainofcustody",
+        "custodyrecord",
+        "chain",
+        "entry",
+        "record",
+        "tracking",
+        "document",
+        "link",
+        "clipboard",
+        "list"
+      ],
+      "className": "slds-icon-standard-custody-chain-entry",
+      "visible": true,
+      "description": "Represents an entry in a chain of custody tracking system for documenting record ownership or transfer.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "custody_entry_verification",
+      "keywords": [
+        "custodyverification",
+        "custody",
+        "verification",
+        "entry",
+        "validated",
+        "approved",
+        "confirmed",
+        "document",
+        "checkmark",
+        "verified",
+        "clipboard",
+        "confirmation",
+        "chain"
+      ],
+      "className": "slds-icon-standard-custody-entry-verification",
+      "visible": true,
+      "description": "Represents verification or validation of a custody chain entry with confirmation checkmark indicating approval status.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "custody_override",
+      "keywords": [
+        "refresh",
+        "loop",
+        "custody",
+        "override",
+        "exception",
+        "bypass",
+        "cancel",
+        "document",
+        "clipboard",
+        "minus",
+        "remove",
+        "chain"
+      ],
+      "className": "slds-icon-standard-custody-override",
+      "visible": true,
+      "description": "Represents an override or exception action within custody chain management allowing bypass of standard procedures.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "custom",
+      "keywords": [
+        "wrench",
+        "custom",
+        "customize",
+        "settings",
+        "configure",
+        "modify",
+        "tool",
+        "configuration",
+        "build",
+        "adjust"
+      ],
+      "className": "slds-icon-standard-custom",
+      "visible": true,
+      "description": "Represents customization options, configuration settings, or tools for modifying and building custom features or objects.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    },
+    {
+      "sprite": "standard",
+      "symbol": "custom_component_task",
+      "keywords": [
+        "custom",
+        "component",
+        "task",
+        "complete",
+        "configured",
+        "gear",
+        "checkmark",
+        "cog",
+        "settings",
+        "configuration",
+        "validated"
+      ],
+      "className": "slds-icon-standard-custom-component-task",
+      "visible": true,
+      "description": "Represents a completed or validated task involving custom component configuration with checkmark indicating successful completion.",
+      "directionality": {
+        "type": "common",
+        "hasRtl": false
+      }
+    }
+  ]
+}

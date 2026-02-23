@@ -1,0 +1,454 @@
+{
+  "generated": "2026-02-08",
+  "description": "Active guidance catalog - agent-ready knowledge chunks",
+  "active_count": 47,
+  "parked_count": 9,
+  "active": [
+    {
+      "id": "slds.guidance.blueprints",
+      "title": "SLDS Blueprints Index",
+      "artifact_type": "index",
+      "domain": "blueprints",
+      "topic": "blueprints",
+      "file": "blueprints/index.md"
+    },
+    {
+      "id": "slds.guidance.design",
+      "title": "General Design Guidelines",
+      "artifact_type": "guide",
+      "domain": "design",
+      "topic": "design",
+      "file": "guides/design-general-guide.md"
+    },
+    {
+      "id": "slds.guidance.development",
+      "title": "SLDS Development Guide",
+      "artifact_type": "guide",
+      "domain": "development",
+      "topic": "development",
+      "file": "guides/slds-development-guide.md"
+    },
+    {
+      "id": "slds.guidance.hooks",
+      "title": "SLDS Styling Hooks - Agent Guidance",
+      "artifact_type": "index",
+      "domain": "styling-hooks",
+      "topic": "",
+      "file": "styling-hooks/index.md"
+    },
+    {
+      "id": "slds.guidance.hooks.borders",
+      "title": "Borders and Radius Styling Hooks",
+      "artifact_type": "reference",
+      "domain": "styling-hooks",
+      "topic": "borders",
+      "file": "styling-hooks/borders/borders-styling-hooks.md"
+    },
+    {
+      "id": "slds.guidance.hooks.color",
+      "title": "SLDS Color Styling Hooks",
+      "artifact_type": "index",
+      "domain": "styling-hooks",
+      "topic": "color",
+      "file": "styling-hooks/color/index.md"
+    },
+    {
+      "id": "slds.guidance.hooks.color.accent",
+      "title": "Accent Color Styling Hooks",
+      "artifact_type": "reference",
+      "domain": "styling-hooks",
+      "topic": "color",
+      "file": "styling-hooks/color/semantic/accent-hooks.md"
+    },
+    {
+      "id": "slds.guidance.hooks.color.expressive-palette",
+      "title": "Expressive Palette Color Styling Hooks",
+      "artifact_type": "reference",
+      "domain": "styling-hooks",
+      "topic": "color",
+      "file": "styling-hooks/color/expressive-palette-hooks.md"
+    },
+    {
+      "id": "slds.guidance.hooks.color.feedback",
+      "title": "Feedback Color Styling Hooks",
+      "artifact_type": "reference",
+      "domain": "styling-hooks",
+      "topic": "color",
+      "file": "styling-hooks/color/semantic/feedback-hooks.md"
+    },
+    {
+      "id": "slds.guidance.hooks.color.surface",
+      "title": "Surface Color Styling Hooks",
+      "artifact_type": "reference",
+      "domain": "styling-hooks",
+      "topic": "color",
+      "file": "styling-hooks/color/semantic/surface-hooks.md"
+    },
+    {
+      "id": "slds.guidance.hooks.color.system",
+      "title": "System Color Styling Hooks",
+      "artifact_type": "reference",
+      "domain": "styling-hooks",
+      "topic": "color",
+      "file": "styling-hooks/color/system-hooks.md"
+    },
+    {
+      "id": "slds.guidance.hooks.shadows",
+      "title": "Shadows Styling Hooks",
+      "artifact_type": "reference",
+      "domain": "styling-hooks",
+      "topic": "shadows",
+      "file": "styling-hooks/shadows/shadows-styling-hooks.md"
+    },
+    {
+      "id": "slds.guidance.hooks.spacing",
+      "title": "Spacing and Sizing Styling Hooks",
+      "artifact_type": "reference",
+      "domain": "styling-hooks",
+      "topic": "spacing-and-sizing",
+      "file": "styling-hooks/spacing-and-sizing/spacing-and-sizing-hooks.md"
+    },
+    {
+      "id": "slds.guidance.hooks.typography",
+      "title": "Typography Styling Hooks",
+      "artifact_type": "reference",
+      "domain": "styling-hooks",
+      "topic": "typography",
+      "file": "styling-hooks/typography/typography-styling-hooks.md"
+    },
+    {
+      "id": "slds.guidance.icons",
+      "title": "SLDS Icons Guidance",
+      "artifact_type": "guide",
+      "domain": "icons",
+      "topic": "icons",
+      "file": "icons/guidance.md"
+    },
+    {
+      "id": "slds.guidance.uplift",
+      "title": "SLDS2 Migration Workflow",
+      "artifact_type": "guide",
+      "domain": "uplift",
+      "topic": "uplift",
+      "file": "guides/slds-uplift-guide.md"
+    },
+    {
+      "id": "slds.guidance.uplift.class-overrides",
+      "title": "SLDS Class Override Rule",
+      "artifact_type": "reference",
+      "domain": "uplift",
+      "topic": "class-overrides",
+      "file": "uplift/slds-class-overrides.md"
+    },
+    {
+      "id": "slds.guidance.uplift.hardcoded-values",
+      "title": "No Hard-Coded Values Rule",
+      "artifact_type": "reference",
+      "domain": "uplift",
+      "topic": "hardcoded-values",
+      "file": "uplift/no-hardcoded-values.md"
+    },
+    {
+      "id": "slds.guidance.uplift.lwc-tokens",
+      "title": "LWC Token to SLDS Hook Migration",
+      "artifact_type": "reference",
+      "domain": "uplift",
+      "topic": "lwc-tokens",
+      "file": "uplift/lwc-token-to-slds-hook.md"
+    },
+    {
+      "id": "slds.guidance.utilities",
+      "title": "SLDS Utility Classes Index",
+      "artifact_type": "index",
+      "domain": "utilities",
+      "topic": "utilities",
+      "file": "utilities/index.md"
+    },
+    {
+      "id": "slds.guidance.utilities.alignment",
+      "title": "Alignment Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "alignment",
+      "file": "utilities/alignment.md"
+    },
+    {
+      "id": "slds.guidance.utilities.borders",
+      "title": "Borders Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "borders",
+      "file": "utilities/borders.md"
+    },
+    {
+      "id": "slds.guidance.utilities.box",
+      "title": "Box Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "box",
+      "file": "utilities/box.md"
+    },
+    {
+      "id": "slds.guidance.utilities.color",
+      "title": "Color Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "color",
+      "file": "utilities/color.md"
+    },
+    {
+      "id": "slds.guidance.utilities.dark-mode",
+      "title": "Dark Mode Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "dark-mode",
+      "file": "utilities/dark-mode.md"
+    },
+    {
+      "id": "slds.guidance.utilities.description-list",
+      "title": "Description List Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "description-list",
+      "file": "utilities/description-list.md"
+    },
+    {
+      "id": "slds.guidance.utilities.floats",
+      "title": "Floats Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "floats",
+      "file": "utilities/floats.md"
+    },
+    {
+      "id": "slds.guidance.utilities.grid",
+      "title": "Grid Layout Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "grid",
+      "file": "utilities/grid.md"
+    },
+    {
+      "id": "slds.guidance.utilities.horizontal-list",
+      "title": "Horizontal List Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "horizontal-list",
+      "file": "utilities/horizontal-list.md"
+    },
+    {
+      "id": "slds.guidance.utilities.hyphenation",
+      "title": "Hyphenation Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "hyphenation",
+      "file": "utilities/hyphenation.md"
+    },
+    {
+      "id": "slds.guidance.utilities.interactions",
+      "title": "Interactions Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "interactions",
+      "file": "utilities/interactions.md"
+    },
+    {
+      "id": "slds.guidance.utilities.layout",
+      "title": "Layout Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "layout",
+      "file": "utilities/layout.md"
+    },
+    {
+      "id": "slds.guidance.utilities.line-clamp",
+      "title": "Line Clamp Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "line-clamp",
+      "file": "utilities/line-clamp.md"
+    },
+    {
+      "id": "slds.guidance.utilities.margin",
+      "title": "Margin Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "margin",
+      "file": "utilities/margin.md"
+    },
+    {
+      "id": "slds.guidance.utilities.media-object",
+      "title": "Media Object Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "media-object",
+      "file": "utilities/media-object.md"
+    },
+    {
+      "id": "slds.guidance.utilities.name-value-list",
+      "title": "Name-Value List Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "name-value-list",
+      "file": "utilities/name-value-list.md"
+    },
+    {
+      "id": "slds.guidance.utilities.padding",
+      "title": "Padding Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "padding",
+      "file": "utilities/padding.md"
+    },
+    {
+      "id": "slds.guidance.utilities.position",
+      "title": "Position Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "position",
+      "file": "utilities/position.md"
+    },
+    {
+      "id": "slds.guidance.utilities.print",
+      "title": "Print Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "print",
+      "file": "utilities/print.md"
+    },
+    {
+      "id": "slds.guidance.utilities.scrollable",
+      "title": "Scrollable Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "scrollable",
+      "file": "utilities/scrollable.md"
+    },
+    {
+      "id": "slds.guidance.utilities.sizing",
+      "title": "Sizing Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "sizing",
+      "file": "utilities/sizing.md"
+    },
+    {
+      "id": "slds.guidance.utilities.themes",
+      "title": "Themes Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "themes",
+      "file": "utilities/themes.md"
+    },
+    {
+      "id": "slds.guidance.utilities.truncate",
+      "title": "Truncation Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "truncation",
+      "file": "utilities/truncate.md"
+    },
+    {
+      "id": "slds.guidance.utilities.typography",
+      "title": "Typography Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "typography",
+      "file": "utilities/typography.md"
+    },
+    {
+      "id": "slds.guidance.utilities.vertical-list",
+      "title": "Vertical List Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "vertical-list",
+      "file": "utilities/vertical-list.md"
+    },
+    {
+      "id": "slds.guidance.utilities.visibility",
+      "title": "Visibility Utilities",
+      "artifact_type": "reference",
+      "domain": "utilities",
+      "topic": "visibility",
+      "file": "utilities/visibility.md"
+    },
+    {
+      "id": "slds.guidance.overview.utilities",
+      "title": "Utility Classes Overview",
+      "artifact_type": "overview",
+      "domain": "overviews",
+      "topic": "utilities",
+      "file": "overviews/utilities/utilities-overview.md"
+    }
+  ],
+  "parked_ids": [
+    "slds.guidance.accessibility.overview",
+    "slds.guidance.overview.borders",
+    "slds.guidance.overview.color",
+    "slds.guidance.overview.display-density",
+    "slds.guidance.overview.icons",
+    "slds.guidance.overview.illustrations",
+    "slds.guidance.overview.shadows",
+    "slds.guidance.overview.spacing-and-sizing",
+    "slds.guidance.overview.typography"
+  ],
+  "hierarchy": {
+    "blueprints": "SLDS Blueprints Index",
+    "design": "General Design Guidelines",
+    "development": "SLDS Development Guide",
+    "hooks": {
+      "_self": "SLDS Styling Hooks - Agent Guidance",
+      "borders": "Borders and Radius Styling Hooks",
+      "color": {
+        "_self": "SLDS Color Styling Hooks",
+        "accent": "Accent Color Styling Hooks",
+        "expressive-palette": "Expressive Palette Color Styling Hooks",
+        "feedback": "Feedback Color Styling Hooks",
+        "surface": "Surface Color Styling Hooks",
+        "system": "System Color Styling Hooks"
+      },
+      "shadows": "Shadows Styling Hooks",
+      "spacing": "Spacing and Sizing Styling Hooks",
+      "typography": "Typography Styling Hooks"
+    },
+    "icons": "SLDS Icons Guidance",
+    "uplift": {
+      "_self": "SLDS2 Migration Workflow",
+      "class-overrides": "SLDS Class Override Rule",
+      "hardcoded-values": "No Hard-Coded Values Rule",
+      "lwc-tokens": "LWC Token to SLDS Hook Migration"
+    },
+    "utilities": {
+      "_self": "SLDS Utility Classes Index",
+      "alignment": "Alignment Utilities",
+      "borders": "Borders Utilities",
+      "box": "Box Utilities",
+      "color": "Color Utilities",
+      "dark-mode": "Dark Mode Utilities",
+      "description-list": "Description List Utilities",
+      "floats": "Floats Utilities",
+      "grid": "Grid Layout Utilities",
+      "horizontal-list": "Horizontal List Utilities",
+      "hyphenation": "Hyphenation Utilities",
+      "interactions": "Interactions Utilities",
+      "layout": "Layout Utilities",
+      "line-clamp": "Line Clamp Utilities",
+      "margin": "Margin Utilities",
+      "media-object": "Media Object Utilities",
+      "name-value-list": "Name-Value List Utilities",
+      "padding": "Padding Utilities",
+      "position": "Position Utilities",
+      "print": "Print Utilities",
+      "scrollable": "Scrollable Utilities",
+      "sizing": "Sizing Utilities",
+      "themes": "Themes Utilities",
+      "truncate": "Truncation Utilities",
+      "typography": "Typography Utilities",
+      "vertical-list": "Vertical List Utilities",
+      "visibility": "Visibility Utilities"
+    },
+    "overviews": {
+      "utilities": "Utility Classes Overview"
+    }
+  }
+}
