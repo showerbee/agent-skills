@@ -1,6 +1,19 @@
 ---
 name: brand-extraction
 description: Extract brand design tokens (colors, typography, spacing) from design files, websites, CSS, or through guided questioning. Creates a tokens.json for use in design planning and implementation. Use when establishing brand identity, extracting tokens from existing assets, or when design-planning detects no brand configuration.
+extends: slds-core
+corpus:
+  guidance: ../_corpus/guidance/
+  metadata: ../_corpus/metadata/
+  uses:
+    - ../_corpus/guidance/styling-hooks/index.md
+    - ../_corpus/guidance/styling-hooks/color/
+    - ../_corpus/guidance/styling-hooks/typography/
+  fallback: ../core/reference/
+mcp_tools:
+  optional:
+    - name: search_artifacts
+      fallback: "Use core/reference/hooks-quick-ref.md"
 ---
 
 # Brand Extraction

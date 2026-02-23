@@ -45,6 +45,7 @@ While SLDS documentation tells you _what_ components and hooks exist, this agent
 
 | Skill | Description | Triggers |
 |-------|-------------|----------|
+| **[slds-core](#slds-core)** | Foundation skill with decision trees, guardrails, and shared rules | "SLDS", "styling hooks", "Lightning Design System" |
 | **[design](#design)** | Create high-quality UI designs with visual craft | "design a dashboard", "create a layout", "visual hierarchy" |
 | **[design-planning](#design-planning)** | Analyze designs and create implementation specs | "analyze this mockup", "create design plan", "component inventory" |
 | **[implementation-readiness](#implementation-readiness)** | Audit design plans for implementation needs | "audit my design", "what do I need to build", "component dependencies" |
@@ -144,6 +145,30 @@ For agents that support slash commands (Cursor, Windsurf), these provide explici
 You can also activate skills with natural descriptions like "upgrade to SLDS 2" or "analyze this design" - the agent will match to the appropriate skill.
 
 ## Skill Details
+
+### slds-core
+
+**Location:** `skills/slds/core/SKILL.md`
+
+Foundation skill providing shared knowledge, decision trees, and guardrails for all SLDS work. All other SLDS skills extend this core skill.
+
+**Key features:**
+- Component selection hierarchy (LBC → Blueprint → Hooks → Custom)
+- Token selection decision trees (surface vs container, accent, feedback)
+- Guardrails and anti-patterns (never invent tokens, never override .slds-*)
+- Standard workflows for MCP and fallback modes
+- Quick references for hooks and utilities
+
+**Reference files:**
+- `reference/decision-trees.md` - Blueprint, component, token, and icon selection guidance
+- `reference/guardrails.md` - Cardinal rules and common anti-patterns
+- `reference/tool-playbook.md` - Standard workflows for MCP and fallback modes
+- `reference/hooks-quick-ref.md` - Auto-generated styling hooks reference
+- `reference/utilities-quick-ref.md` - Auto-generated utility classes reference
+
+**Triggers:** Any SLDS-related task (automatically loaded alongside domain skills)
+
+---
 
 ### design
 
@@ -290,34 +315,102 @@ Extract comprehensive brand design tokens from various sources: design files, we
 
 ```
 slds-agent-kit/
-├── skills/slds/          # SLDS-specific skills
-│   ├── authoring/        # Component authoring skill
-│   ├── brand-extraction/ # Brand token extraction skill
-│   ├── design/           # Visual design skill
-│   ├── design-planning/  # Design analysis and planning skill
-│   ├── implementation-readiness/ # Implementation audit and build order
-│   └── uplift/           # SLDS 1→2 migration skill
-├── commands/slds/        # Slash commands for explicit skill activation
-│   ├── uplift.md         # /slds/uplift command
-│   ├── design-planning.md # /slds/design-planning command
-│   └── brand-extraction.md # /slds/brand-extraction command
-├── bin/                  # Installation scripts
-├── AGENTS.md             # Guidance for AI agents
-├── CLAUDE.md             # Claude-specific guidance
-└── README.md             # This file
+├── skills/slds/
+│   ├── core/                 # Foundation skill (shared rules, decision trees)
+│   │   ├── SKILL.md          # Core SLDS knowledge and guardrails
+│   │   └── reference/        # Quick reference files
+│   │       ├── decision-trees.md    # Blueprint/component/token selection
+│   │       ├── guardrails.md        # Cardinal rules and anti-patterns
+│   │       ├── tool-playbook.md     # Standard workflows
+│   │       ├── hooks-quick-ref.md   # Auto-generated hooks reference
+│   │       └── utilities-quick-ref.md # Auto-generated utilities reference
+│   ├── _corpus/              # Knowledge corpus (symlink or copy)
+│   │   ├── guidance/         # 47 guidance files (hooks, utilities, blueprints)
+│   │   └── metadata/         # Structured JSON/YAML (469 hooks, 1147 utilities, 85 blueprints)
+│   ├── authoring/            # Component authoring (extends core)
+│   ├── brand-extraction/     # Brand token extraction (extends core)
+│   ├── design/               # Visual design (extends core)
+│   ├── design-planning/      # Design analysis (extends core)
+│   ├── implementation-readiness/ # Implementation audit (extends core)
+│   └── uplift/               # SLDS 1→2 migration (extends core)
+├── commands/slds/            # Slash commands for explicit skill activation
+├── scripts/                  # Utility scripts
+│   └── generate-quick-refs.js # Auto-generate reference files from corpus
+├── bin/                      # Installation scripts
+├── AGENTS.md                 # Guidance for AI agents
+├── CLAUDE.md                 # Claude-specific guidance
+└── README.md                 # This file
 ```
 
+### Layered Architecture
+
+Skills follow a layered architecture where specialized skills extend the `core` foundation:
+
+```
+┌──────────────────────────────────────────────────────────────┐
+│                        SKILL LAYER                            │
+├──────────────────────────────────────────────────────────────┤
+│  ┌────────────────────────────────────────────────────────┐  │
+│  │                    slds-core                            │  │
+│  │   Decision trees, shared rules, guardrails, playbooks   │  │
+│  └────────────────────────────────────────────────────────┘  │
+│                           ↓ extends                           │
+│  ┌──────────┬───────────┬──────────┬────────────────────┐   │
+│  │  design  │ authoring │  uplift  │  design-planning   │   │
+│  │  brand-extraction    │  implementation-readiness     │   │
+│  └──────────┴───────────┴──────────┴────────────────────┘   │
+└──────────────────────────────────────────────────────────────┘
+                           ↓ references
+┌──────────────────────────────────────────────────────────────┐
+│                      CORPUS LAYER                             │
+│  _corpus/guidance/ + _corpus/metadata/                        │
+│  (469 hooks, 1147 utilities, 85 blueprints, 434 icons)       │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Skill File Structure
+
 Each skill directory contains:
-- `SKILL.md` - Main skill file with instructions
+- `SKILL.md` - Main skill file with YAML frontmatter
 - `workflow.md` - Detailed step-by-step workflows (optional)
 - `examples.md` - Complete examples (optional)
 - `rules/` - Rule-specific guidance (optional)
 - `templates/` - Output templates (optional)
 
-Each command file (`commands/slds/*.md`) provides:
-- Explicit activation via slash command
-- Reference to corresponding skill
-- Quick summary of what the command does
+### Skill Frontmatter
+
+Skills use extended YAML frontmatter for corpus integration:
+
+```yaml
+---
+name: skill-name
+description: Trigger-rich description
+extends: slds-core
+corpus:
+  guidance: ../_corpus/guidance/
+  metadata: ../_corpus/metadata/
+  uses:
+    - ../_corpus/guidance/blueprints/index.md
+  fallback: ../core/reference/
+mcp_tools:
+  optional:
+    - name: search_artifacts
+      fallback: "Use decision-trees.md"
+---
+```
+
+### Corpus Setup
+
+The `_corpus/` directory provides access to comprehensive SLDS knowledge. Set up using symlinks (development) or copy (distribution):
+
+```bash
+# Symlink to slds-mcp package
+cd skills/slds/_corpus
+ln -s /path/to/slds-mcp/packages/guidance guidance
+ln -s /path/to/slds-mcp/packages/metadata metadata
+```
+
+See `skills/slds/_corpus/README.md` for detailed setup instructions.
 
 ## Prerequisites
 

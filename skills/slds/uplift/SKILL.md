@@ -1,6 +1,23 @@
 ---
 name: slds-uplift
 description: Migrate Lightning Web Components from SLDS 1 to SLDS 2 by running the SLDS linter and fixing remaining violations. Use when upgrading components to SLDS 2, fixing linter violations, or modernizing legacy SLDS code.
+extends: slds-core
+corpus:
+  guidance: ../_corpus/guidance/
+  metadata: ../_corpus/metadata/
+  uses:
+    - ../_corpus/guidance/uplift/
+    - ../_corpus/guidance/styling-hooks/index.md
+    - ../_corpus/metadata/styling-hooks/hooks-index.json
+  fallback: ../core/reference/
+mcp_tools:
+  optional:
+    - name: search_artifacts
+      fallback: "Use hooks-decision-guide.md"
+    - name: get_artifact
+      fallback: "Read from _corpus/guidance/uplift/"
+    - name: validate_slds_output
+      fallback: "Run SLDS linter CLI"
 ---
 
 # Uplifting SLDS Components
