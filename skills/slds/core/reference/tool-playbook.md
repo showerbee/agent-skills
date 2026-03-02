@@ -175,8 +175,8 @@ When MCP tools are unavailable, use local resources:
 ### Finding Blueprints
 
 ```
-SOURCE: _corpus/guidance/blueprints/index.md
-        _corpus/metadata/blueprints/*.yaml
+SOURCE: corpus/guidance/blueprints/index.md
+        corpus/metadata/blueprints/*.yaml
 
 PROCESS:
 1. Read blueprints index for overview
@@ -188,9 +188,9 @@ PROCESS:
 ### Finding Styling Hooks
 
 ```
-SOURCE: _corpus/guidance/styling-hooks/index.md
-        _corpus/guidance/styling-hooks/color/
-        _corpus/metadata/styling-hooks/hooks-index.json
+SOURCE: corpus/guidance/styling-hooks/index.md
+        corpus/guidance/styling-hooks/color/
+        corpus/metadata/styling-hooks/hooks-index.json
 
 PROCESS:
 1. Identify property to style (background, color, padding)
@@ -202,8 +202,8 @@ PROCESS:
 ### Finding Utility Classes
 
 ```
-SOURCE: _corpus/guidance/utilities/*.md
-        _corpus/metadata/utilities/utilities-index.json
+SOURCE: corpus/guidance/utilities/*.md
+        corpus/metadata/utilities/utilities-index.json
 
 PROCESS:
 1. Identify layout/spacing need

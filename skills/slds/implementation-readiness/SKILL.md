@@ -1,19 +1,10 @@
 ---
 name: implementation-readiness
 description: Audit design plans for implementation needs. Generates component dependency graphs, asset inventories (icons, images, fonts), pattern detection, complexity scoring, and build order. Use when you have a design plan and need to understand what to build, in what order, and what dependencies exist. Triggers include "audit my design", "what do I need to build", "implementation plan", "build order", "component dependencies".
-extends: slds-core
-corpus:
-  guidance: ../_corpus/guidance/
-  metadata: ../_corpus/metadata/
-  uses:
-    - ../_corpus/guidance/blueprints/index.md
-    - ../_corpus/metadata/blueprints/
-    - ../_corpus/metadata/icons/
-  fallback: ../core/reference/
-mcp_tools:
-  optional:
-    - name: search_artifacts
-      fallback: "Use core/reference/decision-trees.md"
+compatibility: SLDS-based Salesforce applications. For SLDS blueprint and icon corpus data, install the slds-core skill alongside this one.
+metadata:
+  version: 1.0.0
+  author: SLDS Agent Kit
 ---
 
 # Implementation Readiness

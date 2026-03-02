@@ -1,20 +1,10 @@
 ---
 name: design
 description: Create high-quality UI designs with craft and taste. Apply visual design principles, information hierarchy, color theory, spacing systems, and interaction patterns to produce interfaces that rise above generic LLM output. Use when designing new interfaces, making visual decisions, creating layouts, choosing components, or when the user asks to "design" something rather than implement it.
-extends: slds-core
-corpus:
-  guidance: ../_corpus/guidance/
-  metadata: ../_corpus/metadata/
-  uses:
-    - ../_corpus/guidance/styling-hooks/color/
-    - ../_corpus/guidance/utilities/grid.md
-  fallback: ../core/reference/
-mcp_tools:
-  optional:
-    - name: search_artifacts
-      fallback: "Use core/reference/decision-trees.md"
-    - name: get_artifact
-      fallback: "Read from _corpus/guidance/"
+compatibility: SLDS-based Salesforce applications. For SLDS corpus data (color hooks, grid utilities), install the slds-core skill alongside this one.
+metadata:
+  version: 1.0.0
+  author: SLDS Agent Kit
 ---
 
 # Design

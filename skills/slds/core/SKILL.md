@@ -1,29 +1,21 @@
 ---
 name: slds-core
-description: Foundation skill for Salesforce Lightning Design System (SLDS). Provides decision trees, shared rules, and guardrails for all SLDS work. Activates on any SLDS-related task including component authoring, styling, theming, migration, and code review. This skill should be loaded alongside domain-specific skills (authoring, uplift, etc.) to provide common knowledge and validation rules.
-corpus:
-  guidance: _corpus/guidance/
-  metadata: _corpus/metadata/
-  fallback: reference/
-mcp_tools:
-  optional:
-    - name: search_artifacts
-      fallback: "Use decision-trees.md"
-    - name: get_artifact
-      fallback: "Read from _corpus/guidance/"
-    - name: validate_slds_output
-      fallback: "Use checklists in domain skills"
+description: Foundation skill for Salesforce Lightning Design System (SLDS). Provides decision trees, shared rules, and guardrails for all SLDS work. Activates on any SLDS-related task including component authoring, styling, theming, migration, and code review. Use this skill to answer SLDS questions, review SLDS code, or when unsure which SLDS pattern to apply.
+compatibility: Salesforce Lightning / LWC projects using SLDS. MCP tools (search_artifacts, get_artifact, validate_slds_output) are optional — skill falls back to bundled corpus/ and reference/ files when unavailable.
+metadata:
+  version: 1.0.0
+  author: SLDS Agent Kit
 ---
 
 # SLDS Core Foundation
 
-Shared knowledge, decision trees, and guardrails for all SLDS-related work.
+The go-to skill for SLDS questions, code review, pattern selection, and general Salesforce Lightning Design System guidance. This skill provides the decision trees, rules, and reference data that all SLDS work depends on.
 
-> **Note:** This skill provides foundational knowledge. For specific tasks, use alongside domain skills:
-> - Building components → `slds-authoring`
-> - Migrating SLDS 1→2 → `slds-uplift`
-> - Visual design → `slds-design`
-> - Mockup analysis → `slds-design-planning`
+**When deeper domain workflows are needed, these skills take over:**
+- Building new components → `slds-authoring`
+- Migrating SLDS 1→2 → `slds-uplift`
+- Visual design decisions → `slds-design`
+- Analyzing mockups → `slds-design-planning`
 
 ---
 
@@ -300,7 +292,7 @@ Sizes: `none`, `xxx-small`, `xx-small`, `x-small`, `small`, `medium`, `large`, `
 ```
 
 When MCP tools unavailable, use:
-- Local corpus files (`_corpus/guidance/`, `_corpus/metadata/`)
+- Local corpus files (`corpus/guidance/`, `corpus/metadata/`)
 - Reference files in this skill (`reference/*.md`)
 - SLDS documentation links
 
@@ -311,19 +303,19 @@ When MCP tools unavailable, use:
 ### Finding Information
 
 **Styling Hooks:**
-- `_corpus/guidance/styling-hooks/` - Usage guidance
-- `_corpus/metadata/styling-hooks/hooks-index.json` - All 469 hooks
+- `corpus/guidance/styling-hooks/` - Usage guidance
+- `corpus/metadata/styling-hooks/hooks-index.json` - All 469 hooks
 
 **Utilities:**
-- `_corpus/guidance/utilities/` - Category guides
-- `_corpus/metadata/utilities/utilities-index.json` - All 1,147 classes
+- `corpus/guidance/utilities/` - Category guides
+- `corpus/metadata/utilities/utilities-index.json` - All 1,147 classes
 
 **Blueprints:**
-- `_corpus/guidance/blueprints/` - Component patterns
-- `_corpus/metadata/blueprints/` - 85 component YAML files
+- `corpus/guidance/blueprints/` - Component patterns
+- `corpus/metadata/blueprints/` - 85 component YAML files
 
 **Icons:**
-- `_corpus/metadata/icons/` - 434 icons across 5 sprite sets
+- `corpus/metadata/icons/` - 434 icons across 5 sprite sets
 
 ### Quick References (in this skill)
 

@@ -1,25 +1,10 @@
 ---
 name: slds-authoring
-description: Build SLDS-compliant LWC and web components with correct styling, accessibility, and UX patterns. Use when creating UI components (modals, forms, tables, cards, buttons), choosing between Lightning Base Components and SLDS Blueprints, applying styling hooks for theming and colors, using SLDS utilities for layout and spacing, or making components WCAG accessible. Triggers include "build a modal", "create a form", "data table", "SLDS colors", "Lightning Web Component".
-extends: slds-core
-corpus:
-  guidance: ../_corpus/guidance/
-  metadata: ../_corpus/metadata/
-  uses:
-    - ../_corpus/guidance/blueprints/index.md
-    - ../_corpus/guidance/styling-hooks/index.md
-    - ../_corpus/guidance/utilities/
-    - ../_corpus/metadata/blueprints/
-    - ../_corpus/metadata/icons/
-  fallback: ../core/reference/
-mcp_tools:
-  optional:
-    - name: search_artifacts
-      fallback: "Use core/reference/decision-trees.md"
-    - name: get_artifact
-      fallback: "Read from _corpus/guidance/"
-    - name: validate_slds_output
-      fallback: "Use checklists.md"
+description: Build SLDS-compliant LWC and web components with correct styling, accessibility, and UX patterns. Use when creating UI components (modals, forms, tables, cards, buttons), choosing between Lightning Base Components and SLDS Blueprints, applying styling hooks for theming and colors, using SLDS utilities for layout and spacing, or making components WCAG accessible. Triggers include "build a modal", "create a form", "data table", "SLDS colors", "Lightning Web Component". Also use this skill when asked to "create a Lightning Web Component", "build a Salesforce UI", or "implement an SLDS component".
+compatibility: Salesforce Lightning / LWC projects using SLDS. For comprehensive SLDS corpus data (blueprints, hooks indexes, icons), install the slds-core skill alongside this one. MCP tools (search_artifacts, get_artifact) are optional — skill falls back to bundled reference files.
+metadata:
+  version: 1.0.0
+  author: SLDS Agent Kit
 ---
 
 # SLDS Component Authoring
@@ -36,21 +21,11 @@ Create Salesforce Lightning Design System (SLDS) compliant components with corre
 4. **Style with hooks** - `var(--slds-g-color-surface-1, #ffffff)`
 5. **Validate** - Run against [checklists.md](checklists.md)
 
+**Example:**
+User: *"Build an LWC contact card that shows name, email, and a call button"*
+→ Identify: display + action card → Check LBC: `<lightning-card>` exists → Use it as container → `<lightning-button>` for action → `<lightning-formatted-email>` for email → add `slds-p-around_medium` for spacing → accessibility: button has label → handle empty/loading states.
+
 ---
-
-## When to Use This Skill
-
-- Building new UI components for Salesforce or SLDS-based applications
-- Creating Lightning Web Components (LWC) with proper SLDS integration
-- Choosing between Lightning Base Components (LBC), SLDS Blueprints, or custom markup
-- Styling or theming UI with SLDS styling hooks and utility classes
-- Refactoring components for SLDS compliance or accessibility
-
-## When NOT to Use This Skill
-
-- Non-UI tasks (data processing, backend services, Apex, SOQL)
-- UI frameworks incompatible with SLDS (native mobile, non-web)
-- Pure design work without implementation
 
 ## Inputs Expected
 
@@ -66,27 +41,7 @@ Before generating code, gather:
 
 ## Component Selection Hierarchy
 
-**Always follow this decision order when building UI:**
-
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│ 1. LIGHTNING BASE COMPONENTS (LWC only)                              │
-│    Pre-built, accessible, themed components                          │
-│    Examples: lightning-button, lightning-card, lightning-datatable   │
-├─────────────────────────────────────────────────────────────────────┤
-│ 2. SLDS BLUEPRINTS (any framework)                                   │
-│    HTML/CSS patterns when LBC doesn't exist or for non-LWC           │
-│    Examples: Page Headers, Pills, Docked Composer                    │
-├─────────────────────────────────────────────────────────────────────┤
-│ 3. STYLING HOOKS + UTILITIES                                         │
-│    Customization using CSS custom properties                         │
-│    Examples: var(--slds-g-color-surface-1), slds-m-around_medium     │
-├─────────────────────────────────────────────────────────────────────┤
-│ 4. CUSTOM CSS (last resort)                                          │
-│    Only when no hook/utility exists for the property                 │
-│    Always use hooks for color, spacing, typography values            │
-└─────────────────────────────────────────────────────────────────────┘
-```
+Follow this priority order: **LBC → Blueprint → Hooks/Utilities → Custom CSS**. See `slds-core` for the full hierarchy and guardrails.
 
 ### Decision Tree: LBC vs Blueprint vs Custom
 
@@ -444,14 +399,45 @@ async handleOpenModal() {
 
 ---
 
+## Error Handling
+
+### No Lightning Base Component Exists
+
+If no LBC exists for the use case, go directly to SLDS Blueprints. Do not invent a custom implementation when a Blueprint pattern exists — check https://www.lightningdesignsystem.com/components/ before writing custom markup.
+
+If neither LBC nor Blueprint covers the need, build with semantic HTML + SLDS utility classes + styling hooks. Document why in a comment.
+
+### No SLDS Hook Exists for a Value
+
+If no `--slds-g-*` hook exists for a CSS property, use a hardcoded fallback value directly. Do not invent hook names. Only use hooks documented in the SLDS styling hooks reference.
+
+### Linter Violations After Authoring
+
+If the SLDS linter reports violations on newly authored code:
+
+```bash
+npx @salesforce-ux/slds-linter@latest lint --fix ./src/components
+```
+
+The most common new-component violations and fixes:
+
+| Violation | Common cause | Fix |
+|-----------|-------------|-----|
+| `slds/no-hardcoded-values` | Hardcoded colors or spacing | Replace with `var(--slds-g-*, fallback)` |
+| `slds/class-override` | Styling `.slds-*` directly in CSS | Create a component-prefixed class instead |
+| `slds/lwc-token-to-slds-hook` | Used `--lwc-*` token | Replace with `--slds-g-*` equivalent |
+
+For detailed fix guidance, use the `slds-uplift` skill.
+
 ## MCP Tool Integration
 
 When available, use MCP tools to look up SLDS resources:
 
-- **Styling hooks lookup** - Find available hooks for a CSS property
-- **Component lookup** - Check for existing Blueprint patterns
-- **Utility class search** - Find spacing, layout, typography utilities
-- **Icon search** - Find appropriate SLDS icons by keyword
+- **`search_artifacts`** — Find blueprints, components, styling hooks by keyword
+- **`get_artifact`** — Get detailed info for a specific blueprint or component
+- **`validate_slds_output`** — Lint output for SLDS compliance
+
+When MCP tools are unavailable, consult the `slds-core` corpus at `../core/corpus/guidance/` and `../core/corpus/metadata/`, or the quick-reference files at `../core/reference/`.
 
 ## Validation
 

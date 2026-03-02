@@ -1,18 +1,10 @@
 ---
 name: design-planning
 description: Analyze visual designs (screenshots, Figma, URLs) and create comprehensive design plans. Decomposes designs into semantic components, extracts brand tokens, and generates implementation-ready specifications. Use when creating design specs, analyzing mockups, planning UI implementation, or when the user provides design images.
-extends: slds-core
-corpus:
-  guidance: ../_corpus/guidance/
-  metadata: ../_corpus/metadata/
-  uses:
-    - ../_corpus/guidance/blueprints/index.md
-    - ../_corpus/metadata/blueprints/
-  fallback: ../core/reference/
-mcp_tools:
-  optional:
-    - name: search_artifacts
-      fallback: "Use core/reference/decision-trees.md"
+compatibility: SLDS-based Salesforce applications. For SLDS blueprint corpus data, install the slds-core skill alongside this one.
+metadata:
+  version: 1.0.0
+  author: SLDS Agent Kit
 ---
 
 # Design Planning

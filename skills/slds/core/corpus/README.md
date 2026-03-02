@@ -48,24 +48,13 @@ This will:
 
 ## How Skills Use This
 
-Skills reference corpus via relative paths in their frontmatter:
-
-```yaml
-corpus:
-  guidance: ../_corpus/guidance/
-  metadata: ../_corpus/metadata/
-  uses:
-    - ../_corpus/guidance/blueprints/index.md
-    - ../_corpus/metadata/styling-hooks/hooks-index.json
-  fallback: ../core/reference/
-```
+The corpus lives inside the `slds-core` skill at `corpus/`. Domain skills (authoring, uplift, etc.) reference corpus files via the `slds-core` skill. When installed standalone, domain skills fall back to their own bundled `references/` files.
 
 The fallback chain:
 1. Skill's own reference files
-2. Core skill's reference files
-3. Corpus guidance/ files
-4. Corpus metadata/ JSON/YAML
-5. MCP tools (if available)
+2. slds-core corpus/ guidance files
+3. slds-core corpus/ metadata JSON/YAML
+4. MCP tools (if available)
 
 ## Future: npm Integration
 

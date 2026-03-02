@@ -1,42 +1,15 @@
 ---
 name: slds-uplift
-description: Migrate Lightning Web Components from SLDS 1 to SLDS 2 by running the SLDS linter and fixing remaining violations. Use when upgrading components to SLDS 2, fixing linter violations, or modernizing legacy SLDS code.
-extends: slds-core
-corpus:
-  guidance: ../_corpus/guidance/
-  metadata: ../_corpus/metadata/
-  uses:
-    - ../_corpus/guidance/uplift/
-    - ../_corpus/guidance/styling-hooks/index.md
-    - ../_corpus/metadata/styling-hooks/hooks-index.json
-  fallback: ../core/reference/
-mcp_tools:
-  optional:
-    - name: search_artifacts
-      fallback: "Use hooks-decision-guide.md"
-    - name: get_artifact
-      fallback: "Read from _corpus/guidance/uplift/"
-    - name: validate_slds_output
-      fallback: "Run SLDS linter CLI"
+description: Migrate Lightning Web Components from SLDS 1 to SLDS 2 by running the SLDS linter and fixing violations. Use when upgrading components to SLDS 2, fixing linter violations, replacing deprecated --lwc-* tokens, removing direct .slds-* class overrides, or replacing hardcoded CSS values with styling hooks. Also triggers on "SLDS 2 migration", "token deprecation", "class override violations", "modernize legacy SLDS", or "--lwc- tokens".
+compatibility: Salesforce Lightning / LWC projects. Requires Node.js and terminal access to run the SLDS linter CLI. For hook lookup corpus data, install the slds-core skill alongside this one.
+metadata:
+  version: 1.0.0
+  author: SLDS Agent Kit
 ---
 
 # Uplifting SLDS Components
 
 Migrate Lightning Web Components from SLDS 1 to SLDS 2 using the SLDS linter and structured fix guidance.
-
-## When to Use This Skill
-
-- Migrating components from SLDS 1 to SLDS 2
-- Fixing SLDS linter violations
-- Replacing deprecated `--lwc-*` tokens with SLDS 2 hooks
-- Removing direct overrides of `.slds-*` classes
-- Replacing hardcoded CSS values with styling hooks
-
-## When NOT to Use This Skill
-
-- Building new components from scratch (use `slds-authoring` skill)
-- Non-LWC frameworks without SLDS integration
-- Apex, SOQL, or backend code changes
 
 ## Prerequisites
 
@@ -63,10 +36,19 @@ Execute this command in the component directory:
 npx @salesforce-ux/slds-linter@latest lint --fix .
 ```
 
-The linter will:
-- Auto-fix simple violations
-- Report remaining violations that need manual fixes
-- Provide suggestions for each violation
+The linter will auto-fix what it can, then report remaining violations that need manual attention.
+
+**What `--fix` auto-fixes:**
+- Simple `--lwc-*` token replacements where the mapping is unambiguous (1:1 token → hook)
+- Some hardcoded value replacements when the hook is a clear match
+
+**What always requires manual fixes:**
+- Class overrides (`slds/class-override`) — requires both CSS and HTML changes
+- `--lwc-*` tokens where the linter suggests multiple hook options — you must choose based on semantic context
+- Hardcoded values where no hook exists — leave unchanged, do not invent hook names
+- False positives — values that are legitimately hardcoded (e.g., `z-index: 9999`, `opacity: 0`)
+
+**Typical auto-fix rate:** ~30–50% of violations. Expect meaningful manual work for most components.
 
 ### Step 2: Review Linter Output
 
@@ -204,34 +186,36 @@ See [hooks-decision-guide.md](hooks-decision-guide.md) for detailed decision tre
 
 ## Using MCP Tools
 
-When fixing violations, use these existing MCP tools for help:
+When fixing violations, MCP tools can help look up the correct hooks:
 
-### Finding Styling Hooks
-
-Use `explore_slds_styling` to find the right hook:
+### Finding Styling Hooks (MCP)
 
 ```
-explore_slds_styling({ search: 'surface' })
-→ Returns all surface-related hooks
+search_artifacts({ query: 'surface color hooks', type: 'styling-hook' })
+→ Returns surface-related hooks
 
-explore_slds_styling({ prefix: '--slds-g-color-' })
-→ Returns all color hooks
-
-explore_slds_styling({ search: 'spacing' })
+search_artifacts({ query: 'spacing', type: 'styling-hook' })
 → Returns all spacing hooks
 ```
 
-### Getting Styling Guidance
-
-Use `guide_slds_styling` for comprehensive guidance:
+### Getting Detailed Hook Info (MCP)
 
 ```
-guide_slds_styling({ topic: 'colors' })
-→ Returns color system guidance
-
-guide_slds_styling({ topic: 'spacing' })
-→ Returns spacing guidance
+get_artifact({ id: '--slds-g-color-surface-1' })
+→ Returns hook definition, usage context, fallback value
 ```
+
+### Without MCP
+
+When MCP tools are unavailable, use the corpus bundled in `slds-core`:
+
+```
+Read: ../core/corpus/guidance/styling-hooks/color/index.md   ← color hook guidance
+Read: ../core/corpus/metadata/styling-hooks/hooks-index.json  ← all 469 hooks
+Grep: pattern="surface" path="../core/corpus/metadata/styling-hooks/hooks-index.json"
+```
+
+See `../core/reference/hooks-quick-ref.md` for a quick offline lookup.
 
 ---
 
